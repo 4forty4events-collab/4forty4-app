@@ -1,0 +1,119 @@
+{
+ "city": "tipaza",
+ "city_name": "Tipaza",
+ "wilaya": "Tipaza",
+ "generated": "2027-01-01",
+ "wave": 6,
+ "stream": "eve-west",
+ "researcher_notes": "Wave 6 eve-west: evening venues (group 3) and evening-friendly activities (bowling, karting, escape rooms, cinemas). Search engine returned titles/URLs only; records rest on pages fetched (mostly Tripadvisor listings) or search-result titles. Thin coverage reflects scarce online listings.",
+ "records": [
+  {
+   "id": "dz-tipaza-tipaza-village-cet",
+   "name": "Tipaza Village (former CET tourist complex)",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "hotel",
+    "restaurant"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Former CET tourist complex, now Tipaza Village, where the Tipaza tourism management body ran weekly artistic evenings in its grand hall in 2025.",
+   "atmosphere": [],
+   "music_entertainment": "Weekly artistic evenings with singer Nawel Iskander reported in May 2025 (genre not stated)",
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": false
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos or descriptions reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.dzair-tube.dz/en/cet-tourist-complex-in-tipaza-exceptional-musical-performances-every-weekend",
+     "title": "CET Tourist Complex in Tipaza: Exceptional Musical Performances Every Weekend (Dzair Tube, 5 May 2025)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "single article dated 5 May 2025; regularity after that not confirmed"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether weekly evenings continue",
+     "exact location in Tipaza",
+     "hours",
+     "price",
+     "current operation"
+    ]
+   },
+   "notes": "Article (5 May 2025) says the Tourism Management Foundation of Tipaza organised weekly artistic evenings in the complex's grand hall, with performances by Nawel Iskander, and that the complex also offers food. No days, times or prices given. Classified as other: one 2025 article on weekly evenings does not show a regular live-music programme today."
+  }
+ ]
+}

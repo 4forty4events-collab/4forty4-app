@@ -2795,6 +2795,118 @@
     ]
    },
    "notes": ""
+  },
+  {
+   "id": "dz-jijel-boulevard-rouibah-hocine",
+   "name": "Boulevard Rouibah Hocine",
+   "name_alt": {},
+   "record_type": "district",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "Jijel",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "cafe"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Street named in a Jijel guide's nightlife section for its cafés and food vendors where locals sit and watch the evening go by.",
+   "atmosphere": [
+    "local",
+    "street life"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kupi.com/en/explore/algeria/jijel",
+     "title": "Jijel travel guide (Kupi)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed under Nightlife: 'A lively street with food vendors and cafes'"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact extent and coordinates",
+     "which cafés stay open late",
+     "Arabic street name spelling"
+    ]
+   },
+   "notes": "Guide gives no venue names or hours. [wave 6]"
+  }
+ ],
+ "waves": [
+  {
+   "wave": 6,
+   "generated": "2026-12-31",
+   "added": 1
   }
  ]
 }

@@ -22096,6 +22096,201 @@
     ]
    },
    "notes": "[wave 5, ar-east2]  [wave 5]"
+  },
+  {
+   "id": "dz-annaba-sekranin",
+   "name": "Sekranin",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Cité (Annaba)",
+   "address": "VPHC+H3C, Cité, Annaba",
+   "location": {
+    "lat": 36.878938,
+    "lng": 7.720141,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Place tagged as a bar in Annaba on a Google-derived directory; offer and hours unconfirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/annaba/bar/sekranin",
+     "title": "Sekranin (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "plus code VPHC+H3C decoded with Annaba as reference"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory tag 'Bar'"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "what kind of venue it actually is",
+     "opening hours",
+     "current operation"
+    ]
+   },
+   "notes": "Directory text (happy hour, live music nights) looks templated and is not recorded. No rating shown. [wave 6]"
+  },
+  {
+   "id": "dz-annaba-bar-maximes",
+   "name": "Bar Maxime's",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Listed as a bar in Annaba on a Google-derived directory, about 4 km from the Cité area; no other detail found.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/annaba/bar/sekranin",
+     "title": "Sekranin page, nearby venues list (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "named only in a nearby-venues list (4.2 km from Sekranin)"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "opening hours",
+     "current operation"
+    ]
+   },
+   "notes": "Only name, 'Bar' tag and distance seen. [wave 6]"
   }
  ],
  "waves": [
@@ -22127,6 +22322,11 @@
    "wave": 5,
    "generated": "2026-12-31",
    "added": 12
+  },
+  {
+   "wave": 6,
+   "generated": "2026-12-31",
+   "added": 2
   }
  ]
 }

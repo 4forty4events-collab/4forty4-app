@@ -21663,6 +21663,221 @@
     ]
    },
    "notes": "[wave 5, ar-east2] Separate branch from existing dz-tizi-ouzou-boston-street-azazga. [wave 5]"
+  },
+  {
+   "id": "dz-tizi-ouzou-cafe-el-qaada-krim-belkacem",
+   "name": "Café El Qaada",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Cité Krim Belkacem",
+   "address": "Cité Krim Belkacem, opposite a mosque, Tizi Ouzou",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "live_music"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Neighbourhood café that in Ramadan 2023 hosted nightly unamplified singing, from chaâbi to modern songs, with the audience joining in.",
+   "atmosphere": [
+    "intimate",
+    "local",
+    "convivial"
+   ],
+   "music_entertainment": "Ramadan 2023: artists sang nightly in a corner of the café without a sound system (chaâbi to modern)",
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://observalgerie.com/2023/04/09/societe/ramadan-el-qaada-soirees-artistiques-tizi-ouzou/",
+     "title": "Ramadan : El Qaada, un concept original pour les soirées artistiques à Tizi-Ouzou (ObservAlgérie, 9 Apr 2023)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "neighbourhood only"
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Ramadan 2023 only"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "whether music evenings continue outside Ramadan",
+     "opening hours",
+     "current operation"
+    ]
+   },
+   "notes": "Music evenings were reported as a new Ramadan 2023 concept (ObservAlgérie, 9 Apr 2023); the manager was considering year-round events. Not recorded as a regular live-music venue. [wave 6]"
+  },
+  {
+   "id": "dz-tizi-ouzou-mirqis-klub",
+   "name": "MIRQIS KLUB",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": "Plus code P24X+G9P, Tizi Ouzou",
+   "location": {
+    "lat": 36.706338,
+    "lng": 4.048453,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Place in central Tizi Ouzou categorised as a night club on a Google-derived directory; no reviews yet.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-nightclubs",
+     "title": "Best nightclubs in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "no rating or reviews"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory tag 'Night club'"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether it operates as a club",
+     "hours",
+     "entry rules",
+     "music"
+    ]
+   },
+   "notes": "Directory text ('varied music') is generic and not recorded. [wave 6]"
   }
  ],
  "waves": [
@@ -21694,6 +21909,11 @@
    "wave": 5,
    "generated": "2026-12-31",
    "added": 36
+  },
+  {
+   "wave": 6,
+   "generated": "2026-12-31",
+   "added": 2
   }
  ]
 }

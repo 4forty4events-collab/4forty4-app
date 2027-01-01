@@ -30055,6 +30055,306 @@
     ]
    },
    "notes": "[wave 5, ar-east2]  [wave 5]"
+  },
+  {
+   "id": "dz-constantine-arwah-zouaghi",
+   "name": "Arwah",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Zouaghi",
+   "address": "Plus code 8JV6+3HG, Constantine",
+   "location": {
+    "lat": 36.342687,
+    "lng": 6.611453,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Venue tagged as a bar in Zouaghi, Constantine, on a Google-derived directory; little else is known.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/constantine/zouaghi/bar/arwah",
+     "title": "Arwah (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "plus code 8JV6+3HG decoded with Constantine as reference"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory category tag 'Bar'; page text is generic and not relied on"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "what kind of venue it actually is",
+     "opening hours",
+     "whether alcohol is served",
+     "current operation"
+    ]
+   },
+   "notes": "Evendo's description (live music some nights, happy hour) reads as generic template text and is not recorded as fact. No reviews or rating shown. [wave 6]"
+  },
+  {
+   "id": "dz-constantine-bukayra",
+   "name": "Bukayra",
+   "name_alt": {
+    "ar": "بكيرة"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": null,
+   "address": "Plus code 9J4Q+RJ2, Constantine",
+   "location": {
+    "lat": 36.357013,
+    "lng": 6.639016,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Place listed under the bar category in Constantine on a Google-derived directory; type and offer unconfirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/constantine/bar/bukayra",
+     "title": "بكيرة (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "plus code 9J4Q+RJ2 decoded with Constantine as reference"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory tag 'Bar' only"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "what kind of venue it actually is",
+     "neighbourhood",
+     "opening hours",
+     "current operation"
+    ]
+   },
+   "notes": "Directory page text (warm lighting, happy hour, live music) looks templated and is not recorded. No reviews shown. [wave 6]"
+  },
+  {
+   "id": "dz-constantine-oussama-pub-zouaghi",
+   "name": "Oussama Pub",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Zouaghi",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Listed as a pub in the Zouaghi area of Constantine on a Google-derived directory; no further detail found.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/constantine/zouaghi/bar/arwah",
+     "title": "Arwah page, nearby bars list (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "named only in a nearby-bars list; linked page /zouaghi/bar/oussama-pub not read"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "current operation"
+    ]
+   },
+   "notes": "Only a name and 'Pub' tag seen. [wave 6]"
   }
  ],
  "waves": [
@@ -30086,6 +30386,11 @@
    "wave": 5,
    "generated": "2026-12-31",
    "added": 4
+  },
+  {
+   "wave": 6,
+   "generated": "2026-12-31",
+   "added": 3
   }
  ]
 }

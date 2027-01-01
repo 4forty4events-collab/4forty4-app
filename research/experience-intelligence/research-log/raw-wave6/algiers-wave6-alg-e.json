@@ -1,0 +1,2789 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Alger",
+ "generated": "2027-01-01",
+ "wave": 6,
+ "stream": "alg-e",
+ "researcher_notes": "Wave 6 stream alg-e: eastern Algiers communes Dar El Beida, Djasr Kasentina, Les Eucalyptus, Ain Taya, Reghaia, Haraoua. Arabic-first sweep. Low-confidence records rest on a single directory/search snippet; coordinates are commune-level unless stated.",
+ "records": [
+  {
+   "id": "dz-algiers-la-mascotte-bob-dar-el-beida",
+   "name": "Restaurant La Mascotte Bob",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Dar El Beida",
+   "address": null,
+   "location": {
+    "lat": 36.713,
+    "lng": 3.212,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Neighbourhood restaurant in Dar El Beida, rated 3.5 from 109 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Dar-El-Beida",
+     "title": "Restaurantes en Dar El Beïda – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-restaurant-casa-blanca-dar-el-beida",
+   "name": "Restaurant Casa Blanca",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Dar El Beida",
+   "address": null,
+   "location": {
+    "lat": 36.713,
+    "lng": 3.212,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "0e766852-e510-4c2d-b1e1-54b31779c4a6",
+   "short_reason": "Budget restaurant in Dar El Beida, rated 3.3 from 37 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Dar-El-Beida",
+     "title": "Restaurantes en Dar El Beïda – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Matched to existing catalogue row by name; location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-freshco-tacos-burger-ain-taya",
+   "name": "Freshco Tacos & Burger",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ain Taya",
+   "address": null,
+   "location": {
+    "lat": 36.793,
+    "lng": 3.288,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tacos and burger restaurant in Ain Taya, rated 3.5 from 158 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "price marker unclear on page"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Ain-Taya",
+     "title": "Restaurantes en Ain Taya – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-bon-app-reghaia",
+   "name": "Bon app – Pizza Tacos Burger",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Reghaia",
+   "address": null,
+   "location": {
+    "lat": 36.737,
+    "lng": 3.34,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Busy pizza, tacos and burger spot in Reghaia, rated 3.7 from 752 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "price marker unclear on page"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Reghaia",
+     "title": "Restaurantes en Réghaïa – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-restaurant-bamo-reghaia",
+   "name": "Restaurant BAMO",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Reghaia",
+   "address": null,
+   "location": {
+    "lat": 36.737,
+    "lng": 3.34,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "b6f0eb28-960d-44d2-9763-3acb534cad78",
+   "short_reason": "Local restaurant in Reghaia, rated 3.4 from 15 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "price marker unclear on page"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Reghaia",
+     "title": "Restaurantes en Réghaïa – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Matched to existing catalogue row by name; location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-pizza-yummy-reghaia",
+   "name": "Pizza yummy",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Reghaia",
+   "address": null,
+   "location": {
+    "lat": 36.737,
+    "lng": 3.34,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "956dd10b-5913-47a6-9b69-f7edbd7370b4",
+   "short_reason": "Pizzeria in Reghaia, rated 3.6 from 17 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Reghaia",
+     "title": "Restaurantes en Réghaïa – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Matched to existing catalogue row by name; location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-al-quds-food-les-eucalyptus",
+   "name": "Al Quds Food (القدس فوود)",
+   "name_alt": {
+    "ar": "القدس فوود"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Les Eucalyptus",
+   "address": null,
+   "location": {
+    "lat": 36.668,
+    "lng": 3.15,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria-restaurant in Les Eucalyptus, rated 3.8 from 120 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "price marker unclear on page"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Les-Eucalyptus",
+     "title": "Restaurantes en Les Eucalyptus – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-fast-food-greco-les-eucalyptus",
+   "name": "Fast food greco",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Les Eucalyptus",
+   "address": null,
+   "location": {
+    "lat": 36.668,
+    "lng": 3.15,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "72a0e187-4ef1-4519-b49f-9e30f11b2670",
+   "short_reason": "Fast-food and pizzeria in Les Eucalyptus, rated 3.3 from 128 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "price marker unclear on page"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Les-Eucalyptus",
+     "title": "Restaurantes en Les Eucalyptus – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Matched to existing catalogue row by name; location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-salle-de-diner-el-mouncef-djasr-kasentina",
+   "name": "Salle De Diner El Mouncef",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina",
+   "address": null,
+   "location": {
+    "lat": 36.702,
+    "lng": 3.078,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Dining room restaurant in Djasr Kasentina, rated 4.1 from 171 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "price marker unclear on page"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-halawiyat-mithl-el-beit-djasr-kasentina",
+   "name": "Pâtisserie \"Mithl El Beit\" (حلويات مثل البيت)",
+   "name_alt": {
+    "ar": "حلويات \"مثل البيت\""
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina",
+   "address": null,
+   "location": {
+    "lat": 36.702,
+    "lng": 3.078,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pastry shop in Djasr Kasentina, with 110 Restaurant Guru votes.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "price marker unclear on page"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-pizza-favori-feu-de-bois-djasr-kasentina",
+   "name": "Pizza Favori au Feu de Bois",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina",
+   "address": "Rue Touati Saadi (plus code P35R+QGG), Djasr Kasentina",
+   "location": {
+    "lat": 36.709438,
+    "lng": 3.09132,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "e59bef32-d034-466a-9917-fe70afef5d9c",
+   "short_reason": "Wood-fired pizzeria on Rue Touati Saadi in Djasr Kasentina, rated 4.4 from 89 Google reviews (via Wanderlog) and 3.4 from 102 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "price marker unclear on page"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://wanderlog.com/place/details/3355461/pizza-favori-au-feu-de-bois",
+     "title": "Pizza favori au feu de bois – Wanderlog",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "menu"
+    ]
+   },
+   "notes": "Matched to existing catalogue row by name; location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-pizzeria-ami-achour-djasr-kasentina",
+   "name": "Pizzeria Ami Achour",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina",
+   "address": null,
+   "location": {
+    "lat": 36.702,
+    "lng": 3.078,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria in Djasr Kasentina, rated 3.6 from 23 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-cafeteria-le-grand-murier-djasr-kasentina",
+   "name": "Cafétéria Le Grand Mûrier",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina",
+   "address": null,
+   "location": {
+    "lat": 36.702,
+    "lng": 3.078,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": "214bd823-7475-4927-94f1-4d4fba7ec923",
+   "short_reason": "Café-restaurant in Djasr Kasentina, rated 3.6 from 11 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine/menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Matched to existing catalogue row by name; location in commune taken from Restaurant Guru commune page listing URL.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-reserve-naturelle-lac-de-reghaia",
+   "name": "Réserve naturelle du Lac de Réghaïa",
+   "name_alt": {
+    "fr": "Réserve naturelle du Lac de Réghaïa",
+    "ar": "بحيرة الرغاية"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Reghaia",
+   "address": null,
+   "location": {
+    "lat": 36.77083,
+    "lng": 3.33444,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "waterfront",
+    "hiking"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Ramsar-listed coastal lake, marsh and 30 ha forest, the only surviving Mitidja wetland near Algiers, with over 200 waterbird species and a nature education centre.",
+   "atmosphere": [
+    "natural",
+    "quiet",
+    "wetland"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "photography",
+    "students",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true,
+    "view": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/R%C3%A9gha%C3%AFa_lake",
+     "title": "Réghaïa lake – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/R%C3%A9gha%C3%AFa_forest",
+     "title": "Réghaïa forest – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s3",
+     "url": "https://rsis.ramsar.org/ris/1304",
+     "title": "Réserve Naturelle du Lac de Réghaïa – Ramsar Sites Information Service",
+     "type": "government",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "s2",
+      "s3"
+     ],
+     "note": "education and awareness centre with exhibition hall and film room; Centre Cynégétique de Réghaïa; national bird-ringing centre"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visitor opening hours",
+     "whether the public can walk the lake shore freely",
+     "entry conditions at the education centre"
+    ]
+   },
+   "notes": "Lake >75 ha open water; Ramsar site (Wikipedia gives 4 June 2003); national classification arrêté 4959 of 15/08/2016 per Ramsar RIS; site area 842 ha. Includes Agueli/Bounettah islet. Forest part managed by Conservation des forêts d'Alger (Wikipedia). No ecotourism facilities described by Ramsar beyond exhibitions.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-plage-des-canadiens-ain-taya",
+   "name": "The Canadians Beach (Plage des Canadiens)",
+   "name_alt": {
+    "fr": "Plage des Canadiens"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ain Taya",
+   "address": null,
+   "location": {
+    "lat": 36.793,
+    "lng": 3.288,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "ea5f4449-b2ab-4d94-81c6-b0c2c9f75c7f",
+   "short_reason": "Popular Aïn Taya beach that a hotels.com guide lists among the 10 best beaches of Algiers, noted as favoured by couples and surfers.",
+   "atmosphere": [
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.hotels.com/go/algeria/best-beaches-algiers",
+     "title": "10 Best Beaches in Algiers – hotels.com",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "supervised bathing status"
+    ]
+   },
+   "notes": "Guide says bring cash. Matched to catalogue row 'The Canadians Beach, ain taya'.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-plage-terfaya-haraoua",
+   "name": "Terfaya beach",
+   "name_alt": {
+    "fr": "Plage de Terfaya"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Haraoua",
+   "address": null,
+   "location": {
+    "lat": 36.77,
+    "lng": 3.31,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "One of the two beaches of H'raoua, about 2 km from the town centre on the commune's short Mediterranean coastline.",
+   "atmosphere": [
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Haraoua",
+     "title": "Haraoua – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "supervised bathing status"
+    ]
+   },
+   "notes": "Only named on Wikipedia; Kadous (the other beach) is already in the catalogue.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-plage-zerzouria-ain-taya",
+   "name": "Zerzouria beach",
+   "name_alt": {
+    "fr": "Plage Zerzouria"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ain Taya",
+   "address": null,
+   "location": {
+    "lat": 36.793,
+    "lng": 3.288,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach on the western side of Aïn Taya, listed among the commune's beaches alongside Deca Plage and Surcouf.",
+   "atmosphere": [
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr-academic.com/dic.nsf/frwiki/65357",
+     "title": "Aïn Taya – fr-academic (mirror of French Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "current status"
+    ]
+   },
+   "notes": "Source is a mirror of French Wikipedia with data from about 2008–2010.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-plage-tamaris-ain-taya",
+   "name": "Tamaris beach",
+   "name_alt": {
+    "fr": "Plage des Tamaris"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ain Taya",
+   "address": null,
+   "location": {
+    "lat": 36.793,
+    "lng": 3.288,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "One of the named beaches of Aïn Taya commune on the eastern Algiers coast, listed with Deca Plage, Zerzouria, Surcouf and Suffren.",
+   "atmosphere": [
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr-academic.com/dic.nsf/frwiki/65357",
+     "title": "Aïn Taya – fr-academic (mirror of French Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "current status"
+    ]
+   },
+   "notes": "Source is a mirror of French Wikipedia with data from about 2008–2010.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-plage-suffren-ain-taya",
+   "name": "Suffren beach",
+   "name_alt": {
+    "fr": "Plage Suffren"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ain Taya",
+   "address": null,
+   "location": {
+    "lat": 36.793,
+    "lng": 3.288,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Named beach of Aïn Taya commune on the eastern Algiers coast, listed with Deca Plage, Zerzouria, Surcouf and Tamaris.",
+   "atmosphere": [
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr-academic.com/dic.nsf/frwiki/65357",
+     "title": "Aïn Taya – fr-academic (mirror of French Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "current status"
+    ]
+   },
+   "notes": "Spelled 'Sufren' in source. Source data about 2008–2010.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-parc-fontaine-fraiche-ain-taya",
+   "name": "Parc Fontaine Fraîche",
+   "name_alt": {
+    "fr": "Parc Fontaine Fraîche"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ain Taya",
+   "address": null,
+   "location": {
+    "lat": 36.793,
+    "lng": 3.288,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Urban park in Aïn Taya named in the commune's encyclopaedia entry as its main green space.",
+   "atmosphere": [
+    "green"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr-academic.com/dic.nsf/frwiki/65357",
+     "title": "Aïn Taya – fr-academic (mirror of French Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "current state",
+     "facilities"
+    ]
+   },
+   "notes": "Catalogue has a cafe row named 'Fontaine fraîche' (8a5fee9c-8c1a-49e3-9841-0ccf8826a67e) that may be nearby; not linked because it is a café.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-foret-boussekloul-ain-taya",
+   "name": "Boussekloul forest",
+   "name_alt": {
+    "fr": "Forêt de Boussekloul"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ain Taya",
+   "address": null,
+   "location": {
+    "lat": 36.793,
+    "lng": 3.288,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Wooded area within Aïn Taya that the commune's encyclopaedia entry describes as offering recreation inside the urban area.",
+   "atmosphere": [
+    "green",
+    "natural"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr-academic.com/dic.nsf/frwiki/65357",
+     "title": "Aïn Taya – fr-academic (mirror of French Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "access",
+     "current state"
+    ]
+   },
+   "notes": "Source data about 2008–2010.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-hotel-dar-tlidjene-ain-taya",
+   "name": "Hotel Dar Tlidjene Aïn Taya",
+   "name_alt": {
+    "fr": "Hôtel Dar Tlidjene"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ain Taya",
+   "address": "1 rue de l'Hôpital, 16611",
+   "location": {
+    "lat": 36.793,
+    "lng": 3.288,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": "9002af97-75b2-458e-930a-f8c84b3919ca",
+   "short_reason": "Three-star-class hotel in Aïn Taya with an on-site restaurant and café; its deluxe suite is listed with a beach view.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "breakfast": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://ie.hotels.com/ho3639891328/hotel-dar-tlidjene-ain-taya",
+     "title": "Hotel Dar Tlidjene Aïn Taya – hotels.com",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://ae.trip.com/hotels/algiers-hotel-detail-4232811/dar-tlidjene",
+     "title": "Dar Tlidjene – Trip.com",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "amenities": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "restaurant on both; trip.com adds coffee shop, lobby bar, buffet breakfast 06:00–10:00, massage room"
+    },
+    "rating": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "7.6/10 (21 reviews) hotels.com; 8.1/10 (34 reviews) trip.com"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "restaurant hours",
+     "whether lobby bar serves alcohol"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-marche-el-hamiz-dar-el-beida",
+   "name": "El Hamiz market",
+   "name_alt": {
+    "fr": "Marché d'El Hamiz",
+    "ar": "الحميز"
+   },
+   "record_type": "district",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Dar El Beida",
+   "address": null,
+   "location": {
+    "lat": 36.713,
+    "lng": 3.212,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "market",
+   "secondary_categories": [
+    "shopping_mall"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "El Hamiz, a commercial quarter of Dar El Beïda, is described as the main Algiers market for household appliances, mixing Chinese, Turkish, European and Algerian-made goods.",
+   "atmosphere": [
+    "busy",
+    "commercial"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "groups"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "varies by shop (guide)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Dar_El_Be%C3%AFda",
+     "title": "Dar El Beïda – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.mediaterranee.com/guides/marches-de-gros-du-maghreb-ou-acheter-des-produits-chinois-et-comment",
+     "title": "Marchés de gros du Maghreb : où acheter des produits chinois – Mediaterranee (guide, updated 19 Nov 2026)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Wikipedia places El Hamiz neighbourhood in Dar El Beïda; guide says east Algiers near Bab Ezzouar and the East-West motorway"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening days",
+     "whether worth a leisure visit beyond appliance shopping"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-foret-ain-taya-kadous",
+   "name": "Aïn Taya Forest (Kadous Park)",
+   "name_alt": {
+    "fr": "Forêt d'Aïn Taya (parc de Kadous)",
+    "ar": "غابة عين طاية"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ain Taya",
+   "address": null,
+   "location": {
+    "lat": 36.79917,
+    "lng": 3.26639,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Small state forest of maritime pine and cypress, also called Kadous Park, about 4 km from the sea in Aïn Taya and managed by the Algiers forestry directorate.",
+   "atmosphere": [
+    "green",
+    "natural",
+    "shaded"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wikiwand.com/en/articles/Ain_Taya_Forest",
+     "title": "Ain Taya Forest – Wikipedia (via Wikiwand)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "public access and opening hours",
+     "visitor facilities (picnic, paths)"
+    ]
+   },
+   "notes": "About 5 ha; created under decree 84-45 (1984), amended 2007. Source says nothing about recreation use. May overlap with the 'Boussekloul forest' named in the French article (separate record dz-algiers-foret-boussekloul-ain-taya); not confirmed.",
+   "investigations": [
+    {
+     "wave": 6,
+     "verdict": "new_record",
+     "note": "stream alg-e: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "city": "biskra",
+ "city_name": "Biskra",
+ "wilaya": "Biskra",
+ "generated": "2027-01-01",
+ "wave": 6,
+ "stream": "eve-west",
+ "researcher_notes": "Wave 6 eve-west: evening venues (group 3) and evening-friendly activities (bowling, karting, escape rooms, cinemas). Search engine returned titles/URLs only; records rest on pages fetched (mostly Tripadvisor listings) or search-result titles. Thin coverage reflects scarce online listings.",
+ "records": [
+  {
+   "id": "dz-biskra-havana-lounge-cafe",
+   "name": "Havana Lounge & Cafe",
+   "record_type": "permanent_venue",
+   "city": "biskra",
+   "wilaya": "Biskra",
+   "neighbourhood": "Biskra",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "cafe"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lounge café in Biskra known only from a Tripadvisor listing title; its page now redirects to the city list.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos or descriptions reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g2054571-d12687973-Reviews-Havana_Lounge_Cafe-Biskra_Biskra_Province.html",
+     "title": "HAVANA LOUNGE & CAFE, Biskra - Restaurant Reviews, Photos & Phone Number - Tripadvisor (search result)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "from the venue name only"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "whether it still operates",
+     "address",
+     "hours",
+     "what it serves (shisha, coffee)"
+    ]
+   },
+   "notes": "On 2027-01-01 the Tripadvisor listing URL returned the Biskra restaurants list instead of the venue page, which can mean the listing was removed or merged."
+  }
+ ]
+}

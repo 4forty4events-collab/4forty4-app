@@ -5040,6 +5040,20 @@
      "rank": 3
     },
     {
+     "city": "oran",
+     "score": 1.0,
+     "high_confidence_sights": 10,
+     "hotels_recorded": 12,
+     "dining_recorded": 81,
+     "anchor_place_ids": [
+      "dz-oran-santa-cruz-fort",
+      "dz-oran-santa-cruz-chapel",
+      "dz-oran-canastel-forest",
+      "dz-oran-front-de-mer"
+     ],
+     "rank": 4
+    },
+    {
      "city": "tlemcen",
      "score": 1.0,
      "high_confidence_sights": 15,
@@ -5050,20 +5064,6 @@
       "dz-tlemcen-sidi-boumediene",
       "dz-tlemcen-mansourah",
       "dz-tlemcen-lalla-setti-plateau"
-     ],
-     "rank": 4
-    },
-    {
-     "city": "oran",
-     "score": 0.94,
-     "high_confidence_sights": 9,
-     "hotels_recorded": 6,
-     "dining_recorded": 76,
-     "anchor_place_ids": [
-      "dz-oran-santa-cruz-fort",
-      "dz-oran-santa-cruz-chapel",
-      "dz-oran-canastel-forest",
-      "dz-oran-front-de-mer"
      ],
      "rank": 5
     },

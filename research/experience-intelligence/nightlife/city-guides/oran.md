@@ -2,7 +2,7 @@
 
 Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-events.json. Confidence is per record; 'low' means check before recommending.
 
-33 venues (1 high, 22 medium, 10 low confidence).
+39 venues (1 high, 23 medium, 15 low confidence).
 
 ## Venues
 
@@ -10,6 +10,7 @@ Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-event
 |---|---|---|---|---|---|---|
 | Café Cosy (Four Points by Sheraton Oran) | bar | Route des Falaises |  | Lunch and dinner (exact times not published) | high | operating |
 | Aïn El Turk corniche | district | Aïn El Turk – Bousfer – El Ançor |  | unknown | medium | seasonal |
+| Cabaret César | cabaret | Aïn El Turk | Raï (young singers), per Petit Futé | unknown | medium | unknown |
 | Café Del Mar (Oran) | lounge |  | Karaoke evenings | unknown | medium | operating |
 | Havana Club (Hôtel Liberté) | nightclub | USTO / Zone des sièges | Music and dancing (Evendo summary) | Daily 12:00–24:00 (Evendo) | medium | unknown |
 | Hotel Oran Bay nightclub (listed as Arena Club; earlier reported as Atmosphère) | nightclub | Route des Falaises | DJ nights; directory mentions live performances | Nightly 22:30–05:00 (directory) | medium | operating |
@@ -34,12 +35,17 @@ Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-event
 | Cabaret El Djawhara (rue Frih Mohammed) | cabaret | Oran | Live raï | unknown | low | unknown |
 | Cabaret Manara | cabaret | Aïn El Turk | Live raï performers | unknown | low | unknown |
 | Cabaret Mezghena | cabaret | Cap Falcon, Aïn El Turk | Raï concerts | Every evening from midnight (Petit Futé) | low | unknown |
+| Chicha Silver Oran | lounge | Oran |  | unknown | low | unknown |
+| Chicha Vendôme (The Hype Lounge) | lounge | Oran |  | unknown | low | unknown |
 | Djawhara (Aïn El Turk) | nightclub | Aïn El Turk |  | unknown | low | unknown |
 | King Discothèque (Hôtel Phénix) | nightclub | Es Sénia (airport roundabout) |  | unknown | low | unknown |
 | Le Murdjadjo (Corniche club) | nightclub | Corniche ouest |  | unknown | low | unknown |
+| Le Prestige Lounge | lounge | Oran |  | unknown | low | unknown |
 | Le Titanic | bar |  |  | 18:00–24:00, closed Friday (undated listing) | low | unknown |
 | Les Pins d'Or (Aïn El Turk) | nightclub | Aïn El Turk |  | unknown | low | unknown |
 | Mazaj Lounge (Aïn El Turk) | lounge | Aïn El Turk |  | unknown | low | unknown |
+| Nostra Chicha Club | lounge | Oran |  | unknown | low | unknown |
+| Pacha Lounge Oran | lounge | Oran |  | unknown | low | unknown |
 | Q Lounge Coffee | lounge |  |  | unknown | low | unknown |
 
 ## Recurring nights and seasonal programmes
@@ -56,7 +62,7 @@ Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-event
 - hours (10 venues)
 - alcohol (9 venues)
 - coordinates (9 venues)
+- opening hours (9 venues)
+- address (7 venues)
 - music (6 venues)
-- opening hours (4 venues)
-- season (4 venues)
-- address (3 venues)
+- current operation (5 venues)

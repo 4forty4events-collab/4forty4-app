@@ -1,0 +1,332 @@
+{
+ "city": "setif",
+ "city_name": "Sétif",
+ "wilaya": "Sétif",
+ "generated": "2027-01-01",
+ "wave": 6,
+ "stream": "eve-east",
+ "researcher_notes": "Wave 6 eve-east: evening venues (group 3) and evening-friendly activities (bowling, karting, escape rooms, cinemas). Search engine returned titles only; facts come from fetched pages (mainly Evendo/directory pages) and are low/medium confidence unless an official page was read.",
+ "records": [
+  {
+   "id": "dz-setif-chicha-a-setif",
+   "name": "Chicha à Sétif",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Sétif",
+   "address": "Plus code 6C4W+F47, Sétif",
+   "location": {
+    "lat": 36.206163,
+    "lng": 5.445297,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha",
+    "cafe"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Café listed by the name 'Chicha a setif' on the north-east side of Sétif; one of few shisha places named in the city.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/setif/best-bars",
+     "title": "Best bars in Sétif (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/setif/best-nightclubs",
+     "title": "Best nightclubs in Sétif (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "5.0 stars from 5 reviews"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "tagged 'Cafe'; shisha inferred from the name"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact name on site",
+     "hours",
+     "current operation"
+    ]
+   },
+   "notes": "Both Evendo pages are the same directory, so they count as one source."
+  },
+  {
+   "id": "dz-setif-restaurant-setifien",
+   "name": "Restaurant Sétifien",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Sétif",
+   "address": "Plus code 5CQ5+Q78, Sétif",
+   "location": {
+    "lat": 36.189412,
+    "lng": 5.408203,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Central Sétif restaurant that the directory categorises as a bar.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/setif/best-bars",
+     "title": "Best bars in Sétif (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "3.6 stars from 9 reviews"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory tag 'Bar'"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether it is a bar or a restaurant",
+     "whether alcohol is served",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-dar-diaf-club-setif",
+   "name": "Dar Diaf Club Sétif",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Sétif",
+   "address": "N75 (plus code 59RP+64H), Sétif",
+   "location": {
+    "lat": 36.190562,
+    "lng": 5.385359,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "cabaret",
+   "secondary_categories": [
+    "nightclub"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Venue on the N75 at Sétif's western edge that the directory categorises as a cabaret club.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/setif/best-nightclubs",
+     "title": "Best nightclubs in Sétif (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "5.0 stars from 4 reviews"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory tag 'Cabaret club'"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "what the venue is (cabaret, hotel club or event hall)",
+     "hours",
+     "entry rules",
+     "current operation"
+    ]
+   },
+   "notes": "Directory text (live entertainment, music, dancing) is generic for the tag and not recorded as fact."
+  }
+ ]
+}

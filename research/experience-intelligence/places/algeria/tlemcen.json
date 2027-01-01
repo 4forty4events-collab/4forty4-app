@@ -21209,6 +21209,352 @@
      "note": "Found by wave 5 stream ar-west (Arabic-first search)."
     }
    ]
+  },
+  {
+   "id": "dz-tlemcen-capitol-lounge",
+   "name": "Capitol Lounge",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Plus code VMPH+97P, Tlemcen",
+   "location": {
+    "lat": 34.885962,
+    "lng": -1.321797,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "lounge"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Lounge-restaurant in central Tlemcen listed among the city's bars, serving Algerian dishes and open until midnight.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon-Thu, Sat, Sun 11:00-24:00; Fri 18:00-24:00 (from Google Business Profile via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos or descriptions reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tlemcen/bar/capitol-lounge",
+     "title": "Capitol Lounge, Tlemcen (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tlemcen/best-bars",
+     "title": "Best bars in Tlemcen (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Evendo lists it under bars but describes a restaurant (tagine, grilled meats)"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "decoded from plus code VMPH+97P relative to Tlemcen"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether it is a lounge or restaurant in practice",
+     "Evendo claim of frequent live music",
+     "current hours",
+     "price"
+    ]
+   },
+   "notes": "Evendo 4.1/5 from 22 Google reviews. Evendo text claims it 'frequently hosts live music events'; this is unverified generic directory copy and is not recorded as a fact. [wave 6]"
+  },
+  {
+   "id": "dz-tlemcen-saloon-pizzeria-lounge",
+   "name": "Saloon Pizzeria & Lounge",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Plus code VMMM+33J, Tlemcen",
+   "location": {
+    "lat": 34.882712,
+    "lng": -1.317359,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "lounge"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria and lounge in Tlemcen that Evendo lists among the city's bars, described as suited to family outings and casual meetups.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos or descriptions reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tlemcen/best-bars",
+     "title": "Best bars in Tlemcen (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tlemcen/bar/saloon-pizzeria-lounge",
+     "title": "Saloon Pizzeria & Lounge, Tlemcen Travel Guide (search result)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "decoded from plus code VMMM+33J relative to Tlemcen"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "whether a lounge area exists",
+     "price"
+    ]
+   },
+   "notes": "Evendo 4.0/5 from 8 reviews; type given as Restaurant. [wave 6]"
+  },
+  {
+   "id": "dz-tlemcen-billard-club-derrar",
+   "name": "Billard club",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "15 Bd Derrar Abderahmane, Tlemcen",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Billiards club on Boulevard Derrar Abderahmane in Tlemcen with several tables for simultaneous games.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos or descriptions reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tlemcen/bar/billard-club",
+     "title": "Billard club, Tlemcen Travel Guide (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operation"
+    ]
+   },
+   "notes": "Evendo lists it in its bars category; 5.0 from 4 Google reviews. No hours given. [wave 6]"
   }
  ],
  "waves": [
@@ -21235,6 +21581,11 @@
    "wave": 5,
    "generated": "2026-12-31",
    "added": 22
+  },
+  {
+   "wave": 6,
+   "generated": "2026-12-31",
+   "added": 3
   }
  ]
 }

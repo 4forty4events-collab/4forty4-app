@@ -1,0 +1,349 @@
+{
+ "city": "bejaia",
+ "city_name": "Béjaïa",
+ "wilaya": "Béjaïa",
+ "generated": "2027-01-01",
+ "wave": 6,
+ "stream": "eve-east",
+ "researcher_notes": "Wave 6 eve-east: evening venues (group 3) and evening-friendly activities (bowling, karting, escape rooms, cinemas). Search engine returned titles only; facts come from fetched pages (mainly Evendo/directory pages) and are low/medium confidence unless an official page was read.",
+ "records": [
+  {
+   "id": "dz-bejaia-le-dauphin-bar-restaurant-souk-oufella",
+   "name": "Le Dauphin Bar & Restaurant",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Souk Oufella",
+   "address": "Plus code HMM5+9G3, Souk Oufella",
+   "location": {
+    "lat": 36.583387,
+    "lng": 4.658797,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Bar-restaurant listed in Souk Oufella in the Soummam valley; one of few named bars found inland in the wilaya.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Souk-Oufella-1714655-restaurant/Le%20Dauphin%20Bar%20%26%20Restaurant-143399240",
+     "title": "Le Dauphin Bar & Restaurant (Trip.com)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listing with no reviews"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "plus code HMM5+9G3 decoded; falls in Souk Oufella (Béjaïa wilaya) though the page breadcrumb says Tizi Ouzou"
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "from the venue name only"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether it serves alcohol",
+     "opening hours",
+     "current operation"
+    ]
+   },
+   "notes": "Trip.com page shows no rating, hours or description."
+  },
+  {
+   "id": "dz-bejaia-bar-restaurant-au-savoury",
+   "name": "Bar Restaurant Au Savoury",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa",
+   "address": "Rue du Vieillard (plus code Q33P+H8W), Béjaïa",
+   "location": {
+    "lat": 36.753988,
+    "lng": 5.085828,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Bar-restaurant on Rue du Vieillard in Béjaïa listed as open daily until 23:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 11:00–23:00 (directory listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/bejaia/best-bars",
+     "title": "Best bars in Béjaïa (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "3.7 stars from 11 reviews on the listing"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory tag 'Bar'"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether alcohol is served",
+     "current hours",
+     "current operation"
+    ]
+   },
+   "notes": "Directory description ('mix of local flavours') not relied on."
+  },
+  {
+   "id": "dz-bejaia-club-chicha-boukhelifa",
+   "name": "Club Chicha",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Boukhelifa",
+   "address": "Plus code M4GQ+FWF, Boukhelifa",
+   "location": {
+    "lat": 36.676187,
+    "lng": 5.139797,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Shisha club on the Boukhelifa coast east of Béjaïa, listed as open round the clock Tuesday to Saturday.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Tue–Sat open 24 hours per directory; Sun–Mon not listed",
+    "opening_days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessable from evidence read"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/bejaia/best-nightclubs",
+     "title": "Best nightclubs in Béjaïa (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "3.0 stars from 3 reviews"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory tag 'Club'; shisha inferred from the name"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "what the venue offers (shisha café vs club)",
+     "whether it is seasonal",
+     "hours",
+     "current operation"
+    ]
+   },
+   "notes": "Directory text about 'local music and culture' is generic and not recorded as music programming."
+  }
+ ]
+}

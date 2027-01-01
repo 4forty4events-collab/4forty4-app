@@ -1,47 +1,47 @@
 {
  "generated": "2027-01-01",
- "unique_places": 4265,
+ "unique_places": 4413,
  "duplicates_marked": 8,
- "independently_verified": 796,
+ "independently_verified": 813,
  "by_confidence": {
-  "high": 216,
-  "medium": 1054,
-  "low": 2995
+  "high": 221,
+  "medium": 1081,
+  "low": 3111
  },
- "possibly_closed": 30,
- "with_published_hours": 328,
+ "possibly_closed": 31,
+ "with_published_hours": 337,
  "with_hours_from_official_source": 63,
- "with_coordinates": 1645,
- "with_exact_coordinates": 260,
- "with_sourced_price_dzd": 107,
+ "with_coordinates": 1783,
+ "with_exact_coordinates": 277,
+ "with_sourced_price_dzd": 108,
  "with_website": 81,
- "with_social_link": 249,
+ "with_social_link": 266,
  "with_licensed_image": 0,
- "investigated_by_enrichment": 650,
+ "investigated_by_enrichment": 763,
  "enrichment_verdicts": {
   "enriched": 240,
   "not_found": 215,
   "closed": 5,
   "confirmed": 52,
-  "new_record": 140,
+  "new_record": 253,
   "recategorised": 1
  },
  "by_city_group": {
   "algiers": {
    "nightlife": 52,
-   "cafes": 206,
-   "culture": 81,
-   "dining": 1022,
-   "outdoors": 71,
-   "activities": 89,
-   "stays": 35
+   "cafes": 210,
+   "culture": 87,
+   "dining": 1035,
+   "outdoors": 81,
+   "activities": 90,
+   "stays": 38
   },
   "annaba": {
    "culture": 19,
    "outdoors": 30,
    "activities": 31,
    "stays": 19,
-   "nightlife": 7,
+   "nightlife": 9,
    "dining": 120,
    "cafes": 12
   },
@@ -52,19 +52,21 @@
    "activities": 20,
    "dining": 163,
    "cafes": 113,
-   "nightlife": 5
+   "nightlife": 8
   },
   "biskra": {
    "culture": 2,
    "stays": 3,
-   "outdoors": 5
+   "outdoors": 5,
+   "nightlife": 1
   },
   "blida": {
    "outdoors": 5,
-   "activities": 2,
+   "activities": 4,
    "dining": 1,
    "culture": 3,
-   "stays": 2
+   "stays": 2,
+   "nightlife": 1
   },
   "boumerdes": {
    "outdoors": 48,
@@ -79,7 +81,7 @@
    "culture": 32,
    "outdoors": 13,
    "stays": 10,
-   "nightlife": 15,
+   "nightlife": 18,
    "cafes": 60,
    "dining": 159,
    "activities": 20
@@ -102,22 +104,22 @@
    "outdoors": 12,
    "stays": 2,
    "activities": 2,
-   "culture": 2
+   "culture": 3
   },
   "oran": {
-   "nightlife": 31,
-   "dining": 336,
-   "cafes": 94,
-   "culture": 49,
-   "outdoors": 38,
-   "activities": 60,
-   "stays": 21
+   "nightlife": 37,
+   "dining": 360,
+   "cafes": 115,
+   "culture": 55,
+   "outdoors": 45,
+   "activities": 62,
+   "stays": 44
   },
   "setif": {
    "culture": 18,
    "outdoors": 7,
    "activities": 16,
-   "nightlife": 4,
+   "nightlife": 7,
    "stays": 20,
    "dining": 79,
    "cafes": 35
@@ -134,7 +136,7 @@
    "stays": 8,
    "dining": 61,
    "cafes": 12,
-   "activities": 10
+   "activities": 11
   },
   "tizi-ouzou": {
    "outdoors": 34,
@@ -142,23 +144,23 @@
    "activities": 18,
    "culture": 33,
    "dining": 83,
-   "cafes": 22,
-   "nightlife": 2
+   "cafes": 23,
+   "nightlife": 3
   },
   "tlemcen": {
    "culture": 41,
-   "activities": 14,
+   "activities": 15,
    "outdoors": 22,
    "nightlife": 8,
-   "dining": 78,
+   "dining": 80,
    "cafes": 25,
    "stays": 14
   }
  },
  "search_language_share": {
-  "fr": 566,
-  "en": 443,
-  "ar": 247
+  "fr": 712,
+  "en": 592,
+  "ar": 416
  },
  "outings": {
   "partially_verified": 107,

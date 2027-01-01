@@ -1,0 +1,362 @@
+{
+ "city": "blida",
+ "city_name": "Blida",
+ "wilaya": "Blida",
+ "generated": "2027-01-01",
+ "wave": 6,
+ "stream": "eve-west",
+ "researcher_notes": "Wave 6 eve-west: evening venues (group 3) and evening-friendly activities (bowling, karting, escape rooms, cinemas). Search engine returned titles/URLs only; records rest on pages fetched (mostly Tripadvisor listings) or search-result titles. Thin coverage reflects scarce online listings.",
+ "records": [
+  {
+   "id": "dz-blida-blue-lounge",
+   "name": "BLUE Lounge",
+   "record_type": "permanent_venue",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Blida",
+   "address": "Boulvard Larbi Tebessi Pres de la Rue Palestine, Blida 09000",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lounge on Boulevard Larbi Tebessi in Blida whose listing photos show a bar area and a salon with shisha.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos or descriptions reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g2600838-d12082482-Reviews-BLUE_Lounge-Blida_Blida_Province.html",
+     "title": "BLUE LOUNGE, Blida - Restaurant Reviews, Photos & Phone Number - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/foods/Blida-2022320-restaurant/BLUE%20Lounge-46284106",
+     "title": "BLUE Lounge (search result)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "name plus Tripadvisor photo captions 'Le bar' and 'Le Salon & CHICHA'; features not confirmed"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "whether shisha and bar service are current",
+     "price",
+     "coordinates",
+     "current operation"
+    ]
+   },
+   "notes": "Tripadvisor listing unclaimed, 4.5/5 from 2 reviews, no hours or review text; phone listed on the page. Trip.com page could not be fetched."
+  },
+  {
+   "id": "dz-blida-eight-club-b",
+   "name": "Eight Club B",
+   "record_type": "permanent_venue",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Blida",
+   "address": "Join ville, 20 Rue G Cité Mami, Blida 09018",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Pool hall in Cité Mami, Blida, with several pool tables for casual and serious players.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos or descriptions reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/chrea-national-park/nightclub/eight-club-b",
+     "title": "Eight Club B: The Ultimate Pool Hall Experience in Blida (Evendo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Evendo files it under nightclub but describes a pool hall; recorded as gaming"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operation"
+    ]
+   },
+   "notes": "Evendo: 5.0 from 1 Google review; no hours."
+  },
+  {
+   "id": "dz-blida-bowling-promosim",
+   "name": "Bowling Promosim",
+   "name_alt": {
+    "ar": "بولينغ بروموسيم"
+   },
+   "record_type": "permanent_venue",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Blida",
+   "address": "29 Boulevard Mohamed Boudiaf, Blida 09000",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "bowling",
+   "secondary_categories": [
+    "gaming",
+    "cinema"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Bowling in the Promosim building on Boulevard Mohamed Boudiaf, Blida, listed by Tripadvisor as the city's bowling alley; a reviewer noted a restaurant, cafeteria and 4D cinema in the building.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Tripadvisor shows only Friday 15:00-23:00",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos or descriptions reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g2600838-d19647253-Reviews-Promosim-Blida_Blida_Province.html",
+     "title": "Promosim - All You SHOULD Know Before Going (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tripadvisor.com/Attractions-g2600838-Activities-c56-t128-Blida_Blida_Province.html",
+     "title": "THE BEST Blida Bowling Alleys - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.echoroukonline.com/%d9%85%d8%b1%d9%83%d8%a8-promo-sim-%d8%b1%d9%8a%d8%a7%d8%b6%d8%a9-%d8%b1%d8%a7%d8%ad%d8%a9%d8%8c-%d9%85%d8%aa%d8%b9%d8%a9-%d9%88%d8%aa%d8%b3%d9%84%d9%8a%d8%a9/amp",
+     "title": "Echorouk: مركب Promo Sim رياضة، راحة، متعة وتسلية (search result; page served unrelated content)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "one Dec 2019 review ('Best bowling place in Blida') and nine photos captioned 'Bowling Promosim Blida'"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether bowling still operates (evidence dates from 2019)",
+     "full opening hours",
+     "prices",
+     "whether the 4D cinema still runs",
+     "coordinates"
+    ]
+   },
+   "notes": "Single Tripadvisor review (Mohamed Baouch, 12 Dec 2019) mentions a restaurant, cafeteria and a 4D cinema in the Promosim building. An Echorouk article slug names a 'Promo Sim' sports-and-leisure complex, but the fetched page showed unrelated text, so nothing from it is used beyond the name."
+  }
+ ]
+}

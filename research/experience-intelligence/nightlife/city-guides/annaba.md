@@ -2,7 +2,7 @@
 
 Generated 2026-12-31 from places/algeria/annaba.json and nightlife/recurring-events.json. Confidence is per record; 'low' means check before recommending.
 
-8 venues (2 high, 3 medium, 3 low confidence).
+10 venues (2 high, 3 medium, 5 low confidence).
 
 ## Venues
 
@@ -13,17 +13,19 @@ Generated 2026-12-31 from places/algeria/annaba.json and nightlife/recurring-eve
 | Mazazik Jet 7 | nightclub | Belvédère beach | DJs, occasional guest-DJ themed nights (directory) | 22:00–05:00 daily (directory) | medium | unknown |
 | Sky Lounge Annaba | lounge | Corniche (Rizzi Amor beach) |  | unknown | medium | unknown |
 | The D&K Lounge | lounge |  |  | unknown | medium | unknown |
+| Bar Maxime's | bar |  |  | unknown | low | unknown |
 | Bar es Safir | bar | Annaba |  | unknown | low | unknown |
 | Casa del Río | tea_room | Annaba |  | unknown | low | unknown |
 | Le Bamako | lounge | Annaba |  | unknown | low | unknown |
+| Sekranin | bar | Cité (Annaba) |  | unknown | low | unknown |
 
 ## What still needs checking
 
-- coordinates (4 venues)
-- opening hours (4 venues)
+- opening hours (6 venues)
+- coordinates (5 venues)
+- address (4 venues)
 - alcohol (3 venues)
-- address (3 venues)
 - operating status (3 venues)
 - shisha (2 venues)
+- current operation (2 venues)
 - drinks served and prices (1 venues)
-- DJ nights schedule (1 venues)

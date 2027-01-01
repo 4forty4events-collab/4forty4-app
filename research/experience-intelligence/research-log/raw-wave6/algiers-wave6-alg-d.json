@@ -1,0 +1,1689 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Alger",
+ "generated": "2027-01-01",
+ "wave": 6,
+ "stream": "alg-d",
+ "researcher_notes": "Wave 6 stream alg-d: communes Casbah, El Mouradia, Bouzareah, Bologhine, Bachdjerrah, El Magharia. Arabic-first searches. Places already in algiers.json skipped.",
+ "records": [
+  {
+   "id": "dz-algiers-citadelle-dar-es-soltane-palais-du-dey",
+   "name": "Citadel of Algiers (Dar Es-Soltane) and Palace of the Dey",
+   "name_alt": {
+    "fr": "Citadelle d'Alger (Dar Es-Soltane) – Palais du Dey",
+    "ar": "قلعة الجزائر (دار السلطان) – قصر الداي"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Casbah",
+   "address": "Boulevard Mohamed Taleb, upper Casbah",
+   "location": {
+    "lat": 36.78438,
+    "lng": 3.05488,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "museum",
+    "religious_site",
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The 16th-century fortress at the top of the Casbah where the deys governed from 1817; the Dey's Mosque, gunpowder store and Djamaa El Berrani are open to visitors while the palaces are restored.",
+   "atmosphere": [
+    "historic",
+    "ottoman"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Thu, Sat–Sun 08:30–16:00; Fri 08:30–12:00 and 14:00–16:00 (Google profile via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.horizons.dz/language/ar/2024/06/%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A8%D8%A7%D9%84%D9%82%D8%B5%D8%A8%D8%A9-%D9%85%D9%88%D9%82%D8%B9-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%88%D8%A3%D8%AB/",
+     "title": "قلعة الجزائر بالقصبة.. موقع تاريخي وأثري عالمي ومقصد سياحي – Horizons (June 2024)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Palace_of_the_Dey",
+     "title": "Palace of the Dey – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s3",
+     "url": "https://evendo.com/locations/algeria/algiers/casbah/landmark/palace-of-the-dey",
+     "title": "Palace of the Dey – Evendo (Google profile data: 4.4/5, 113 reviews)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "Google Business Profile hours relayed by Evendo; may cover only the open parts"
+    },
+    "access": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "June 2024: Dey's Mosque, gunpowder store and Djamaa El Berrani open; palaces under restoration, handover expected Dec 2024"
+    },
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "decoded from the Google plus code Q3M3+QX4 shown on Evendo"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "which parts are open after the 2024–2026 restoration",
+     "entry fee",
+     "hours"
+    ]
+   },
+   "notes": "Horizons (June 2024) says the Dey's and Beys' palaces were still under restoration with handover expected December 2024; current state not confirmed. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-le-repere-casbah",
+   "name": "Le Repère (Casbah)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Casbah",
+   "address": "Rue Sidi Ramdane, Casbah",
+   "location": {
+    "lat": 36.78613,
+    "lng": 3.05825,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "b4813c6f-173b-4cbb-9088-c0b697e2bfd7",
+   "short_reason": "Casbah restaurant on Rue Sidi Ramdane rated 4.8 from 555 reviews on Restaurant Guru, listed for seafood and Algerian cooking; lunch only.",
+   "atmosphere": [
+    "traditional"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Thu, Sat–Sun 11:00–16:30; Fri closed (Google profile via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Casbah",
+     "title": "Restaurantes en Casbah – Restaurant Guru (Le Repère 4.8, 555 reviews, Place des Martyrs area)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/algiers/casbah/restaurant/le-repere",
+     "title": "Le Repère – Evendo (Google profile: 4.3/5, 311 reviews)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "decoded from the Google plus code Q3P5+F8W shown on Evendo"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "exact location",
+     "whether seafood or traditional menu dominates"
+    ]
+   },
+   "notes": "Distinct from Le Repère in Draria. existing_venue_id is the catalogue row 'LE REPÈRE' (Alger Centre, cafe) – name match only, check. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-relai-casbah",
+   "name": "Relai Casbah",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Casbah",
+   "address": null,
+   "location": {
+    "lat": 36.7855,
+    "lng": 3.0595,
+    "precision": "approximate"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": "a2a88b9c-3c02-41c5-83fd-168d72ed9a14",
+   "short_reason": "Coffee shop inside the Casbah rated 4.7 from 34 Google reviews, open from early morning to late evening.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Thu, Sat–Sun 07:00–23:00; Fri 09:00–22:00 (Google profile via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/algiers/casbah/shop/relai-casbah",
+     "title": "Relai Casbah – Evendo (Google profile: coffee shop, 4.7/5, 34 reviews)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Casbah commune area only; no venue pin found"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "prices",
+     "what it serves"
+    ]
+   },
+   "notes": "Evendo's descriptive text (decor, terrace view) looks auto-generated and was not used. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-djamaa-el-berrani",
+   "name": "Djamaa El Berrani (Berrani Mosque)",
+   "name_alt": {
+    "fr": "Mosquée El Berrani",
+    "ar": "جامع البراني"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Casbah",
+   "address": "Rue Bab Jdid, facing the entrance of Dar Es-Soltane (upper Casbah)",
+   "location": {
+    "lat": 36.7845,
+    "lng": 3.0551,
+    "precision": "approximate"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Ottoman mosque of 1653 at the gate of the Casbah citadel, built for 'outsider' residents, a church under French rule and reconsecrated in 1962; Horizons lists it among the citadel sites open to visitors.",
+   "atmosphere": [
+    "historic",
+    "ottoman"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Berrani_Mosque",
+     "title": "Berrani Mosque – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.horizons.dz/language/ar/2024/06/%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A8%D8%A7%D9%84%D9%82%D8%B5%D8%A8%D8%A9-%D9%85%D9%88%D9%82%D8%B9-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%88%D8%A3%D8%AB/",
+     "title": "قلعة الجزائر بالقصبة – Horizons (June 2024)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s3",
+     "url": "https://news.radioalgerie.dz/ar/node/41711",
+     "title": "إعادة فتح قاعة الصلاة بمسجد البراني بالقصبة – Radio Algérienne (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "placed beside the Citadel entrance, which Wikipedia and Horizons say it faces; not a surveyed pin"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visiting hours for non-worshippers",
+     "exact pin"
+    ]
+   },
+   "notes": "Active mosque; visits outside prayer times should be confirmed. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-zniqet-laarayes-casbah",
+   "name": "Zniqet Laarayes (brides' alley market)",
+   "name_alt": {
+    "fr": "Zenqet Laârayes",
+    "ar": "زنيقة لعرايس"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Casbah",
+   "address": "Lower Casbah, below the arcades of Place des Martyrs",
+   "location": {
+    "lat": 36.7858,
+    "lng": 3.0605,
+    "precision": "approximate"
+   },
+   "primary_category": "souk",
+   "secondary_categories": [
+    "market",
+    "heritage"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Stepped alley market in the lower Casbah where vendors sell bridal trousseau goods: traditional dress, hand-made copper henna bowls and hammam sets.",
+   "atmosphere": [
+    "traditional",
+    "bustling",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aljazeera.net/misc/2018/11/7/%d8%b2%d9%86%d9%8a%d9%82%d8%a9-%d9%84%d8%b9%d8%b1%d8%a7%d9%8a%d8%b3-%d8%aa%d8%ac%d8%a7%d8%b1%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d8%a8%d9%86%d9%83%d9%87%d8%a9-%d9%85%d9%86",
+     "title": "زنيقة لعرايس.. تجارة جزائرية بنكهة من البهجة – Al Jazeera (2018)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.annahar.com/arabic/politics/arabi-world/almaghreb-alarabi/205962/زنيقة-العرايس-الجزائرية-وسط-العاصمة-متحف-لتاريخ-عميق",
+     "title": "زنيقة العرايس الجزائرية وسط العاصمة متحف لتاريخ عميق – Annahar (Feb 2024, search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "lower Casbah near Place des Martyrs per Al Jazeera; not a surveyed pin"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact alley location",
+     "shop hours",
+     "current activity level"
+    ]
+   },
+   "notes": "Al Jazeera (2018) and Annahar (2024) both describe it; no street name given. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-hotel-marhaba-casbah",
+   "name": "Hôtel Marhaba Casbah",
+   "name_alt": {
+    "ar": "فندق مرحبا القصبة"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Casbah",
+   "address": "Rue Ali Tamglit, Casbah, 16000 Alger",
+   "location": {
+    "lat": 36.7857,
+    "lng": 3.0608,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "24-room hotel in the lower Casbah a minute from Ketchaoua Mosque, rated 8.6/10 from 66 guest reviews, with breakfast included.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Listing showed USD 45/night before taxes for a January 2027 date; not converted"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true,
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hoteles.com/en/ho4241408608/marhaba-casbah/",
+     "title": "Marhaba Casbah – Hotels.com listing",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "listing says about one minute's walk from Ketchaoua Mosque; pin placed there"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "whether it has a terrace or restaurant",
+     "exact pin"
+    ]
+   },
+   "notes": "No restaurant or terrace listed; included as a well-reviewed stay inside the Casbah. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-bab-jdid-casbah",
+   "name": "Bab Jdid (the New Gate)",
+   "name_alt": {
+    "fr": "Bab Djedid",
+    "ar": "باب جديد"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Casbah",
+   "address": "Boulevard Mohamed Taleb, upper Casbah",
+   "location": {
+    "lat": 36.78438,
+    "lng": 3.05556,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Historic upper gate of the Casbah beside the citadel, the usual starting point for walking down through the old town; rated 4.3 from 251 Google reviews.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/algiers/casbah",
+     "title": "Casbah – Evendo neighbourhood page ('The new door', historical place, 4.3/5, 251 reviews)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://kupi.com/en/explore/algeria/algiers/the-new-door",
+     "title": "Bab El-Djedid – Kupi",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Berrani_Mosque",
+     "title": "Berrani Mosque – Wikipedia (locates the mosque on Bab Jadid Street)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "decoded from the Google plus code Q3M4+Q6M shown on Kupi"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "date of construction (Kupi's 17th-century claim unverified)",
+     "exact pin"
+    ]
+   },
+   "notes": "Kupi's description (views, dating) reads as auto-generated and was used only for the plus code. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-hotel-atlantis-air-de-france",
+   "name": "Atlantis Alger Air de France (hotel and Le 360 rooftop restaurant)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bouzareah",
+   "address": "37 Rue Ali Remli, Bouzaréah, 16000 Alger",
+   "location": {
+    "lat": 36.785,
+    "lng": 3.03,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "rooftop",
+    "restaurant"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "3.5-star hotel in Air de France rated 8.6/10 from 55 reviews, with Le 360 rooftop restaurant serving breakfast to dinner daily and a rooftop cafeteria.",
+   "atmosphere": [
+    "rooftop"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "couples",
+    "families",
+    "business"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Listing showed GBP 76/night incl. taxes for 3–4 Jan 2027; not converted"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "rooftop": true,
+    "breakfast": true,
+    "view": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.hotels.com/ho3395218560/atlantis-air-de-france",
+     "title": "Atlantis Alger Air De France – Hotels.com listing",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://au.hotels.com/nh676849333481631744/hotels-in-bouzareah-algiers-algeria",
+     "title": "Hotels in Bouzaréah – Hotels.com area page",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "rooftop": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Le 360 rooftop restaurant and rooftop cafeteria named on the listing"
+    },
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Bouzaréah commune area only; street address known but not geocoded"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "whether Le 360 is open to non-guests",
+     "restaurant prices",
+     "exact pin"
+    ]
+   },
+   "notes": "Listing says reservations are required for Le 360. 'View' flag is from rooftop photos on the listing, not a stated sea view. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-bouzareah-mountain-summit",
+   "name": "Bouzaréah heights (Mont Bouzaréah)",
+   "name_alt": {
+    "fr": "Mont Bouzaréah",
+    "ar": "جبل بوزريعة"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bouzareah",
+   "address": null,
+   "location": {
+    "lat": 36.7871714,
+    "lng": 3.0172493,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "hiking"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "At 410 m the highest point of the Algiers coastal hills, overlooking the western Gulf of Algiers and the Mitidja, with the 1890 observatory on its slopes and a cable car up from Oued Koriche.",
+   "atmosphere": [
+    "panoramic",
+    "green"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true,
+    "sunset": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Bouzareah_Mountain",
+     "title": "Bouzareah Mountain – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "a named public viewpoint or access path on the summit",
+     "safety/access"
+    ]
+   },
+   "notes": "Record is the summit area as a viewpoint; CRAAG observatory, Bordj Polignac, Sidi Madjouba and the cable car are separate existing records. Sunset flag is researcher inference from the west-facing outlook. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-stavolta-lounge-casbah",
+   "name": "Stavolta Lounge",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Casbah",
+   "address": null,
+   "location": {
+    "lat": 36.7846,
+    "lng": 3.0552,
+    "precision": "approximate"
+   },
+   "primary_category": "tea_room",
+   "secondary_categories": [
+    "cafe"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Modern tea room a few metres from the Dey's Palace at the top of the Casbah, serving coffee, cakes and house ice creams; useful stop after visiting the citadel.",
+   "atmosphere": [
+    "modern"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "one reviewer paid 850 DZD for a cake and a coffee"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wanderlog.com/place/details/3228763/stavolta-lounge",
+     "title": "STAVOLTA LOUNGE – Wanderlog (review summary)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "single reviewer figure"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "from a review's 'a few metres from the Dey's Palace'"
+    },
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact address",
+     "hours",
+     "whether 'lounge' implies shisha (not stated)",
+     "current operating status"
+    ]
+   },
+   "notes": "Despite the name, the source describes a tea room; no shisha, DJ or nightlife evidence. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-cannelos-el-magharia",
+   "name": "Cannelos",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Magharia",
+   "address": "Cité Mer et Soleil, El Magharia",
+   "location": {
+    "lat": 36.734,
+    "lng": 3.108,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria-restaurant in Cité Mer et Soleil rated 4.7 from about 120 Restaurant Guru votes, the best-rated sit-down option in El Magharia.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Magharia",
+     "title": "Restaurantes en El Magharia – Restaurant Guru (CANNELOS 4.7, 116–128 votes)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "commune centroid used in the existing El Magharia record; venue not pinned"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "hours",
+     "prices",
+     "current operating status"
+    ]
+   },
+   "notes": "Single directory source. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-giardiniera-el-magharia",
+   "name": "Giardiniera",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Magharia",
+   "address": "Cité Mer et Soleil, El Magharia",
+   "location": {
+    "lat": 36.734,
+    "lng": 3.108,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "c12b3df8-c0c4-4bbe-a718-cb72a6fa89fd",
+   "short_reason": "Pizzeria in Cité Mer et Soleil rated 4.0 from about 50 Restaurant Guru votes.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Magharia",
+     "title": "Restaurantes en El Magharia – Restaurant Guru (Giardiniera 4.0, 43–59 votes)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "commune centroid; venue not pinned"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "hours",
+     "prices",
+     "current operating status"
+    ]
+   },
+   "notes": "existing_venue_id is a name-only catalogue match ('Giardiniera', Algiers). [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-place-des-martyrs",
+   "name": "Place des Martyrs (Martyrs' Square)",
+   "name_alt": {
+    "fr": "Place des Martyrs",
+    "ar": "ساحة الشهداء"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Casbah",
+   "address": "Boulevard Amilcar Cabral, at the foot of the Casbah",
+   "location": {
+    "lat": 36.7846,
+    "lng": 3.06238,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "district",
+    "viewpoint"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "17c1aa2e-d110-4929-b0fe-9606630b2e0d",
+   "short_reason": "The historic square at the foot of the Casbah, with its own metro station, Djemaa El Djedid and Ketchaoua nearby; the usual meeting point for Casbah walking tours (4.4 from 3,257 reviews).",
+   "atmosphere": [
+    "bustling",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Open 24 hours (public square)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/algiers/casbah/landmark/martyrs-square",
+     "title": "Martyrs' Square – Evendo (Google profile: 4.4/5, 3,257 reviews)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aljazeera.net/travel/2025/11/18/القصبة-الجزائر-المدينة-العتيقة-سياح",
+     "title": "القصبة.. قلب الجزائر العاصمة ومتحفها العابر للأزمنة – Al Jazeera (Nov 2025)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "decoded from the Google plus code Q3M6+RXP shown on Evendo"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact pin"
+    ]
+   },
+   "notes": "The metro archaeological crypt beneath the square is a separate existing record (dz-algiers-place-des-martyrs-archaeological-crypt). Al Jazeera says most guided tours start from the Ketchaoua square beside it. [wave 6, alg-d]"
+  },
+  {
+   "id": "dz-algiers-mersem-amore-e-mentalita-casbah",
+   "name": "Mersem Amore e Mentalita",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Casbah",
+   "address": "7 Rue Abderrahmane Arbadji, Casbah, 16000 Alger",
+   "location": {
+    "lat": 36.7855,
+    "lng": 3.0595,
+    "precision": "approximate"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "shopping"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Small gift shop inside the Casbah rated 5.0 from 72 Google reviews, open in the afternoons; a stop for souvenirs on a Casbah walk.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 14:00–17:30 (Google profile via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/algiers/casbah/shop/mersem-amore-e-mentalita",
+     "title": "Mersem Amore e Mentalita – Evendo (Google profile: gift shop, 5.0/5, 72 reviews)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Casbah commune area; street address not geocoded"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "what it sells (Evendo's list of crafts may be auto-generated)",
+     "exact pin",
+     "hours"
+    ]
+   },
+   "notes": "Only Google's 'gift shop' category is relied on. [wave 6, alg-d]"
+  }
+ ]
+}

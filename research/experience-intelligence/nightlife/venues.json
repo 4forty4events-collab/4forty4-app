@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-31",
  "note": "Index of permanent evening/nightlife venues. Full records live in places/algeria/{city}.json under the same id.",
- "count": 129,
+ "count": 150,
  "records": [
   {
    "id": "dz-algiers-sheraton-1001-nuits",
@@ -3802,6 +3802,58 @@
    ]
   },
   {
+   "id": "dz-annaba-bar-maximes",
+   "name": "Bar Maxime's",
+   "city": "annaba",
+   "neighbourhood": null,
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "address",
+    "coordinates",
+    "opening hours",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/annaba/bar/sekranin"
+   ]
+  },
+  {
    "id": "dz-annaba-bar-es-safir",
    "name": "Bar es Safir",
    "city": "annaba",
@@ -3969,6 +4021,58 @@
    ]
   },
   {
+   "id": "dz-annaba-sekranin",
+   "name": "Sekranin",
+   "city": "annaba",
+   "neighbourhood": "Cité (Annaba)",
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.878938,
+    "lng": 7.720141,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "what kind of venue it actually is",
+    "opening hours",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/annaba/bar/sekranin"
+   ]
+  },
+  {
    "id": "dz-bejaia-beau-rivage-night-club",
    "name": "Beau-Rivage Night Club",
    "city": "bejaia",
@@ -4098,6 +4202,68 @@
     "https://www.tiktok.com/@bileltacchini/video/7534439153140911378",
     "https://www.snapchat.com/place/paradise-beach-club-dz/f0f7cab0-1dec-11ef-b8af-7bd248aabac5",
     "https://winrouh.com/activite/paradise-beach-club-lentree-boukhelifa"
+   ]
+  },
+  {
+   "id": "dz-bejaia-bar-restaurant-au-savoury",
+   "name": "Bar Restaurant Au Savoury",
+   "city": "bejaia",
+   "neighbourhood": "Béjaïa",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 11:00–23:00 (directory listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.753988,
+    "lng": 5.085828,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "whether alcohol is served",
+    "current hours",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/bejaia/best-bars"
    ]
   },
   {
@@ -4266,6 +4432,235 @@
    "source_urls": [
     "https://evendo.com/locations/algeria/bejaia/bar/bar-restaurant-youcef-la-zone",
     "https://evendo.com/locations/algeria/bejaia/best-bars"
+   ]
+  },
+  {
+   "id": "dz-bejaia-club-chicha-boukhelifa",
+   "name": "Club Chicha",
+   "city": "bejaia",
+   "neighbourhood": "Boukhelifa",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Tue–Sat open 24 hours per directory; Sun–Mon not listed",
+    "opening_days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.676187,
+    "lng": 5.139797,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "what the venue offers (shisha café vs club)",
+    "whether it is seasonal",
+    "hours",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/bejaia/best-nightclubs"
+   ]
+  },
+  {
+   "id": "dz-bejaia-le-dauphin-bar-restaurant-souk-oufella",
+   "name": "Le Dauphin Bar & Restaurant",
+   "city": "bejaia",
+   "neighbourhood": "Souk Oufella",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.583387,
+    "lng": 4.658797,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "whether it serves alcohol",
+    "opening hours",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://uk.trip.com/travel-guide/foods/Souk-Oufella-1714655-restaurant/Le%20Dauphin%20Bar%20%26%20Restaurant-143399240"
+   ]
+  },
+  {
+   "id": "dz-biskra-havana-lounge-cafe",
+   "name": "Havana Lounge & Cafe",
+   "city": "biskra",
+   "neighbourhood": "Biskra",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "cafe"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "possibly_closed",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "whether it still operates",
+    "address",
+    "hours",
+    "what it serves (shisha, coffee)"
+   ],
+   "source_urls": [
+    "https://www.tripadvisor.com/Restaurant_Review-g2054571-d12687973-Reviews-Havana_Lounge_Cafe-Biskra_Biskra_Province.html"
+   ]
+  },
+  {
+   "id": "dz-blida-blue-lounge",
+   "name": "BLUE Lounge",
+   "city": "blida",
+   "neighbourhood": "Blida",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "opening hours",
+    "whether shisha and bar service are current",
+    "price",
+    "coordinates",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://www.tripadvisor.com/Restaurant_Review-g2600838-d12082482-Reviews-BLUE_Lounge-Blida_Blida_Province.html",
+    "https://uk.trip.com/travel-guide/foods/Blida-2022320-restaurant/BLUE%20Lounge-46284106"
    ]
   },
   {
@@ -4735,6 +5130,59 @@
    ]
   },
   {
+   "id": "dz-constantine-arwah-zouaghi",
+   "name": "Arwah",
+   "city": "constantine",
+   "neighbourhood": "Zouaghi",
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.342687,
+    "lng": 6.611453,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "what kind of venue it actually is",
+    "opening hours",
+    "whether alcohol is served",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/constantine/zouaghi/bar/arwah"
+   ]
+  },
+  {
    "id": "dz-constantine-beskri",
    "name": "BESKRI",
    "city": "constantine",
@@ -4841,6 +5289,59 @@
    ],
    "source_urls": [
     "https://evendo.com/locations/algeria/constantine/bar/boukadou"
+   ]
+  },
+  {
+   "id": "dz-constantine-bukayra",
+   "name": "Bukayra",
+   "city": "constantine",
+   "neighbourhood": null,
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.357013,
+    "lng": 6.639016,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "what kind of venue it actually is",
+    "neighbourhood",
+    "opening hours",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/constantine/bar/bukayra"
    ]
   },
   {
@@ -5064,6 +5565,58 @@
    ],
    "source_urls": [
     "https://evendo.com/locations/algeria/constantine/zouaghi/nightclub/chicha-club"
+   ]
+  },
+  {
+   "id": "dz-constantine-oussama-pub-zouaghi",
+   "name": "Oussama Pub",
+   "city": "constantine",
+   "neighbourhood": "Zouaghi",
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "exact address",
+    "coordinates",
+    "opening hours",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/constantine/zouaghi/bar/arwah"
    ]
   },
   {
@@ -5358,6 +5911,61 @@
     "https://www.algerie360.com/viree-estivale-sur-le-littoral-oranais-un-feston-de-belles-plages-de-sable-fin/",
     "https://guides.travel.sygic.com/production/en/Oran",
     "https://newlinesmag.com/reportage/the-bawdy-rai-music-of-oran-reflects-the-citys-pluralist-past/"
+   ]
+  },
+  {
+   "id": "dz-oran-cabaret-cesar",
+   "name": "Cabaret César",
+   "city": "oran",
+   "neighbourhood": "Aïn El Turk",
+   "primary_category": "cabaret",
+   "secondary_categories": [
+    "live_music"
+   ],
+   "atmosphere": [],
+   "music_entertainment": "Raï (young singers), per Petit Futé",
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.7433,
+    "lng": -0.7675,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "current operation",
+    "opening nights and hours",
+    "entry price",
+    "exact coordinates"
+   ],
+   "source_urls": [
+    "https://www.petitfute.com/v74021-ain-el-turk/c1169-s-amuser-sortir/"
    ]
   },
   {
@@ -6871,6 +7479,115 @@
    ]
   },
   {
+   "id": "dz-oran-chicha-silver-oran",
+   "name": "Chicha Silver Oran",
+   "city": "oran",
+   "neighbourhood": "Oran",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/silveroran31/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "address",
+    "opening hours",
+    "current operation",
+    "atmosphere"
+   ],
+   "source_urls": [
+    "https://www.facebook.com/silveroran31/"
+   ]
+  },
+  {
+   "id": "dz-oran-chicha-vendome-hype-lounge",
+   "name": "Chicha Vendôme (The Hype Lounge)",
+   "city": "oran",
+   "neighbourhood": "Oran",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/lehypelounge/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "city/address confirmation",
+    "opening hours",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://www.facebook.com/lehypelounge/"
+   ]
+  },
+  {
    "id": "dz-oran-djawhara-ain-el-turk",
    "name": "Djawhara (Aïn El Turk)",
    "city": "oran",
@@ -7033,6 +7750,61 @@
     "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
     "https://guides.travel.sygic.com/production/en/Oran",
     "https://www.petitfute.co.uk/v74020-bou-sfer/c1169-s-amuser-sortir/c1048-spectacles/1631874-cabaret-murdjadjo-plus.html"
+   ]
+  },
+  {
+   "id": "dz-oran-le-prestige-lounge",
+   "name": "Le Prestige Lounge",
+   "city": "oran",
+   "neighbourhood": "Oran",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/leprestige31/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "whether the two pages are one venue",
+    "address",
+    "opening hours"
+   ],
+   "source_urls": [
+    "https://www.facebook.com/leprestige31/",
+    "https://www.facebook.com/prestigechichaclub/"
    ]
   },
   {
@@ -7223,6 +7995,114 @@
    ]
   },
   {
+   "id": "dz-oran-nostra-chicha-club",
+   "name": "Nostra Chicha Club",
+   "city": "oran",
+   "neighbourhood": "Oran",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/nostraoran/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "address",
+    "opening hours",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://www.facebook.com/nostraoran/"
+   ]
+  },
+  {
+   "id": "dz-oran-pacha-lounge-oran",
+   "name": "Pacha Lounge Oran",
+   "city": "oran",
+   "neighbourhood": "Oran",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/pachaloungeoran/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "address",
+    "opening hours",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://www.facebook.com/pachaloungeoran/"
+   ]
+  },
+  {
    "id": "dz-oran-q-lounge-coffee",
    "name": "Q Lounge Coffee",
    "city": "oran",
@@ -7405,6 +8285,117 @@
    ]
   },
   {
+   "id": "dz-setif-chicha-a-setif",
+   "name": "Chicha à Sétif",
+   "city": "setif",
+   "neighbourhood": "Sétif",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha",
+    "cafe"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.206163,
+    "lng": 5.445297,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "exact name on site",
+    "hours",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/setif/best-bars",
+    "https://evendo.com/locations/algeria/setif/best-nightclubs"
+   ]
+  },
+  {
+   "id": "dz-setif-dar-diaf-club-setif",
+   "name": "Dar Diaf Club Sétif",
+   "city": "setif",
+   "neighbourhood": "Sétif",
+   "primary_category": "cabaret",
+   "secondary_categories": [
+    "nightclub"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.190562,
+    "lng": 5.385359,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "what the venue is (cabaret, hotel club or event hall)",
+    "hours",
+    "entry rules",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/setif/best-nightclubs"
+   ]
+  },
+  {
    "id": "dz-setif-downtown-lounge-setif",
    "name": "Downtown Lounge Sétif",
    "city": "setif",
@@ -7470,6 +8461,60 @@
    ],
    "source_urls": [
     "https://evendo.com/locations/algeria/setif/bar/downtown-lounge-setif"
+   ]
+  },
+  {
+   "id": "dz-setif-restaurant-setifien",
+   "name": "Restaurant Sétifien",
+   "city": "setif",
+   "neighbourhood": "Sétif",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.189412,
+    "lng": 5.408203,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "whether it is a bar or a restaurant",
+    "whether alcohol is served",
+    "hours"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/setif/best-bars"
    ]
   },
   {
@@ -7542,6 +8587,65 @@
    ]
   },
   {
+   "id": "dz-tipaza-tipaza-village-cet",
+   "name": "Tipaza Village (former CET tourist complex)",
+   "city": "tipaza",
+   "neighbourhood": "Tipaza",
+   "primary_category": "other",
+   "secondary_categories": [
+    "hotel",
+    "restaurant"
+   ],
+   "atmosphere": [],
+   "music_entertainment": "Weekly artistic evenings with singer Nawel Iskander reported in May 2025 (genre not stated)",
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "whether weekly evenings continue",
+    "exact location in Tipaza",
+    "hours",
+    "price",
+    "current operation"
+   ],
+   "source_urls": [
+    "https://www.dzair-tube.dz/en/cet-tourist-complex-in-tipaza-exceptional-musical-performances-every-weekend"
+   ]
+  },
+  {
    "id": "dz-tizi-ouzou-jumus-lounge",
    "name": "Jumus Lounge",
    "city": "tizi-ouzou",
@@ -7601,6 +8705,59 @@
    ],
    "source_urls": [
     "https://www.tripadvisor.com/Restaurant_Review-g2602621-d15572261-Reviews-Jumus_lounge-Tizi_Ouzou_Tizi_Ouzou_Province.html"
+   ]
+  },
+  {
+   "id": "dz-tizi-ouzou-mirqis-klub",
+   "name": "MIRQIS KLUB",
+   "city": "tizi-ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.706338,
+    "lng": 4.048453,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "whether it operates as a club",
+    "hours",
+    "entry rules",
+    "music"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/tizi-ouzou/best-nightclubs"
    ]
   },
   {
