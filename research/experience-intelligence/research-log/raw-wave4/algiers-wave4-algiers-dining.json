@@ -1,0 +1,578 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Algiers",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "researcher_notes": "Wave 4 algiers-dining stream: new places surfaced while enriching low-confidence Algiers dining records (Aïn Benian, Bab El Oued, Bab Ezzouar, Ben Aknoun, Birkhadem). Facebook/Instagram pages are robots-blocked, so accounts are cited from search listings only.",
+ "records": [
+  {
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "address": "Algiers Marriott Hotel Bab Ezzouar",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "secondary_categories": [
+    "hotel",
+    "pool"
+   ],
+   "existing_venue_id": null,
+   "atmosphere": [
+    "open-air",
+    "poolside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "tourists",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Every day 11:00-21:00 (hotel page)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": "https://www.marriott.com/en-us/hotels/algmc-algiers-marriott-hotel-bab-ezzouar/dining/",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "notes": "Hotel page copy retrieved Oct 2026; 'open-air poolside setting'. Seasonality inferred from being outdoor — verify. Same hotel: Champions Tavern already in city file; The Address Lobby Bar not recorded. [wave 4, algiers-dining stream]",
+   "id": "dz-algiers-aquapool-bar-marriott-bab-ezzouar",
+   "name": "Aquapool Bar (Algiers Marriott Bab Ezzouar)",
+   "neighbourhood": "Bab Ezzouar",
+   "primary_category": "bar",
+   "purday_category": "nightlife",
+   "short_reason": "Open-air poolside bar in the Algiers Marriott Bab Ezzouar's outdoor leisure area, serving food and drinks 11:00-21:00.",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/algmc-algiers-marriott-hotel-bab-ezzouar/dining/",
+     "title": "Dining at Algiers Marriott Hotel Bab Ezzouar",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "inside the hotel"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "whether open to non-guests",
+     "seasonality",
+     "alcohol"
+    ]
+   }
+  },
+  {
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "address": "Cité EPLF, Bab Ezzouar",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "secondary_categories": [
+    "pizza",
+    "fast_food"
+   ],
+   "existing_venue_id": null,
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Sat-Thu 11:00-22:30; Fri 17:00-00:00 (official TikTok caption)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/sospizza16/",
+    "facebook": null,
+    "tiktok": "https://www.tiktok.com/@sos_pizza",
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "notes": "Order phone in caption: 05 51 41 91 08. Seen via search-result title (2025 post). [wave 4, algiers-dining stream]",
+   "id": "dz-algiers-sos-pizza-eplf-bab-ezzouar",
+   "name": "S.O.S. Pizza (EPLF Bab Ezzouar)",
+   "neighbourhood": "Bab Ezzouar (Cité EPLF)",
+   "primary_category": "restaurant",
+   "purday_category": "restaurant",
+   "short_reason": "Neighbourhood pizzeria in Cité EPLF, Bab Ezzouar, open late on Fridays and delivering around the commune.",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tiktok.com/@sos_pizza/video/7514784307580357894",
+     "title": "S.O.S. Pizza (EPLF Bab Ezzouar) — official TikTok post with address, hours and order phone",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/sospizza16/",
+     "title": "SOS PIZZA (@sospizza16) — Instagram (search result)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "prices"
+    ]
+   }
+  },
+  {
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "secondary_categories": [
+    "seafood"
+   ],
+   "existing_venue_id": null,
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/raislamadrague/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "notes": "Secondary category 'seafood' is an inference from La Madrague port setting. Directory detail page: es.restaurantguru.com/Restaurant-rais-Ain-Benian (not opened). [wave 4, algiers-dining stream]",
+   "id": "dz-algiers-restaurant-rais-la-madrague",
+   "name": "Restaurant Raïs (La Madrague)",
+   "neighbourhood": "La Madrague, Aïn Benian",
+   "primary_category": "restaurant",
+   "purday_category": "restaurant",
+   "short_reason": "Restaurant at La Madrague port in Aïn Benian, listed by Restaurant Guru and with its own La Madrague-named Facebook page.",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Ain-Benian",
+     "title": "Restaurant Guru — Restaurantes en Aïn Benian (lists 'Restaurant rais')",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/raislamadrague/",
+     "title": "Rais Restaurant — Facebook (handle names La Madrague)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s2",
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "area only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine (seafood assumed from port location — verify)",
+     "hours",
+     "prices",
+     "coordinates"
+    ]
+   }
+  },
+  {
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "secondary_categories": [
+    "coworking",
+    "lounge"
+   ],
+   "existing_venue_id": "faf94bbc-25b3-466b-87df-a40884b6c2fa",
+   "atmosphere": [
+    "calm",
+    "cosy",
+    "work-friendly"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "students",
+    "business",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": 350,
+    "max_dzd": 1800,
+    "note": "prices quoted by a creator review (2025)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/erudit_connect_lounge/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "notes": "Matches Purday catalogue row faf94bbc (category nightlife, city Sidi M'Hamed — catalogue commune differs from the creator's '📍Hydra'; verify). Instagram handle from catalogue + creator tag. [wave 4, algiers-dining stream]",
+   "id": "dz-algiers-erudit-connect-lounge",
+   "name": "Érudit Connect Lounge",
+   "neighbourhood": "Hydra",
+   "primary_category": "cafe",
+   "purday_category": "cafe",
+   "short_reason": "Quiet café-lounge in Hydra designed for working solo or meeting people, with focus-music playlists and planned themed events; 350-1,800 DA.",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tiktok.com/@crush.or.crash/video/7503271578009046327",
+     "title": "TikTok creator review: 'ÉRUDIT Connect Lounge 📍Hydra — cozy place to work and connect … Tarifs 350-1800 DA'",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "exact address",
+     "coordinates"
+    ]
+   }
+  },
+  {
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "secondary_categories": [],
+   "existing_venue_id": null,
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/hydracoffeehouse/",
+    "facebook": "https://www.facebook.com/p/Hydracoffeehouse-100089734691031/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "notes": "Only account titles seen; 'specialty-style' is not evidenced — treat short_reason loosely. [wave 4, algiers-dining stream]",
+   "id": "dz-algiers-hydra-coffeehouse",
+   "name": "Hydra Coffeehouse",
+   "neighbourhood": "Hydra",
+   "primary_category": "cafe",
+   "purday_category": "cafe",
+   "short_reason": "Coffee house named after Hydra, with its own Instagram and Facebook accounts (details unverified).",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/hydracoffeehouse/",
+     "title": "Hydra Coffeehouse (@hydracoffeehouse) — Instagram (search result)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/p/Hydracoffeehouse-100089734691031/",
+     "title": "Hydracoffeehouse — Facebook (search result)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area inferred from the name"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "confirm it is in Hydra, Algiers",
+     "address",
+     "hours",
+     "prices"
+    ]
+   }
+  }
+ ]
+}

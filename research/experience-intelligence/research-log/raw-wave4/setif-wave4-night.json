@@ -1,0 +1,264 @@
+{
+ "city": "setif",
+ "city_name": "Sétif",
+ "wilaya": "Sétif",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "researcher_notes": "Wave 4 night stream: new evening and celebration venues (lounges, clubs, rooftops, beach clubs, live music, late cafés) found via French/Arabic/English web search, directories and publications. Instagram/Facebook pages could not be opened (robots), so accounts are cited from search listings only.",
+ "records": [
+  {
+   "id": "dz-setif-downtown-lounge-setif",
+   "name": "Downtown Lounge Sétif",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Centre-ville",
+   "address": "Rue du Fida, Sétif (plus code 5CQ5+883)",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant",
+    "live_music"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Central Sétif lounge-restaurant on rue du Fida mixing Algerian and international dishes, with occasional evening live music.",
+   "atmosphere": [
+    "modern",
+    "relaxed"
+   ],
+   "music_entertainment": "Occasional live music in the evening (directory description)",
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Thu, Sat–Sun 10:00–22:00; closed Friday (directory)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/setif/bar/downtown-lounge-setif",
+     "title": "Downtown Lounge Setif (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "operating status",
+     "shisha",
+     "coordinates (decode plus code)",
+     "prices"
+    ]
+   },
+   "notes": "Directory rating 2.9 from 19 Google reviews; weak recommendation. [wave 4, night stream]"
+  },
+  {
+   "id": "dz-setif-select-lounge-setif",
+   "name": "Select Lounge Sétif",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Cité Gassria (opposite Université Ferhat Abbas)",
+   "address": "Cité Gassria, opposite Université Farhat Abbas, Sétif 19000",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant",
+    "cafe"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Student-area lounge-restaurant opposite Ferhat Abbas University, open until midnight; a reviewer mentions shisha.",
+   "atmosphere": [
+    "casual",
+    "cosy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": 1400,
+    "note": "Up to about 1,400 DZD per person (directory)"
+   },
+   "hours": {
+    "text": "Daily 11:00–00:00 (directory)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Select-Lounge-Setif-100076068246942/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Select-Lounge-Setif-Setif",
+     "title": "Select Lounge Setif (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/p/Select-Lounge-Setif-100076068246942/",
+     "title": "Select Lounge Setif (Facebook page, seen in search results only)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "operating status (newest reviews about 7 years old)",
+     "shisha",
+     "coordinates"
+    ]
+   },
+   "notes": " [wave 4, night stream]"
+  }
+ ]
+}

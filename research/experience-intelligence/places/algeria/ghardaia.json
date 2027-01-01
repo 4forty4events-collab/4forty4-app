@@ -4733,7 +4733,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact address",
      "coordinates",
@@ -4742,7 +4742,15 @@
      "current operation"
     ]
    },
-   "notes": "Restaurant Guru rating 3.3 (30 votes).  [wave 2]"
+   "notes": "Restaurant Guru rating 3.3 (30 votes).  [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Not on the Winrouh Ghardaïa lists. Restaurant Guru only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-pizza-time-47",
@@ -4751,7 +4759,7 @@
    "city": "ghardaia",
    "wilaya": "Ghardaïa",
    "neighbourhood": "Ghardaïa",
-   "address": null,
+   "address": "Ghardaïa 47000",
    "location": {
     "lat": 32.483,
     "lng": 3.667,
@@ -4815,14 +4823,23 @@
      "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh Ghardaïa budget list page with addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "rg_list"
-     ]
+      "rg_list",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -4836,12 +4853,18 @@
       "rg_list"
      ],
      "note": "Status line shown on the list on the day viewed, not a full schedule"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact address",
      "coordinates",
@@ -4850,7 +4873,15 @@
      "current operation"
     ]
    },
-   "notes": "Restaurant Guru rating 3.3 (15 votes).  [wave 2]"
+   "notes": "Restaurant Guru rating 3.3 (15 votes).  [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh lists Pizza Time 47 (4.2 from 3). Restaurant Guru also has a separate \"SNACK TIME47\" page, possibly related.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-mq-daddy",
@@ -4859,12 +4890,12 @@
    "city": "ghardaia",
    "wilaya": "Ghardaïa",
    "neighbourhood": "Ghardaïa",
-   "address": null,
+   "address": "Centre-ville, Ghardaïa 47000",
    "location": {
-    "lat": 32.483,
-    "lng": 3.667,
-    "precision": "city_centre",
-    "source_id": "rg_list"
+    "lat": 32.4905,
+    "lng": 3.6725,
+    "precision": "approximate",
+    "source_id": "w4b"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -4923,14 +4954,31 @@
      "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh Ghardaïa budget list page with addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://winrouh.com/restaurant/mc-daddy-gharda-ia",
+     "title": "Winrouh detail page: MC Daddy",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "rg_list"
-     ]
+      "rg_list",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -4944,12 +4992,25 @@
       "rg_list"
      ],
      "note": "Status line shown on the list on the day viewed, not a full schedule"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact address",
      "coordinates",
@@ -4958,7 +5019,15 @@
      "current operation"
     ]
    },
-   "notes": "Restaurant Guru rating 3.1 (28 votes).  [wave 2]"
+   "notes": "Restaurant Guru rating 3.1 (28 votes).  [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Same fast-food brand as Winrouh \"MC Daddy\". The Winrouh entry has rounded coordinates and a generic address, so location precision is approximate. Duplicate record dz-ghardaia-mc-daddy.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-manona",
@@ -4970,7 +5039,7 @@
    "city": "ghardaia",
    "wilaya": "Ghardaïa",
    "neighbourhood": "Ghardaïa",
-   "address": null,
+   "address": "Hay Oualwalen, W147, Ghardaïa 47000",
    "location": {
     "lat": 32.483,
     "lng": 3.667,
@@ -5035,14 +5104,23 @@
      "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh Ghardaïa budget list page with addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "rg_list"
-     ]
+      "rg_list",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -5056,12 +5134,18 @@
       "rg_list"
      ],
      "note": "Status line shown on the list on the day viewed, not a full schedule"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact address",
      "coordinates",
@@ -5070,7 +5154,15 @@
      "current operation"
     ]
    },
-   "notes": "Restaurant Guru rating 3.1 (80 votes).  [wave 2]"
+   "notes": "Restaurant Guru rating 3.1 (80 votes).  [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh 3.8 from 8; Restaurant Guru 3.1 from 80 votes (fast food, pizzeria).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-lescale-street-food",
@@ -5169,7 +5261,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact address",
      "coordinates",
@@ -5178,7 +5270,15 @@
      "current operation"
     ]
    },
-   "notes": "Restaurant Guru rating 2.8 (140 votes). Mixed ratings; include for evening street food only after checking. [wave 2]"
+   "notes": "Restaurant Guru rating 2.8 (140 votes). Mixed ratings; include for evening street food only after checking. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Possibly the same as Winrouh \"L'Escale In Town\" (Av. du 1er Novembre, pizzeria; 114 vs 140 review counts) but names differ. Not merged; flagged for a check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-al-baik",
@@ -5280,7 +5380,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact address",
      "coordinates",
@@ -5289,7 +5389,15 @@
      "current operation"
     ]
    },
-   "notes": "Restaurant Guru rating 2.8 (14 votes). Not known to be linked to the Saudi chain of the same name. [wave 2]"
+   "notes": "Restaurant Guru rating 2.8 (14 votes). Not known to be linked to the Saudi chain of the same name. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Not on the Winrouh Ghardaïa lists. Restaurant Guru only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-delice",
@@ -5300,10 +5408,10 @@
    "neighbourhood": "Ghardaïa",
    "address": null,
    "location": {
-    "lat": 32.483,
-    "lng": 3.667,
-    "precision": "city_centre",
-    "source_id": "rg_list"
+    "lat": 32.484862,
+    "lng": 3.678266,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -5369,15 +5477,24 @@
      "title": "Délice, Ghardaia - Restaurant Guru (search result)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh Ghardaïa budget list page with addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
       "rg_list",
-      "rg_page"
-     ]
+      "rg_page",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -5391,12 +5508,19 @@
       "rg_list"
      ],
      "note": "Status line shown on the list on the day viewed, not a full schedule"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "Decoded from plus code FMMH+W8R (reference Ghardaïa)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact address",
      "coordinates",
@@ -5405,7 +5529,15 @@
      "current operation"
     ]
    },
-   "notes": "Restaurant Guru rating 2.6 (64 votes).  [wave 2]"
+   "notes": "Restaurant Guru rating 2.6 (64 votes).  [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh 4.0 from 7; Restaurant Guru 2.6 from 64 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-alae-house",
@@ -5504,7 +5636,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact address",
      "coordinates",
@@ -5513,7 +5645,15 @@
      "current operation"
     ]
    },
-   "notes": "Restaurant Guru rating 2.2 (27 votes).  [wave 2]"
+   "notes": "Restaurant Guru rating 2.2 (27 votes).  [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Not on the Winrouh Ghardaïa lists. Restaurant Guru only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-malouk-al-shawarma",
@@ -6163,7 +6303,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact address",
      "coordinates",
@@ -6172,7 +6312,15 @@
      "current operation"
     ]
    },
-   "notes": "Restaurant Guru rating 2.0 (10 votes).  [wave 2]"
+   "notes": "Restaurant Guru rating 2.0 (10 votes).  [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Not on the Winrouh Ghardaïa lists. Restaurant Guru only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-taj-el-hadj-moussa-bakery",
@@ -6249,6 +6397,13 @@
      "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh Ghardaïa budget list page with addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -6267,8 +6422,8 @@
    },
    "verification": {
     "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact address",
      "coordinates",
@@ -6277,7 +6432,16 @@
      "current operation"
     ]
    },
-   "notes": "Restaurant Guru rating 3.4 (15 votes). Category inferred from the shop name; Restaurant Guru shows no type. [wave 2]"
+   "notes": "Restaurant Guru rating 3.4 (15 votes). Category inferred from the shop name; Restaurant Guru shows no type. [wave 2]",
+   "duplicate_of": "dz-ghardaia-mkhbza-ouhlouiat-tadj-alhadj-mousa",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "duplicate_of:dz-ghardaia-mkhbza-ouhlouiat-tadj-alhadj-mousa",
+     "note": "Same bakery: مخبزة وحلويات \"تاج\" الحاج موسى (Restaurant Guru), Winrouh \"Mkhbza Ouhlouiat Tadj Alhadj Mousa\" at GJ2M+5RG.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-boulangerie-hamiter",
@@ -6286,12 +6450,12 @@
    "city": "ghardaia",
    "wilaya": "Ghardaïa",
    "neighbourhood": "Ghardaïa",
-   "address": null,
+   "address": "FJVX+2QG, W147, Ghardaïa",
    "location": {
-    "lat": 32.483,
-    "lng": 3.667,
-    "precision": "city_centre",
-    "source_id": "rg_list"
+    "lat": 32.492562,
+    "lng": 3.649453,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "patisserie",
    "secondary_categories": [
@@ -6350,14 +6514,23 @@
      "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh Ghardaïa budget list page with addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "rg_list"
-     ]
+      "rg_list",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -6371,12 +6544,25 @@
       "rg_list"
      ],
      "note": "Status line shown on the list on the day viewed, not a full schedule"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "Decoded from plus code FJVX+2QG (reference Ghardaïa)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact address",
      "coordinates",
@@ -6385,7 +6571,15 @@
      "current operation"
     ]
    },
-   "notes": "Restaurant Guru rating 2.4 (23 votes).  [wave 2]"
+   "notes": "Restaurant Guru rating 2.4 (23 votes).  [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "On both Winrouh and Restaurant Guru (2.4 from 23).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-lamandine",
@@ -12300,9 +12494,10 @@
    "neighbourhood": "Ghardaïa",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.492113,
+    "lng": 3.650547,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -12352,14 +12547,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -12378,12 +12582,13 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code FMR2+R6V (reference Ghardaïa)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -12392,7 +12597,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.6 (54) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.6 (54) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: عوف للدجاج, 1.7 from 64 votes. Winrouh 4.6 from 54. Ratings conflict.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-l-escale-in-town",
@@ -12403,9 +12616,10 @@
    "neighbourhood": "Ghardaïa",
    "address": "Av. du 1er Novembre, Ghardaïa",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.4743941,
+    "lng": 3.6984635,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -12457,107 +12671,11 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
-    }
-   ],
-   "evidence": {
-    "existence": {
-     "status": "secondary",
-     "source_ids": [
-      "s1"
-     ]
     },
-    "category": {
-     "status": "secondary",
-     "source_ids": [
-      "s1"
-     ]
-    },
-    "price": {
-     "status": "secondary",
-     "source_ids": [
-      "s1"
-     ],
-     "note": "Directory price-band symbol only"
-    },
-    "location": {
-     "status": "secondary",
-     "source_ids": [
-      "s1"
-     ]
-    }
-   },
-   "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
-    "needs_verification": [
-     "exact location/coordinates",
-     "opening hours",
-     "operating status",
-     "price in DZD"
-    ]
-   },
-   "notes": "Ratings shown on list pages: Très bien 4.5 (114) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
-  },
-  {
-   "id": "dz-ghardaia-taqimit-tizefri-n-tacha",
-   "name": "Taqimit Tizefri N Tacha",
-   "record_type": "permanent_venue",
-   "city": "ghardaia",
-   "wilaya": "Ghardaïa",
-   "neighbourhood": "Bounoura",
-   "address": null,
-   "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
-   },
-   "primary_category": "cafe",
-   "secondary_categories": [],
-   "purday_category": "cafe",
-   "existing_venue_id": null,
-   "short_reason": "Café in Bounoura, listed on Winrouh list pages.",
-   "atmosphere": [],
-   "music_entertainment": null,
-   "suitable_for": [],
-   "time_of_day": [],
-   "season": [
-    "all_year"
-   ],
-   "indoor_outdoor": "unknown",
-   "price": {
-    "level": 1,
-    "min_dzd": null,
-    "max_dzd": null,
-    "note": "List-page price band: €"
-   },
-   "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
-   },
-   "reservations": null,
-   "entry_requirements": null,
-   "dress_code": null,
-   "alcohol": "unknown",
-   "moments": {},
-   "aesthetic": {
-    "basis": "not assessed (list-page mention only)"
-   },
-   "links": {
-    "website": null,
-    "instagram": null,
-    "facebook": null,
-    "tiktok": null,
-    "maps": null,
-    "booking": null
-   },
-   "images": [],
-   "sources": [
     {
-     "id": "s1",
-     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
-     "title": "Winrouh restaurant directory list page",
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/l-escale-in-town",
+     "title": "Winrouh detail page: L'escale In Town",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -12585,12 +12703,19 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -12600,7 +12725,171 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.5 (46) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.5 (114) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Pizzeria with takeaway and delivery. Possibly the same as Restaurant Guru \"L'escale Street food\" (2.8 from 140); not merged. Phone +213 659 84 84 59.",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-taqimit-tizefri-n-tacha",
+   "name": "Taqimit Tizefri N Tacha",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura",
+   "address": "FM5Q+QRF, Bounoura",
+   "location": {
+    "lat": 32.4597569,
+    "lng": 3.6891076,
+    "precision": "exact",
+    "source_id": "w4a"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Bounoura, listed on Winrouh list pages.",
+   "atmosphere": [
+    "traditional",
+    "local_decor"
+   ],
+   "music_entertainment": "Live music mentioned in a Google review quoted on Winrouh",
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/taqimit-tizefri-n-tacha",
+     "title": "Winrouh detail page: Taqimit Tizefri N Tacha",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "moments": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.5 (46) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "EXCEPTIONAL CANDIDATE: reviews describe traditional local decor, traditional dishes and a live music performance in Bounoura (Mzab valley). Upstairs has no air conditioning (a summer issue). Single directory, so confidence stays low; worth a local check. Phone +213 562 91 01 08.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-super-gute",
@@ -12609,11 +12898,12 @@
    "city": "ghardaia",
    "wilaya": "Ghardaïa",
    "neighbourhood": "Ghardaïa",
-   "address": null,
+   "address": "GJ2M+5RX, W147, Ghardaïa",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.500487,
+    "lng": 3.634609,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -12689,11 +12979,18 @@
      "status": "secondary",
      "source_ids": [
       "s1"
+     ],
+     "note": "Decoded from plus code GJ2M+5RX (reference Ghardaïa)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -12703,7 +13000,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 5.0 (6) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 5.0 (6) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-monopoly-chicken",
@@ -12714,9 +13019,10 @@
    "neighbourhood": "Ghardaïa",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.500287,
+    "lng": 3.634547,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -12768,14 +13074,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -12794,12 +13109,13 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code GJ2M+4R7 (reference Ghardaïa)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -12808,7 +13124,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 3.9 (31) [Winrouh]. Listed type/cuisine: Viandes & Grillades. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 3.9 (31) [Winrouh]. Listed type/cuisine: Viandes & Grillades. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: 1.8 from 61 votes. Winrouh 3.9 from 31.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-mc-daddy",
@@ -12904,7 +13228,7 @@
    },
    "verification": {
     "last_verified": "2026-12-31",
-    "confidence": "low",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -12913,7 +13237,16 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.6 (7) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.6 (7) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "duplicate_of": "dz-ghardaia-mq-daddy",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "duplicate_of:dz-ghardaia-mq-daddy",
+     "note": "Restaurant Guru \"Mq DADDY\" (3.1 from 28 votes) is the same centre-ville fast food. The Winrouh detail (rounded coordinates, template-like phone) looks low quality.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-oasis-cafe-restaurant",
@@ -12924,9 +13257,10 @@
    "neighbourhood": "Ghardaïa",
    "address": "Place du marché, Ghardaïa",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.491924,
+    "lng": 3.673536,
+    "precision": "approximate",
+    "source_id": "w4a"
    },
    "primary_category": "cafe",
    "secondary_categories": [
@@ -12950,9 +13284,16 @@
     "note": "List-page price band: €"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Mon–Thu, Sun 10:30–22:30; Fri 17:30–22:30; Sat closed (Winrouh listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sun"
+    ],
+    "late_close": false
    },
    "reservations": null,
    "entry_requirements": null,
@@ -12976,6 +13317,13 @@
      "id": "s1",
      "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
      "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/oasis-caf-restaurant-gharda-a",
+     "title": "Winrouh detail page: Oasis Café Restaurant",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -13003,12 +13351,25 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -13018,7 +13379,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.4 (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.4 (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "On the Ghardaïa market square. The Winrouh entry looks template-like (generic text, phone 0661 78 90 12), so coordinates are kept approximate; needs a local check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-explore-ghardaia-tizefri",
@@ -13029,9 +13398,10 @@
    "neighbourhood": "Ghardaïa",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.4877696,
+    "lng": 3.6735387,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -13040,9 +13410,16 @@
    "purday_category": "restaurant",
    "existing_venue_id": null,
    "short_reason": "Restaurant (traditional algerian) in Ghardaïa, listed on Winrouh list pages.",
-   "atmosphere": [],
+   "atmosphere": [
+    "traditional",
+    "relaxed"
+   ],
    "music_entertainment": null,
-   "suitable_for": [],
+   "suitable_for": [
+    "families",
+    "tourists",
+    "groups"
+   ],
    "time_of_day": [],
    "season": [
     "all_year"
@@ -13055,9 +13432,16 @@
     "note": "List-page price band: €"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Mon–Thu, Sat–Sun 09:00–17:00; Fri closed (directory marks hours unverified)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
    },
    "reservations": null,
    "entry_requirements": null,
@@ -13085,6 +13469,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/explore-ghardaia-tizefri",
+     "title": "Winrouh detail page: Explore Ghardaia Tizefri",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -13110,12 +13501,37 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "moments": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "suitable_for": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -13125,7 +13541,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.4 (7) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.4 (7) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "EXCEPTIONAL CANDIDATE: traditional Mozabite table (couscous, maghlouga, bread from a traditional oven, tea). Winrouh tags it traditional, family and cultural. One review reports it closed at lunch despite a phoned booking, so call ahead. Phone +213 550 33 73 93. Single directory.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-miryas",
@@ -13136,9 +13560,10 @@
    "neighbourhood": "Ghardaïa",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.481413,
+    "lng": 3.680266,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -13216,11 +13641,12 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code FMJJ+H46 (reference Ghardaïa)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -13230,7 +13656,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.1 (16) [Winrouh]. Listed type/cuisine: Méditerranéen. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.1 (16) [Winrouh]. Listed type/cuisine: Méditerranéen. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-restaurant-djurdjura",
@@ -13324,10 +13758,22 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -13337,7 +13783,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.0 (8) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.0 (8) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-mkhbza-ouhlouiat-tadj-alhadj-mousa",
@@ -13346,11 +13800,12 @@
    "city": "ghardaia",
    "wilaya": "Ghardaïa",
    "neighbourhood": "Ghardaïa",
-   "address": null,
+   "address": "GJ2M+5RG, W147, Ghardaïa",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.500437,
+    "lng": 3.634578,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "patisserie",
    "secondary_categories": [],
@@ -13400,14 +13855,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -13426,12 +13890,19 @@
      "status": "secondary",
      "source_ids": [
       "s1"
+     ],
+     "note": "Decoded from plus code GJ2M+5RG (reference Ghardaïa)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -13440,7 +13911,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 5.0 (8) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 5.0 (8) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: مخبزة وحلويات \"تاج\" الحاج موسى, 3.4 from 15. Duplicate record dz-ghardaia-taj-el-hadj-moussa-bakery.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-cafeteria-elgosto",
@@ -13503,14 +13982,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1/3?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.3)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -13530,11 +14018,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -13543,7 +14037,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.6 [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.6 [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru p.3 lists \"Café El-gosto\" (café, coffee house).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-marina-burger",
@@ -13635,10 +14137,16 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -13648,7 +14156,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.4 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.4 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh only; the generic address looks template-like.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-safir-sultan",
@@ -13657,11 +14173,12 @@
    "city": "ghardaia",
    "wilaya": "Ghardaïa",
    "neighbourhood": "Ghardaïa",
-   "address": null,
+   "address": "FMMH+GVW, W147, Ghardaïa",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.483863,
+    "lng": 3.679703,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -13715,14 +14232,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -13741,12 +14267,19 @@
      "status": "secondary",
      "source_ids": [
       "s1"
+     ],
+     "note": "Decoded from plus code FMMH+GVW (reference Ghardaïa)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -13755,7 +14288,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.7 (98) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.7 (98) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: \"Sultan & Sefir\", 4.4 from 144 votes, the top place there. Pizzeria-restaurant.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-le-rondpoint",
@@ -13766,9 +14307,10 @@
    "neighbourhood": "Ghardaïa",
    "address": "N1, Ghardaïa",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.481988,
+    "lng": 3.700203,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -13820,14 +14362,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1/2?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.2)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -13846,12 +14397,19 @@
      "status": "secondary",
      "source_ids": [
       "s1"
+     ],
+     "note": "Decoded from plus code FPJ2+Q3W (reference Ghardaïa)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -13860,7 +14418,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.5 (47) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.5 (47) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru p.2: fast food.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-zaim",
@@ -13871,9 +14437,10 @@
    "neighbourhood": "Ghardaïa",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.483663,
+    "lng": 3.679859,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -13925,14 +14492,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -13951,12 +14527,13 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code FMMH+FW9 (reference Ghardaïa)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -13965,7 +14542,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.7 (7) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.7 (7) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: الزعيم Zaim, 1.5 from 59. Winrouh 3.7 from 7.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-liknor-restaurant",
@@ -13976,9 +14561,10 @@
    "neighbourhood": "Bounoura",
    "address": "Av. du 1er Novembre, Bounoura",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.476937,
+    "lng": 3.693453,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -14054,11 +14640,24 @@
      "status": "secondary",
      "source_ids": [
       "s1"
+     ],
+     "note": "Decoded from plus code FMGV+Q9G (reference Bounoura)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -14068,7 +14667,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.9 (1) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.9 (1) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh only (1 review).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-patisseries-hadboune",
@@ -14077,11 +14684,12 @@
    "city": "ghardaia",
    "wilaya": "Ghardaïa",
    "neighbourhood": "Ghardaïa",
-   "address": null,
+   "address": "FJVW+GJ2, W147, Ghardaïa",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.493762,
+    "lng": 3.646516,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "patisserie",
    "secondary_categories": [],
@@ -14157,11 +14765,18 @@
      "status": "secondary",
      "source_ids": [
       "s1"
+     ],
+     "note": "Decoded from plus code FJVW+GJ2 (reference Ghardaïa)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -14171,7 +14786,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.5 (3) [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.5 (3) [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-tizefri",
@@ -14182,9 +14805,10 @@
    "neighbourhood": "Bounoura",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.4859105,
+    "lng": 3.6977393,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -14193,7 +14817,10 @@
    "purday_category": "restaurant",
    "existing_venue_id": null,
    "short_reason": "Restaurant (pizzeria) in Bounoura, listed on Winrouh list pages.",
-   "atmosphere": [],
+   "atmosphere": [
+    "cosy",
+    "warm_decor"
+   ],
    "music_entertainment": null,
    "suitable_for": [],
    "time_of_day": [],
@@ -14208,9 +14835,17 @@
     "note": "List-page price band: €€"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Mon–Wed, Sat–Sun 10:00–23:00; Thu 10:00–12:00; Fri 17:00–23:00 (Winrouh listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
    },
    "reservations": null,
    "entry_requirements": null,
@@ -14234,6 +14869,13 @@
      "id": "s1",
      "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
      "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/tizefri",
+     "title": "Winrouh detail page: Tizefri",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -14261,12 +14903,25 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -14276,7 +14931,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.3 (5) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.3 (5) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Listed as a pizzeria, but reviews praise the tea, lait de poule and traditional sweets (qalb ellouz, takerwait) in a cosy room. Coordinates fall in Bounoura. Possibly related to \"Taqimit Tizefri N Tacha\" and \"Explore Ghardaia Tizefri\" (same Tizefri name); not merged.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-restaurant-beni-isguen",
@@ -14285,7 +14948,7 @@
    "city": "ghardaia",
    "wilaya": "Ghardaïa",
    "neighbourhood": "Bounoura",
-   "address": null,
+   "address": "Beni Isguen, Ghardaïa",
    "location": {
     "lat": null,
     "lng": null,
@@ -14370,10 +15033,22 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -14383,7 +15058,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.1 (1) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.1 (1) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh only (1 review).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-cafeteria-keddici",
@@ -14394,9 +15077,10 @@
    "neighbourhood": "Ghardaïa",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.497262,
+    "lng": 3.681297,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "cafe",
    "secondary_categories": [],
@@ -14472,11 +15156,12 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code FMWJ+WG3 (reference Ghardaïa)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -14486,7 +15171,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.0 (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.0 (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh only (1 review).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-fastfood-amidoll",
@@ -14497,9 +15190,10 @@
    "neighbourhood": "Ghardaïa",
    "address": "N1, Ghardaïa",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.486337,
+    "lng": 3.697484,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -14549,14 +15243,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -14575,12 +15278,19 @@
      "status": "secondary",
      "source_ids": [
       "s1"
+     ],
+     "note": "Decoded from plus code FMPW+GXQ (reference Ghardaïa)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -14589,7 +15299,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.8 (9) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.8 (9) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: 1.7 from 23 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-miluna",
@@ -14598,11 +15316,12 @@
    "city": "ghardaia",
    "wilaya": "Ghardaïa",
    "neighbourhood": "Ghardaïa",
-   "address": null,
+   "address": "FJXP+5G4, W147, Ghardaïa",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.497887,
+    "lng": 3.636328,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "patisserie",
    "secondary_categories": [],
@@ -14678,11 +15397,18 @@
      "status": "secondary",
      "source_ids": [
       "s1"
+     ],
+     "note": "Decoded from plus code FJXP+5G4 (reference Ghardaïa)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -14692,7 +15418,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-naaim-shop",
@@ -14795,7 +15529,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Winrouh gives only \"Ghardaïa\". No other source found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-art-bites",
@@ -14806,9 +15548,10 @@
    "neighbourhood": "Ghardaïa",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.4858467,
+    "lng": 3.6762972,
+    "precision": "exact",
+    "source_id": "w4b"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -14830,9 +15573,16 @@
     "note": null
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Mon–Thu, Sat–Sun 10:00–21:00; Fri closed (directory marks hours unverified)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
    },
    "reservations": null,
    "entry_requirements": null,
@@ -14858,14 +15608,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1/3?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.3)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://winrouh.com/restaurant/art-bites-gharda-a",
+     "title": "Winrouh detail page: Art Bites",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -14876,13 +15643,20 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4b"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -14891,7 +15665,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 5.0 (3) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 5.0 (3) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru p.3 lists Art Bites as a Mexican restaurant. Winrouh calls it general cuisine with daily specials; 0 reviews.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-chicken-family",
@@ -14900,11 +15682,12 @@
    "city": "ghardaia",
    "wilaya": "Ghardaïa",
    "neighbourhood": "Ghardaïa",
-   "address": null,
+   "address": "FJVV+QMQ, Ghardaïa",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 32.494453,
+    "lng": 3.6441611,
+    "precision": "exact",
+    "source_id": "w4b"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -14926,9 +15709,16 @@
     "note": null
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Mon–Thu, Sat–Sun 08:30–22:00; Fri closed (directory marks hours unverified)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
    },
    "reservations": null,
    "entry_requirements": null,
@@ -14954,14 +15744,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1/3?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.3)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://winrouh.com/restaurant/chicken-family-gharda-a",
+     "title": "Winrouh detail page: Chicken Family",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -14972,13 +15779,26 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4b"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -14987,7 +15807,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 5.0 (6) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 5.0 (6) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru p.3: \"Chicken Family دجاج العائلة\". Phone +213 669 70 90 46.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-karantika-makouda-ghardaia",
@@ -15088,7 +15916,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 8.2/10 tripbase [Tripbase]. Listed type/cuisine: Traditional street food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 8.2/10 tripbase [Tripbase]. Listed type/cuisine: Traditional street food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Not on the Winrouh or Restaurant Guru Ghardaïa lists seen. Tripbase only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-ghardaia-khaimat-en-nawras-al-nawras-tent-for-sweets-and",
@@ -15595,6 +16431,396 @@
     ]
    },
    "notes": "Ratings shown on list pages: 3.0 (2) Tripadvisor [Tripadvisor]. Wave 3 dining-b list-page harvest. [wave 3]"
+  },
+  {
+   "id": "dz-ghardaia-taziri-maison-d-hotes",
+   "name": "Taziri Maison d'hôtes",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Palmeraie de Beni Isguen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse",
+    "palm_grove_stay"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Guesthouse in the Beni Isguen palm grove offering stays and organised visits for an immersive M'zab valley experience.",
+   "atmosphere": [
+    "traditional",
+    "peaceful"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "tourists",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Phone/WhatsApp +213 784 53 43 43 or online form.",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/taziri_maison_dhotes",
+    "facebook": "https://www.facebook.com/profile.php?id=61567216449874",
+    "tiktok": "https://www.tiktok.com/@taziri.maison.dht",
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://destination-algeria.com/guide-ultime/taziri/",
+     "title": "Destination Algeria guide: Taziri Maison d'hôtes à Beni Isguen (updated Dec 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/taziri_maison_dhotes",
+     "title": "Taziri maison d'hôtes – Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "room prices",
+     "what the organised stays include",
+     "coordinates"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-ghardaia-maison-d-hote-tajami",
+   "name": "Maison d'hôte Tajami",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Guesthouse in Ghardaïa listed in a local directory.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dz.arabplaces.com/algeria/maison-dhote-tajami-632688",
+     "title": "ArabPlaces: maison d'hôte tajami, Ghardaïa",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "location in the valley",
+     "prices",
+     "official page"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-ghardaia-complex-ajim",
+   "name": "Complex Ajim",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "tourist_complex"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Tourist complex (مركب أجيم السياحي) in Ghardaïa listed as a coffee house on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1/3?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.3)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-level only, from the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Restaurant Guru p.3 only, no rating. Name says tourist complex; may have more facilities. Needs a check. [wave 4, other-dining] [wave 4]",
+   "name_alt": {
+    "ar": "مركب أجيم السياحي"
+   }
+  },
+  {
+   "id": "dz-ghardaia-restaurant-grand-sahara",
+   "name": "Restaurant Grand Sahara",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Ghardaïa listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1/3?list_filters=1",
+     "title": "Restaurant Guru: places to eat in Ghardaïa (list p.3)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-level only, from the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Restaurant Guru p.3 only, no rating. [wave 4, other-dining] [wave 4]"
   }
  ],
  "waves": [
@@ -15611,6 +16837,11 @@
    "wave": 3,
    "generated": "2026-12-31",
    "added": 41
+  },
+  {
+   "wave": 4,
+   "generated": "2026-12-31",
+   "added": 4
   }
  ]
 }

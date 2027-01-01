@@ -82,7 +82,15 @@
    "confidence": "high",
    "needs_verification": [
     "site and museum hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Hippo Regius Museum: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-annaba-cable-car-to-seraidi",
@@ -107,9 +115,7 @@
    "start_time": "14:30",
    "best_days": null,
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 210,
    "stops": [
@@ -144,12 +150,18 @@
     "status": "unchecked",
     "note": "Cable car hours unpublished; check last descent time."
    },
-   "weather_note": "Cable cars may stop in high wind; Seraïdi is cooler than the coast.",
+   "weather_note": "Cable cars may stop in high wind; Seraïdi is cooler than the coast. Limited to summer because Seraïdi village and viewpoints operates in summer only.",
    "confidence": "medium",
    "needs_verification": [
     "cable car hours and fare",
     "last cabin down"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-annaba-cours-corniche-sheraton-night",
@@ -176,9 +188,7 @@
     "fri"
    ],
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 330,
    "stops": [
@@ -243,7 +253,16 @@
    "confidence": "high",
    "needs_verification": [
     "Al Pesto reservation"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Annaba Corniche (seafront): no position"
+    ]
+   },
+   "weather_note": "Limited to summer because Annaba Corniche (seafront) operates in summer only."
   },
   {
    "id": "combo-annaba-beach-and-cap-de-garde-sunset",
@@ -307,7 +326,13 @@
    "needs_verification": [
     "lighthouse grounds access",
     "beach lifeguard season"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-annaba-friends-sheraton-evening",
@@ -374,7 +399,13 @@
    "confidence": "high",
    "needs_verification": [
     "DJ schedule"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-annaba-w2-belvedere-cape-sunset-dinner",
@@ -473,7 +504,15 @@
     "taxi availability at Cap de Garde after sunset"
    ],
    "weather_note": "Summer only for the swim; in other seasons start at the cape.",
-   "alternatives_note": "Aïn Achir beach is a drop-in replacement for the first stop."
+   "alternatives_note": "Aïn Achir beach is a drop-in replacement for the first stop.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-annaba-w2-grande-plage-seraidi-dinner",
@@ -555,7 +594,15 @@
     "car access to Djenen El Bey",
     "driving time Seraïdi–centre"
    ],
-   "weather_note": "Fog and wind are common on the Seraïdi heights; check before driving up."
+   "weather_note": "Fog and wind are common on the Seraïdi heights; check before driving up.",
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 3 Al Pesto: arrives 18:23 before opening"
+    ],
+    "unknown": []
+   }
   },
   {
    "id": "combo-annaba-w2-farouk-land-birthday",
@@ -638,7 +685,15 @@
    "needs_verification": [
     "Farouk Land evening closing time",
     "Hugo Lounge age/entry policy"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Farouk Land Park: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-annaba-w2-aquaparc-friends-day",
@@ -717,7 +772,18 @@
     "Aquaparc opening hours and season",
     "Aquaparc ticket price",
     "taxi time Sidi Amar–centre"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 3 Hugo Lounge Bar: arrives 17:03 before opening"
+    ],
+    "unknown": [
+     "stop 1 Aquaparc Sidi Amar: no position",
+     "stop 1 Aquaparc Sidi Amar: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-annaba-w2-old-town-market-cable-car",
@@ -812,7 +878,17 @@
     "cable-car timetable and fare",
     "market closing day"
    ],
-   "alternatives_note": "If the cable car is closed, end on the Cours de la Révolution (dz-annaba-cours-de-la-revolution)."
+   "alternatives_note": "If the cable car is closed, end on the Cours de la Révolution (dz-annaba-cours-de-la-revolution).",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Old town (Place d'Armes): no position",
+     "stop 3 Marché couvert (Marché El Hout): no position",
+     "stop 3 Marché couvert (Marché El Hout): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-annaba-w2-saint-cloud-corniche-poolbar",
@@ -901,7 +977,16 @@
    "needs_verification": [
     "pool-bar access for non-residents",
     "distance Saint-Cloud–Sheraton"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Saint-Cloud beach: no position",
+     "stop 2 Annaba Corniche (seafront): no position"
+    ]
+   }
   },
   {
    "id": "combo-annaba-w2-family-beach-cable-car-down",
@@ -988,7 +1073,13 @@
     "cable-car operating days and fare",
     "car access to the beach"
    ],
-   "weather_note": "On windy days the cable car may not run; drive down instead."
+   "weather_note": "On windy days the cable car may not run; drive down instead.",
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-annaba-w2-war-cemetery-fetzara",
@@ -1053,7 +1144,16 @@
     "lake viewing points",
     "driving time"
    ],
-   "weather_note": "Wetland is fullest in winter and spring (inference)."
+   "weather_note": "Wetland is fullest in winter and spring (inference).",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Bône War Cemetery: no position",
+     "stop 2 Lac Fetzara: no position"
+    ]
+   }
   }
  ]
 }

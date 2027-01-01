@@ -11365,7 +11365,7 @@
    "record_type": "permanent_venue",
    "city": "tipaza",
    "wilaya": "Tipaza",
-   "neighbourhood": null,
+   "neighbourhood": "Hadjout",
    "address": null,
    "location": {
     "lat": 36.5897,
@@ -11381,20 +11381,25 @@
    "music_entertainment": null,
    "suitable_for": [
     "families",
-    "young_children"
+    "young_children",
+    "teenagers",
+    "friends"
    ],
    "time_of_day": [],
    "season": [],
    "indoor_outdoor": "outdoor",
    "price": {
-    "level": null,
-    "min_dzd": null,
+    "level": 1,
+    "min_dzd": 600,
     "max_dzd": null,
-    "note": null
+    "note": "Forest Adventure treetop course 600 DA/person, minimum 40 min (Miqat Mag Jun 2025; Marhaba)."
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
+    "text": "Treetop course Fri and Sat from 15:00 (Miqat Mag, Jun 2025)",
+    "opening_days": [
+     "fri",
+     "sat"
+    ],
     "late_close": null
    },
    "reservations": null,
@@ -11410,7 +11415,7 @@
    },
    "links": {
     "website": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/numidialand/",
     "facebook": null,
     "tiktok": null,
     "maps": null,
@@ -11431,6 +11436,20 @@
      "title": "Numidia Land - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://miqatmag.com/ete-algerie-bonsplans-samuser/",
+     "title": "Miqat Mag: activités pour un été qui bouge (30 Jun 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://marhaba-dz.com/guides/activites-entre-amis-alger",
+     "title": "Marhaba DZ: activités entre amis à Alger",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -11450,11 +11469,24 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -11463,7 +11495,15 @@
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Two independent recent sources describe the Forest Adventure accrobranche (zip lines, monkey bridges) inside Numidia Land, Hadjout.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-mostefa-delices",
@@ -16952,6 +16992,336 @@
     ]
    },
    "notes": "[wave 3]"
+  },
+  {
+   "id": "dz-tipaza-jawla-kayak-tipasa",
+   "name": "Jawla Kayak Tipasa",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Chenoua / Les Galets beach",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "kayak",
+    "towed_ring"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Guided 2h30 sea-kayak outings along the Chenoua coast from Les Galets beach, plus short towed-ring rides.",
+   "atmosphere": [
+    "seaside",
+    "active"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "teenagers",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": 1000,
+    "max_dzd": 2000,
+    "note": "Kayak 2,000 DA/person (2h30); towed ring 1,000 DA/person (~10 min) (Miqat Mag, Jun 2025)."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Phone 0661 91 79 94 or Instagram.",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/jawla_kayak_tipasa/",
+    "facebook": "https://www.facebook.com/p/Jawla-kayak-tipasa-100067159065871/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://miqatmag.com/ete-algerie-bonsplans-samuser/",
+     "title": "Miqat Mag: Respirer l'Algérie, les activités pour un été qui bouge (30 Jun 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/jawla_kayak_tipasa/",
+     "title": "jawla kayak Tipasa – Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.facebook.com/p/Jawla-kayak-tipasa-100067159065871/",
+     "title": "Jawla kayak tipasa – Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "season dates",
+     "exact meeting point coordinates"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-tipaza-kayaks-adventure-tipaza",
+   "name": "Kayaks Adventure Tipaza",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "kayak",
+    "jet_ski",
+    "paddle",
+    "boat_trip",
+    "snorkelling",
+    "parasailing"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Tipaza coast water-sports operator offering kayak, paddle, jet-ski, snorkelling and boat trips to sea caves and wild coves; parasailing when available.",
+   "atmosphere": [
+    "seaside",
+    "adventurous"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "groups"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Phone/WhatsApp +213 541 245 541.",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/kayaks_adventure/",
+    "facebook": "https://www.facebook.com/kayaks.adventure.dz/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://destination-algeria.com/guide-ultime/kayaks-adventure-tipaza/",
+     "title": "Destination Algeria guide: Kayaks Adventure Tipaza (updated Dec 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/kayaks_adventure/",
+     "title": "Kayaks Adventure – Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "base beach",
+     "prices"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-tipaza-adventure-quads-algeria-chenoua",
+   "name": "Adventure Quads Algeria (Chenoua)",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Djebel Chenoua area",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "quad"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Daily quad outings in Tipaza wilaya, from easy discovery loops to harder trail rides around Djebel Chenoua, with a safety briefing first.",
+   "atmosphere": [
+    "adventurous",
+    "nature"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "By message or WhatsApp +213 556 19 05 01.",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/quads_adventure",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://destination-algeria.com/en/guide-ultime/quads-adventure/",
+     "title": "Destination Algeria guide: Adventure Quads Algeria (updated Dec 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/quads_adventure",
+     "title": "quads_adventure – Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "meeting point",
+     "prices"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
   }
  ],
  "waves": [
@@ -16968,6 +17338,11 @@
    "wave": 3,
    "generated": "2026-12-31",
    "added": 68
+  },
+  {
+   "wave": 4,
+   "generated": "2026-12-31",
+   "added": 3
   }
  ]
 }

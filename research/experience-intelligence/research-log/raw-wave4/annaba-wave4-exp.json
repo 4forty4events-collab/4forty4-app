@@ -1,0 +1,139 @@
+{
+ "city": "annaba",
+ "city_name": "Annaba",
+ "wilaya": "Annaba",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "stream": "exp",
+ "researcher_notes": "Wave 4 experience-led stream: operators and experience places not in the city file at time of writing. Sources are mostly official sites/social pages or directory listings found by French/Arabic/English web search; prices only where published.",
+ "records": [
+  {
+   "id": "dz-annaba-tandem-paragliding-seraidi",
+   "name": "Tandem paragliding, Seraïdi",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "paragliding",
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Two-seat paragliding flights with an instructor from the Seraïdi heights above Annaba, the site that hosted Algeria's first international paragliding meeting.",
+   "atmosphere": [
+    "adrenaline",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": 6000,
+    "max_dzd": null,
+    "note": "From 6,000 DA per tandem flight (Tahwissa, page updated Apr 2025)."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Booking required (limited places).",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://tahwissa.net/sorties/parapente-annaba/",
+     "title": "Tahwissa: Parapente Annaba (Seraïdi)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://paragliding.rocktheoutdoor.com/news-international/meeting-international-parapente-seraidi-algerie/",
+     "title": "Rock the Outdoor: Meeting international de parapente à Seraïdi",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.tsa-algerie.com/lalgerie-accueillera-son-premier-meeting-international-de-parapente-en-octobre/",
+     "title": "TSA: premier meeting international de parapente",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "reservations": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "operator name",
+     "weather/season windows",
+     "take-off coordinates"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp)."
+  }
+ ]
+}

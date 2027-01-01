@@ -1404,7 +1404,7 @@
    "city": "setif",
    "wilaya": "Sétif",
    "neighbourhood": "Park Mall",
-   "address": null,
+   "address": "Park Mall, avenue de l'ALN, Sétif 19000 (floor 2 and level -1)",
    "location": {
     "lat": 36.19082295,
     "lng": 5.4092021,
@@ -1491,6 +1491,13 @@
      "title": "Park Mall Sétif - Wikipedia",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://parkmallsetif-dz.com/activities/",
+     "title": "Park Mall Sétif – Activités (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -1501,22 +1508,36 @@
      ]
     },
     "hours": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
+      "w4a"
+     ]
+    },
+    "address": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "medium",
+    "last_verified": "2027-01-01",
+    "confidence": "high",
     "operating_status": "operating",
     "needs_verification": [
      "prices",
      "holiday hours"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Official activities page confirms attractions; no prices published.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-novotel-gourmet-bar",
@@ -17674,6 +17695,349 @@
     ]
    },
    "notes": "[wave 3]"
+  },
+  {
+   "id": "dz-setif-ecurie-setifienne",
+   "name": "Écurie Sétifienne",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "horse_riding"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Riding stable in Sétif with its own Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/ecuriesetifienne/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/ecuriesetifienne/",
+     "title": "Écurie Sétifienne – Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "location",
+     "lessons/rides offered",
+     "prices",
+     "whether active"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-setif-downtown-lounge-setif",
+   "name": "Downtown Lounge Sétif",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Centre-ville",
+   "address": "Rue du Fida, Sétif (plus code 5CQ5+883)",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant",
+    "live_music"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Central Sétif lounge-restaurant on rue du Fida mixing Algerian and international dishes, with occasional evening live music.",
+   "atmosphere": [
+    "modern",
+    "relaxed"
+   ],
+   "music_entertainment": "Occasional live music in the evening (directory description)",
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Thu, Sat–Sun 10:00–22:00; closed Friday (directory)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/setif/bar/downtown-lounge-setif",
+     "title": "Downtown Lounge Setif (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "operating status",
+     "shisha",
+     "coordinates (decode plus code)",
+     "prices"
+    ]
+   },
+   "notes": "Directory rating 2.9 from 19 Google reviews; weak recommendation. [wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-setif-select-lounge-setif",
+   "name": "Select Lounge Sétif",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Cité Gassria (opposite Université Ferhat Abbas)",
+   "address": "Cité Gassria, opposite Université Farhat Abbas, Sétif 19000",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant",
+    "cafe"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Student-area lounge-restaurant opposite Ferhat Abbas University, open until midnight; a reviewer mentions shisha.",
+   "atmosphere": [
+    "casual",
+    "cosy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": 1400,
+    "note": "Up to about 1,400 DZD per person (directory)"
+   },
+   "hours": {
+    "text": "Daily 11:00–00:00 (directory)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Select-Lounge-Setif-100076068246942/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Select-Lounge-Setif-Setif",
+     "title": "Select Lounge Setif (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/p/Select-Lounge-Setif-100076068246942/",
+     "title": "Select Lounge Setif (Facebook page, seen in search results only)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "operating status (newest reviews about 7 years old)",
+     "shisha",
+     "coordinates"
+    ]
+   },
+   "notes": "[wave 4, night stream] [wave 4]"
   }
  ],
  "waves": [
@@ -17690,6 +18054,11 @@
    "wave": 3,
    "generated": "2026-12-31",
    "added": 58
+  },
+  {
+   "wave": 4,
+   "generated": "2026-12-31",
+   "added": 3
   }
  ]
 }

@@ -1,0 +1,97 @@
+{
+ "city": "tizi-ouzou",
+ "city_name": "Tizi Ouzou",
+ "wilaya": "Tizi Ouzou",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "stream": "exp",
+ "researcher_notes": "Wave 4 experience-led stream: operators and experience places not in the city file at time of writing. Sources are mostly official sites/social pages or directory listings found by French/Arabic/English web search; prices only where published.",
+ "records": [
+  {
+   "id": "dz-tizi-ouzou-kayak-tizi-ouzou",
+   "name": "Kayak Tizi Ouzou",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "kayak"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Kayaking group/operator in Tizi Ouzou wilaya with its own Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/kayaktiziouzou/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/kayaktiziouzou/",
+     "title": "Kayak tizi ouzou – Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "where they paddle",
+     "prices",
+     "whether active"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp)."
+  }
+ ]
+}

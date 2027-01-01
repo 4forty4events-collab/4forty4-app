@@ -20,9 +20,7 @@
    "start_time": "10:00",
    "best_days": null,
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 200,
    "stops": [
@@ -75,7 +73,16 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Gorges de la Chiffa, magots et déjeuner au bord du ruisseau",
-   "title_ar": "مضيق الشفة والقردة وغداء قرب الجدول"
+   "title_ar": "مضيق الشفة والقردة وغداء قرب الجدول",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Auberge du Ruisseau des Singes: hours not published"
+    ]
+   },
+   "weather_note": "Limited to summer because Gorges de la Chiffa operates in summer only."
   },
   {
    "id": "combo-blida-chrea-by-cable-car",
@@ -150,7 +157,18 @@
    ],
    "title_fr": "Monter à Chréa en téléphérique",
    "title_ar": "الصعود إلى الشريعة بالتلفريك",
-   "weather_note": "Avoid days with snowfall forecast: roads may close."
+   "weather_note": "Avoid days with snowfall forecast: roads may close.",
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "leg 2: 4.1 km on foot"
+    ],
+    "unknown": [
+     "stop 1 Blida–Chréa cable car: hours not published",
+     "stop 2 Chréa snow station: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-blida-blida-andalusian-centre",
@@ -209,7 +227,13 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Centre de Blida : la place et le mausolée",
-   "title_ar": "وسط البليدة: الساحة والضريح"
+   "title_ar": "وسط البليدة: الساحة والضريح",
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   }
  ]
 }

@@ -18431,6 +18431,390 @@
     ]
    },
    "notes": "[wave 3]"
+  },
+  {
+   "id": "dz-tlemcen-guided-quad-tour-algeria-guides",
+   "name": "Guided quad tour, Tlemcen (Algeria Guides)",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "quad"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Four-hour guided quad ride on forest and hill trails around Tlemcen with viewpoint stops; helmet, fuel and hotel pickup listed as included.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "From €40 per person on GetYourGuide; no DZD price published."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Online via GetYourGuide (free cancellation to 24 h).",
+   "entry_requirements": "Drivers 18+; closed shoes.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.getyourguide.com/fr-fr/tlemcen-l182682/tlemcen-aventure-en-quad-avec-guide-t1347770/",
+     "title": "GetYourGuide: Tlemcen aventure en quad avec guide (provider Algeria guides)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "meeting point (plus code VMMM+36 only)",
+     "route",
+     "reviews"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-tlemcen-tlemcenguide",
+   "name": "TlemcenGuide (guided circuits)",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "guided_tour"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Tlemcen tour operator selling guided circuits of the city online, with email confirmation within 24 hours.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Online booking; confirmation by email within 24 h (Le Mag Voyage).",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-tlemcen-top-25-30-activites/",
+     "title": "Le Mag Voyage: Que faire à Tlemcen (5 Sep 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "official site",
+     "circuit list",
+     "prices"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-tlemcen-chicha-les-jumeaux-pomaria",
+   "name": "Chicha Les Jumeaux (Pomaria)",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Pomaria",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "cafe",
+    "tea_room"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Shisha café near the Pomaria area of Tlemcen with its own Facebook page, one of the few named evening hangouts in the city.",
+   "atmosphere": [
+    "shisha café",
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/chichalesjumeaux13/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/chichalesjumeaux13/",
+     "title": "Chicha les jumeaux – Pomaria (Facebook page, seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "page title only; content not readable"
+    },
+    "alcohol": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "shisha cafés in Algeria are typically alcohol-free; not confirmed"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "hours",
+     "operating status",
+     "confirm alcohol-free"
+    ]
+   },
+   "notes": "[wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-tlemcen-chicha-ritej-plus",
+   "name": "Chicha Ritej Plus",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "cafe"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Tlemcen shisha café with its own Facebook page ('ChichaRitajTlemcen'), an evening option in a city with few lounges.",
+   "atmosphere": [
+    "shisha café"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/ChichaRitajTlemcen/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/ChichaRitajTlemcen/",
+     "title": "Chicha Ritej Plus (Facebook page 'ChichaRitajTlemcen', seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "page title only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "hours",
+     "operating status",
+     "alcohol"
+    ]
+   },
+   "notes": "[wave 4, night stream] [wave 4]"
   }
  ],
  "waves": [
@@ -18447,6 +18831,11 @@
    "wave": 3,
    "generated": "2026-12-31",
    "added": 63
+  },
+  {
+   "wave": 4,
+   "generated": "2026-12-31",
+   "added": 4
   }
  ]
 }

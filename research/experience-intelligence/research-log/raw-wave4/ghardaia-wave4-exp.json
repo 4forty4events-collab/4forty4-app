@@ -1,0 +1,202 @@
+{
+ "city": "ghardaia",
+ "city_name": "Ghardaïa",
+ "wilaya": "Ghardaïa",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "stream": "exp",
+ "researcher_notes": "Wave 4 experience-led stream: operators and experience places not in the city file at time of writing. Sources are mostly official sites/social pages or directory listings found by French/Arabic/English web search; prices only where published.",
+ "records": [
+  {
+   "id": "dz-ghardaia-taziri-maison-d-hotes",
+   "name": "Taziri Maison d'hôtes",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Palmeraie de Beni Isguen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse",
+    "palm_grove_stay"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Guesthouse in the Beni Isguen palm grove offering stays and organised visits for an immersive M'zab valley experience.",
+   "atmosphere": [
+    "traditional",
+    "peaceful"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "tourists",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Phone/WhatsApp +213 784 53 43 43 or online form.",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/taziri_maison_dhotes",
+    "facebook": "https://www.facebook.com/profile.php?id=61567216449874",
+    "tiktok": "https://www.tiktok.com/@taziri.maison.dht",
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://destination-algeria.com/guide-ultime/taziri/",
+     "title": "Destination Algeria guide: Taziri Maison d'hôtes à Beni Isguen (updated Dec 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/taziri_maison_dhotes",
+     "title": "Taziri maison d'hôtes – Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "room prices",
+     "what the organised stays include",
+     "coordinates"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp)."
+  },
+  {
+   "id": "dz-ghardaia-maison-d-hote-tajami",
+   "name": "Maison d'hôte Tajami",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Guesthouse in Ghardaïa listed in a local directory.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dz.arabplaces.com/algeria/maison-dhote-tajami-632688",
+     "title": "ArabPlaces: maison d'hôte tajami, Ghardaïa",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "location in the valley",
+     "prices",
+     "official page"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp)."
+  }
+ ]
+}

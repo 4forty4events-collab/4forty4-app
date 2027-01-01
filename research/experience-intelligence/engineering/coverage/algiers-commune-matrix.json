@@ -1,0 +1,1268 @@
+{
+ "generated": "2027-01-01",
+ "method": "Commune from the record's neighbourhood, address or name (names and known neighbourhood aliases); searches from research logs whose district names a commune.",
+ "records_without_commune": 199,
+ "communes": [
+  {
+   "commune": "Alger Centre",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 1
+   },
+   "records": 63,
+   "verified_medium_or_high": 17,
+   "by_category_group": {
+    "nightlife": 2,
+    "culture": 9,
+    "dining": 32,
+    "outdoors": 6,
+    "cafes": 10,
+    "activities": 3,
+    "stays": 1
+   },
+   "verified_by_category_group": {
+    "nightlife": 2,
+    "culture": 5,
+    "dining": 5,
+    "outdoors": 1,
+    "cafes": 3,
+    "stays": 1
+   },
+   "missing_groups": []
+  },
+  {
+   "commune": "Sidi M'Hamed",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 25,
+   "verified_medium_or_high": 5,
+   "by_category_group": {
+    "dining": 14,
+    "nightlife": 3,
+    "culture": 6,
+    "cafes": 1,
+    "outdoors": 1
+   },
+   "verified_by_category_group": {
+    "dining": 3,
+    "culture": 2
+   },
+   "missing_groups": [
+    "stays",
+    "activities"
+   ]
+  },
+  {
+   "commune": "El Madania",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 20,
+   "verified_medium_or_high": 12,
+   "by_category_group": {
+    "nightlife": 6,
+    "culture": 4,
+    "outdoors": 2,
+    "dining": 8
+   },
+   "verified_by_category_group": {
+    "nightlife": 5,
+    "culture": 3,
+    "outdoors": 1,
+    "dining": 3
+   },
+   "missing_groups": [
+    "cafes",
+    "stays",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Belouizdad",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 1
+   },
+   "records": 14,
+   "verified_medium_or_high": 10,
+   "by_category_group": {
+    "nightlife": 3,
+    "dining": 4,
+    "outdoors": 1,
+    "culture": 3,
+    "activities": 2,
+    "stays": 1
+   },
+   "verified_by_category_group": {
+    "nightlife": 3,
+    "dining": 1,
+    "outdoors": 1,
+    "culture": 2,
+    "activities": 2,
+    "stays": 1
+   },
+   "missing_groups": [
+    "cafes"
+   ]
+  },
+  {
+   "commune": "Bab El Oued",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 1
+   },
+   "records": 29,
+   "verified_medium_or_high": 10,
+   "by_category_group": {
+    "outdoors": 2,
+    "culture": 1,
+    "dining": 24,
+    "cafes": 2
+   },
+   "verified_by_category_group": {
+    "outdoors": 1,
+    "culture": 1,
+    "dining": 7,
+    "cafes": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Bologhine",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 5,
+   "verified_medium_or_high": 4,
+   "by_category_group": {
+    "culture": 2,
+    "outdoors": 2,
+    "activities": 1
+   },
+   "verified_by_category_group": {
+    "culture": 1,
+    "outdoors": 2,
+    "activities": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays"
+   ]
+  },
+  {
+   "commune": "Casbah",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 21,
+   "verified_medium_or_high": 14,
+   "by_category_group": {
+    "dining": 5,
+    "culture": 13,
+    "cafes": 2,
+    "outdoors": 1
+   },
+   "verified_by_category_group": {
+    "dining": 2,
+    "culture": 10,
+    "cafes": 2
+   },
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Oued Koriche",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 5,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "outdoors": 2,
+    "culture": 3
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Bir Mourad Rais",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 56,
+   "verified_medium_or_high": 5,
+   "by_category_group": {
+    "dining": 49,
+    "activities": 1,
+    "cafes": 6
+   },
+   "verified_by_category_group": {
+    "dining": 5
+   },
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "culture",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "El Biar",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 49,
+   "verified_medium_or_high": 7,
+   "by_category_group": {
+    "nightlife": 1,
+    "dining": 40,
+    "cafes": 7,
+    "culture": 1
+   },
+   "verified_by_category_group": {
+    "nightlife": 1,
+    "dining": 4,
+    "cafes": 2
+   },
+   "missing_groups": [
+    "stays",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Bouzareah",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 2,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "culture": 2
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Birkhadem",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "en": 1
+   },
+   "records": 36,
+   "verified_medium_or_high": 7,
+   "by_category_group": {
+    "dining": 31,
+    "cafes": 5
+   },
+   "verified_by_category_group": {
+    "dining": 7
+   },
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "El Harrach",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 5,
+   "verified_medium_or_high": 1,
+   "by_category_group": {
+    "dining": 2,
+    "activities": 1,
+    "cafes": 2
+   },
+   "verified_by_category_group": {
+    "activities": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "culture",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Baraki",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 4,
+   "verified_medium_or_high": 1,
+   "by_category_group": {
+    "activities": 1,
+    "cafes": 1,
+    "dining": 2
+   },
+   "verified_by_category_group": {
+    "activities": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "culture",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Oued Smar",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 2,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "outdoors": 1,
+    "cafes": 1
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "stays",
+    "culture",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Bourouba",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 0,
+   "verified_medium_or_high": 0,
+   "by_category_group": {},
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Hussein Dey",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "en": 1
+   },
+   "records": 9,
+   "verified_medium_or_high": 3,
+   "by_category_group": {
+    "outdoors": 1,
+    "cafes": 2,
+    "activities": 2,
+    "culture": 1,
+    "dining": 3
+   },
+   "verified_by_category_group": {
+    "outdoors": 1,
+    "cafes": 1,
+    "activities": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "stays"
+   ]
+  },
+  {
+   "commune": "Kouba",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "en": 1
+   },
+   "records": 71,
+   "verified_medium_or_high": 9,
+   "by_category_group": {
+    "dining": 62,
+    "nightlife": 1,
+    "cafes": 3,
+    "culture": 1,
+    "outdoors": 1,
+    "activities": 2,
+    "stays": 1
+   },
+   "verified_by_category_group": {
+    "dining": 3,
+    "nightlife": 1,
+    "cafes": 1,
+    "culture": 1,
+    "outdoors": 1,
+    "stays": 1,
+    "activities": 1
+   },
+   "missing_groups": []
+  },
+  {
+   "commune": "Bachdjerrah",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 0,
+   "verified_medium_or_high": 0,
+   "by_category_group": {},
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Dar El Beida",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 8,
+   "verified_medium_or_high": 4,
+   "by_category_group": {
+    "nightlife": 1,
+    "dining": 5,
+    "stays": 2
+   },
+   "verified_by_category_group": {
+    "nightlife": 1,
+    "dining": 2,
+    "stays": 1
+   },
+   "missing_groups": [
+    "cafes",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Bab Ezzouar",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "en": 1
+   },
+   "records": 66,
+   "verified_medium_or_high": 27,
+   "by_category_group": {
+    "nightlife": 4,
+    "dining": 51,
+    "activities": 2,
+    "cafes": 5,
+    "stays": 4
+   },
+   "verified_by_category_group": {
+    "nightlife": 4,
+    "dining": 17,
+    "activities": 2,
+    "cafes": 1,
+    "stays": 3
+   },
+   "missing_groups": [
+    "culture",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Ben Aknoun",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 1
+   },
+   "records": 39,
+   "verified_medium_or_high": 11,
+   "by_category_group": {
+    "activities": 2,
+    "dining": 31,
+    "cafes": 4,
+    "outdoors": 2
+   },
+   "verified_by_category_group": {
+    "dining": 11
+   },
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "culture"
+   ]
+  },
+  {
+   "commune": "Dely Ibrahim",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "en": 1
+   },
+   "records": 70,
+   "verified_medium_or_high": 5,
+   "by_category_group": {
+    "nightlife": 2,
+    "dining": 61,
+    "outdoors": 1,
+    "activities": 2,
+    "cafes": 4
+   },
+   "verified_by_category_group": {
+    "nightlife": 1,
+    "dining": 2,
+    "outdoors": 1,
+    "activities": 1
+   },
+   "missing_groups": [
+    "stays",
+    "culture"
+   ]
+  },
+  {
+   "commune": "El Hammamet",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 1,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "dining": 1
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Rais Hamidou",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 1
+   },
+   "records": 1,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "outdoors": 1
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays",
+    "culture",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Djasr Kasentina",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 2,
+   "verified_medium_or_high": 1,
+   "by_category_group": {
+    "dining": 2
+   },
+   "verified_by_category_group": {
+    "dining": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "El Mouradia",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 6,
+   "verified_medium_or_high": 2,
+   "by_category_group": {
+    "nightlife": 2,
+    "dining": 3,
+    "stays": 1
+   },
+   "verified_by_category_group": {
+    "nightlife": 2
+   },
+   "missing_groups": [
+    "cafes",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Hydra",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 4,
+    "en": 1,
+    "ar": 1
+   },
+   "records": 81,
+   "verified_medium_or_high": 20,
+   "by_category_group": {
+    "nightlife": 4,
+    "cafes": 21,
+    "dining": 53,
+    "stays": 2,
+    "activities": 1
+   },
+   "verified_by_category_group": {
+    "nightlife": 4,
+    "cafes": 8,
+    "dining": 7,
+    "stays": 1
+   },
+   "missing_groups": [
+    "culture",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Mohammadia",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 2,
+    "en": 1
+   },
+   "records": 54,
+   "verified_medium_or_high": 5,
+   "by_category_group": {
+    "culture": 2,
+    "nightlife": 3,
+    "dining": 38,
+    "activities": 4,
+    "cafes": 6,
+    "stays": 1
+   },
+   "verified_by_category_group": {
+    "culture": 1,
+    "nightlife": 1,
+    "dining": 2,
+    "stays": 1
+   },
+   "missing_groups": [
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Bordj El Kiffan",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 1
+   },
+   "records": 51,
+   "verified_medium_or_high": 6,
+   "by_category_group": {
+    "activities": 4,
+    "nightlife": 2,
+    "cafes": 9,
+    "dining": 32,
+    "culture": 1,
+    "outdoors": 3
+   },
+   "verified_by_category_group": {
+    "activities": 2,
+    "nightlife": 1,
+    "dining": 2,
+    "outdoors": 1
+   },
+   "missing_groups": [
+    "stays"
+   ]
+  },
+  {
+   "commune": "El Magharia",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 0,
+   "verified_medium_or_high": 0,
+   "by_category_group": {},
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Beni Messous",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 6,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "activities": 2,
+    "dining": 1,
+    "cafes": 2,
+    "culture": 1
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Les Eucalyptus",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 7,
+   "verified_medium_or_high": 4,
+   "by_category_group": {
+    "activities": 2,
+    "dining": 3,
+    "stays": 1,
+    "nightlife": 1
+   },
+   "verified_by_category_group": {
+    "activities": 1,
+    "stays": 1,
+    "dining": 1,
+    "nightlife": 1
+   },
+   "missing_groups": [
+    "cafes",
+    "culture",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Birtouta",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 3,
+   "verified_medium_or_high": 1,
+   "by_category_group": {
+    "cafes": 2,
+    "outdoors": 1
+   },
+   "verified_by_category_group": {
+    "outdoors": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "stays",
+    "culture",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Tessala El Merdja",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 0,
+   "verified_medium_or_high": 0,
+   "by_category_group": {},
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Ouled Chebel",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 0,
+   "verified_medium_or_high": 0,
+   "by_category_group": {},
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Sidi Moussa",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 0,
+   "verified_medium_or_high": 0,
+   "by_category_group": {},
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Ain Taya",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 7,
+   "verified_medium_or_high": 4,
+   "by_category_group": {
+    "dining": 1,
+    "cafes": 1,
+    "outdoors": 3,
+    "activities": 2
+   },
+   "verified_by_category_group": {
+    "dining": 1,
+    "outdoors": 2,
+    "activities": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "culture"
+   ]
+  },
+  {
+   "commune": "Bordj El Bahri",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 1
+   },
+   "records": 6,
+   "verified_medium_or_high": 1,
+   "by_category_group": {
+    "activities": 2,
+    "outdoors": 2,
+    "dining": 2
+   },
+   "verified_by_category_group": {
+    "activities": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "cafes",
+    "stays",
+    "culture"
+   ]
+  },
+  {
+   "commune": "El Marsa",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 5,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "outdoors": 3,
+    "dining": 1,
+    "stays": 1
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "cafes",
+    "culture",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Haraoua",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 0,
+   "verified_medium_or_high": 0,
+   "by_category_group": {},
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Rouiba",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 38,
+   "verified_medium_or_high": 3,
+   "by_category_group": {
+    "dining": 33,
+    "cafes": 5
+   },
+   "verified_by_category_group": {
+    "dining": 2,
+    "cafes": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Reghaia",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 3,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "cafes": 1,
+    "dining": 1,
+    "outdoors": 1
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "culture",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Ain Benian",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 1
+   },
+   "records": 61,
+   "verified_medium_or_high": 23,
+   "by_category_group": {
+    "nightlife": 1,
+    "dining": 39,
+    "cafes": 5,
+    "activities": 4,
+    "outdoors": 9,
+    "stays": 3
+   },
+   "verified_by_category_group": {
+    "nightlife": 1,
+    "dining": 15,
+    "cafes": 2,
+    "activities": 2,
+    "outdoors": 3
+   },
+   "missing_groups": [
+    "culture"
+   ]
+  },
+  {
+   "commune": "Staoueli",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 2
+   },
+   "records": 76,
+   "verified_medium_or_high": 18,
+   "by_category_group": {
+    "nightlife": 6,
+    "dining": 46,
+    "activities": 6,
+    "outdoors": 7,
+    "stays": 4,
+    "culture": 2,
+    "cafes": 5
+   },
+   "verified_by_category_group": {
+    "nightlife": 5,
+    "dining": 4,
+    "outdoors": 2,
+    "cafes": 2,
+    "stays": 3,
+    "activities": 2
+   },
+   "missing_groups": []
+  },
+  {
+   "commune": "Zeralda",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "en": 1
+   },
+   "records": 14,
+   "verified_medium_or_high": 3,
+   "by_category_group": {
+    "dining": 5,
+    "activities": 1,
+    "outdoors": 7,
+    "stays": 1
+   },
+   "verified_by_category_group": {
+    "dining": 1,
+    "outdoors": 2
+   },
+   "missing_groups": [
+    "nightlife",
+    "cafes",
+    "culture"
+   ]
+  },
+  {
+   "commune": "Mahelma",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 0,
+   "verified_medium_or_high": 0,
+   "by_category_group": {},
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Rahmania",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 2,
+   "verified_medium_or_high": 1,
+   "by_category_group": {
+    "activities": 1,
+    "cafes": 1
+   },
+   "verified_by_category_group": {
+    "activities": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "dining",
+    "stays",
+    "culture",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Souidania",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 1,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "nightlife": 1
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "dining",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  },
+  {
+   "commune": "Cheraga",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "en": 1,
+    "fr": 1
+   },
+   "records": 80,
+   "verified_medium_or_high": 12,
+   "by_category_group": {
+    "nightlife": 4,
+    "dining": 58,
+    "activities": 5,
+    "culture": 2,
+    "cafes": 9,
+    "stays": 2
+   },
+   "verified_by_category_group": {
+    "nightlife": 3,
+    "dining": 4,
+    "culture": 1,
+    "activities": 2,
+    "stays": 2
+   },
+   "missing_groups": [
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Ouled Fayet",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 38,
+   "verified_medium_or_high": 8,
+   "by_category_group": {
+    "nightlife": 2,
+    "culture": 1,
+    "cafes": 3,
+    "outdoors": 1,
+    "activities": 2,
+    "dining": 28,
+    "stays": 1
+   },
+   "verified_by_category_group": {
+    "nightlife": 2,
+    "culture": 1,
+    "outdoors": 1,
+    "dining": 2,
+    "stays": 1,
+    "activities": 1
+   },
+   "missing_groups": []
+  },
+  {
+   "commune": "El Achour",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 4,
+   "verified_medium_or_high": 1,
+   "by_category_group": {
+    "activities": 1,
+    "dining": 3
+   },
+   "verified_by_category_group": {
+    "activities": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Draria",
+   "researched_by_name": true,
+   "searches_by_language": {
+    "fr": 1
+   },
+   "records": 48,
+   "verified_medium_or_high": 1,
+   "by_category_group": {
+    "dining": 42,
+    "stays": 1,
+    "cafes": 4,
+    "activities": 1
+   },
+   "verified_by_category_group": {
+    "activities": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "culture",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Douera",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 5,
+   "verified_medium_or_high": 1,
+   "by_category_group": {
+    "activities": 1,
+    "culture": 2,
+    "dining": 2
+   },
+   "verified_by_category_group": {
+    "activities": 1
+   },
+   "missing_groups": [
+    "nightlife",
+    "cafes",
+    "stays",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Baba Hassen",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 5,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "cafes": 1,
+    "dining": 3,
+    "activities": 1
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "stays",
+    "culture",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Khraicia",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 3,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "dining": 2,
+    "activities": 1
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors"
+   ]
+  },
+  {
+   "commune": "Saoula",
+   "researched_by_name": false,
+   "searches_by_language": {},
+   "records": 1,
+   "verified_medium_or_high": 0,
+   "by_category_group": {
+    "dining": 1
+   },
+   "verified_by_category_group": {},
+   "missing_groups": [
+    "nightlife",
+    "cafes",
+    "stays",
+    "culture",
+    "outdoors",
+    "activities"
+   ]
+  }
+ ]
+}

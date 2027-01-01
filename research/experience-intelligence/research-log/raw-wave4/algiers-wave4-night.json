@@ -1,0 +1,1274 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Algiers",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "researcher_notes": "Wave 4 night stream: new evening and celebration venues (lounges, clubs, rooftops, beach clubs, live music, late cafés) found via French/Arabic/English web search, directories and publications. Instagram/Facebook pages could not be opened (robots), so accounts are cited from search listings only.",
+ "records": [
+  {
+   "id": "dz-algiers-dar-dzira-bab-dzira-seafront",
+   "name": "Dar Dzira (Bab Dzira seafront)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre (front de mer, opposite the Wilaya)",
+   "address": "Bab Dzira, between boulevard Che Guevara and rue Zighoud Youcef, opposite the Wilaya d'Alger",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "waterfront",
+    "restaurant",
+    "terrace"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café-restaurant in the Bab Dzira seafront space opened in June 2025, with a terrace over the port and the ferries; reported open until 23:00.",
+   "atmosphere": [
+    "seafront",
+    "modern",
+    "open-air"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "09:00–23:00 (reported by a visitor quoted in the press, June 2025)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "view": true,
+    "terrace": true,
+    "sunset": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.visa-algerie.com/alger-bab-dzira-nouvel-espace-chic-avec-vue-sur-le-port-et-les-ferries/",
+     "title": "Alger : Bab Dzira, nouvel espace chic avec vue sur le port et les ferries (28 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "visitor quote, not official"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "official hours",
+     "prices",
+     "coordinates",
+     "official social account"
+    ]
+   },
+   "notes": " [wave 4, night stream]"
+  },
+  {
+   "id": "dz-algiers-la-rose-bleue",
+   "name": "La Rose Bleue",
+   "name_alt": {
+    "fr": "La Rose Bleue"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Palm Beach, Staouéli",
+   "address": "57 lot Palm Beach, Staouéli (plus code PRVW+QFJ)",
+   "location": {
+    "lat": 36.7444668,
+    "lng": 2.846148,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "lounge",
+    "rooftop"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Long-running Palm Beach nightclub, reopened after a full renovation with a sky bar, VIP tables and weekly themed DJ nights; smart dress required.",
+   "atmosphere": [
+    "glamorous",
+    "party",
+    "VIP"
+   ],
+   "music_entertainment": "Resident and guest DJs; weekly themed nights (Glitter and Gold, Fiesta Latina, Fusion Sound)",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Nightly from 22:00 (directory)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": "Recommended on Friday and Saturday; phone 020 34 72 73",
+   "entry_requirements": "Filtered door ('accès filtré à l'entrée'); adults",
+   "dress_code": "Smart casual required ('tenue correcte exigée')",
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true,
+    "rooftop": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/larosebleuedz/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v53542-alger/c1169-s-amuser-sortir/c1045-club-discotheque/c214-club-discotheque/",
+     "title": "The best clubs and nightclubs – Algiers (Petit Futé 2027)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/activite/la-rose-bleu-night-club-staoueli",
+     "title": "La Rose Bleu Night Club à Staoueli (Winrouh)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.facebook.com/larosebleuedz/",
+     "title": "La Rose Bleue (Facebook page, seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://algeriepart.com/confidentiel-la-rose-bleue-lune-des-plus-celebres-boites-de-nuit-a-alger-mise-sous-scelles/",
+     "title": "« La Rose Bleue », l'une des plus célèbres boîtes de nuit à Alger, mise sous scellés (Algérie Part; page not readable)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "directory coordinates, not checked on a map"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "dress_code": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "reservations": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "date of reopening",
+     "entry price",
+     "alcohol",
+     "coordinates on a map"
+    ]
+   },
+   "notes": "Petit Futé 2027 says it reopened after a major renovation with a sky bar. An undated Algérie Part piece reports it was once sealed by the authorities. Directory rating 2.9 (19). [wave 4, night stream]"
+  },
+  {
+   "id": "dz-algiers-le-racym-s-resto-club",
+   "name": "Le Racym's Resto Club",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": "8 rue Mohamed Ali Bouchakour, Alger Centre 16014",
+   "location": {
+    "lat": 36.7624664,
+    "lng": 3.047444,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "restaurant",
+    "bar",
+    "karaoke"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Alger Centre restaurant-club known as a jazz venue whose musical evenings run late into the night.",
+   "atmosphere": [
+    "jazz",
+    "intimate",
+    "late-night"
+   ],
+   "music_entertainment": "Jazz evenings running late (Petit Futé); karaoke nights (Restaurant Guru review)",
+   "suitable_for": [
+    "friends",
+    "couples",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true,
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v53542-alger/c1169-s-amuser-sortir/c1045-club-discotheque/c214-club-discotheque/435792-le-racym-s-resto-club.html",
+     "title": "Le Racym's Resto Club – Alger (Petit Futé)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/activite/racym-s-resto-club",
+     "title": "Racym's Resto Club à Alger Centre (Winrouh)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://kherdja.com/listing/le-racyms-restaurant-club-et-ambiance-festive-jusquau-bout-de-la-nuit/",
+     "title": "Le Racym's : Restaurant / Club et ambiance festive jusqu'au bout de la nuit (Kherdja)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://restaurantguru.com/karaoke-Alger-Centre-m9963",
+     "title": "Top restaurants with karaoke in Alger Centre (Restaurant Guru, Dec 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s4"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "alcohol",
+     "entry price",
+     "current music programme"
+    ]
+   },
+   "notes": "Directory rating 3.6 from 171 reviews; contact 0549 05 62 95 per Winrouh. [wave 4, night stream]"
+  },
+  {
+   "id": "dz-algiers-spiral-lounge-golden-tulip-royaume",
+   "name": "Spiral Lounge (Golden Tulip Royaume)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Les Eucalyptus (Beni Hamdine)",
+   "address": "Zone Beni Hamdine, Lot 115C, Les Eucalyptus 16057 (Golden Tulip Royaume hotel)",
+   "location": {
+    "lat": 36.6948375,
+    "lng": 3.1617888,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "lounge",
+    "hotel"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Club-lounge inside the Golden Tulip Royaume hotel in Les Eucalyptus that hosts evenings with well-known DJs.",
+   "atmosphere": [
+    "club",
+    "hotel lounge"
+   ],
+   "music_entertainment": "DJ evenings (directory; TikTok clips show a club night)",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": "https://royaume.goldentulip.com",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/activite/spiral-lounge-golden-tulip",
+     "title": "Spiral Lounge (Golden Tulip) à Alger (Winrouh)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://harba-dz.com/annuaire-algerie/16-wilaya-dalger/spirale-lounge-restaurant/",
+     "title": "Spirale Lounge & Restaurant (Harba directory)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.tiktok.com/@amine.boulahya2/video/7312399183967751457?lang=en",
+     "title": "'Le spiral à Golden Tulip Alger' club-night video (TikTok, user post)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "nights and hours",
+     "entry price",
+     "alcohol",
+     "dress code"
+    ]
+   },
+   "notes": "Phone 021 51 13 71 per Winrouh. Check overlap with the existing Golden Tulip records. [wave 4, night stream]"
+  },
+  {
+   "id": "dz-algiers-aura-lounge-ouled-fayet",
+   "name": "Aura Lounge (Ouled Fayet)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Ouled Fayet",
+   "address": "Route de RTA n° 10, Ouled Fayet",
+   "location": {
+    "lat": 36.7422495,
+    "lng": 2.9457368,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "nightclub"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lounge on the RTA road in Ouled Fayet, listed as a nightlife spot with a large number of reviews (220).",
+   "atmosphere": [
+    "lounge"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/activite/lounge-aura-alger",
+     "title": "Lounge Aura à Alger (Winrouh)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/chrea-national-park/bar/aura-lounge",
+     "title": "Aura Lounge: A Relaxing Retreat in Ouled Fayet (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "hours",
+     "music",
+     "shisha",
+     "alcohol",
+     "official social account"
+    ]
+   },
+   "notes": "Directory rating 3.8 (220 reviews). [wave 4, night stream]"
+  },
+  {
+   "id": "dz-algiers-el-dorado-souidania",
+   "name": "El Dorado (Souidania)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Souidania",
+   "address": "Plus code PW56+V2M, Souidania",
+   "location": {
+    "lat": 36.7097233,
+    "lng": 2.9100507,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Club in Souidania on the western outskirts with local and international DJs.",
+   "atmosphere": [
+    "club"
+   ],
+   "music_entertainment": "Local and international DJs (directory)",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/activite/el-dorado",
+     "title": "El Dorado à Alger (Winrouh)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://dz.near-place.com/eldorado-souidania",
+     "title": "Eldorado Souidania – hours and phone (near-place directory)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "hours",
+     "entry",
+     "alcohol",
+     "confirm it is a club (second directory gives no type)"
+    ]
+   },
+   "notes": "Directory rating 3.7 (120). Phone 0557 62 00 07 per Winrouh; Facebook link given there as m.facebook.com/lesdeuxss. [wave 4, night stream]"
+  },
+  {
+   "id": "dz-algiers-le-leopard-esplanade-du-sofitel",
+   "name": "Le Léopard (esplanade du Sofitel)",
+   "name_alt": {
+    "fr": "Le Léopard – Restaurant & Club privé"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Hamma (Belouizdad)",
+   "address": "Esplanade du Sofitel Algiers Hamma Garden, 172 rue Hassiba Ben Bouali, Hamma",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "restaurant",
+    "lounge"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant and private club on the Sofitel Hamma Garden esplanade that stages dressed-up gala nights with live acts, such as its 2027 New Year's Eve with Nassba and Groupe Assala.",
+   "atmosphere": [
+    "private club",
+    "dressy",
+    "gala"
+   ],
+   "music_entertainment": "Live shows and gala evenings (New Year's Eve 2027: Nassba, Groupe Assala)",
+   "suitable_for": [
+    "couples",
+    "friends",
+    "groups",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Gala nights on booking by phone; price on request",
+   "entry_requirements": "Private club: the venue sets its own door policy",
+   "dress_code": "Dressed-up for special evenings (events guide)",
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true,
+    "dancing": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://ticketster.net/venues/le-leopard-restaurant-club-prive-esplanade-du-sofitel-algiers/",
+     "title": "Le Léopard – Restaurant & Club privé (esplanade du Sofitel), Ticketster venue page",
+     "type": "event_organiser",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://ticketster.net/blog/algiers-nightlife-guide/",
+     "title": "Algiers nightlife guide (Ticketster, 17 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://ticketster.net/fr/agenda/new-years-eve-2027/",
+     "title": "Réveillon 2027 à Alger et Oran : galas, dîners, prix (Ticketster)",
+     "type": "event_organiser",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    },
+    "dress_code": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "regular opening nights and hours",
+     "prices",
+     "alcohol",
+     "official social account",
+     "coordinates"
+    ]
+   },
+   "notes": "Winrouh lists a 'Cavalli club esplanade Sofitel' (page would not load); may be a former name of this space. [wave 4, night stream]"
+  },
+  {
+   "id": "dz-algiers-dar-errais-sidi-fredj",
+   "name": "Dar Errais (Sidi Fredj)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Sidi Fredj (complexe touristique)",
+   "address": "Complexe touristique de Sidi Fredj, Staouéli",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "celebration_venue",
+    "event_space",
+    "viewpoint"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Event venue at Sidi Fredj with a 700 m² pillar-free hall overlooking the marina, used for private parties, galas and shows.",
+   "atmosphere": [
+    "marina view",
+    "event hall"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "groups",
+    "birthdays",
+    "business",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Private hire for events (official site)",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": "https://darerrais.com/",
+    "instagram": "https://www.instagram.com/dar.errais/",
+    "facebook": "https://www.facebook.com/DarErrais/",
+    "tiktok": "https://www.tiktok.com/@dar.errais",
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://darerrais.com/",
+     "title": "Dar Errais : Espace événementiel polyvalent à Sidi Fredj (official site; seen in search results)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/DarErrais/videos/la-grande-salle-de-dar-errais-est-un-espace-polyvalent-de-700-m2-avec-une-vue-im/359055019402969/",
+     "title": "'La grande salle de Dar Errais est un espace polyvalent de 700 m² avec une vue imprenable sur le port de Sidi Fredj' (official Facebook video)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://demo.spectacles-dz.com/fr/venue/dar-errais",
+     "title": "Dar Errais (Spectacles-DZ venue page)",
+     "type": "event_organiser",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hire prices",
+     "capacity",
+     "coordinates",
+     "public events calendar"
+    ]
+   },
+   "notes": "Celebration/event venue rather than a walk-in nightspot. [wave 4, night stream]"
+  },
+  {
+   "id": "dz-algiers-karisma-restaurant-bir-mourad-rais",
+   "name": "Karisma Restaurant (Bir Mourad Raïs)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bir Mourad Raïs",
+   "address": "Bir Mourad Raïs, Algiers",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "karaoke",
+    "live_music"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Bir Mourad Raïs that reviewers single out for its karaoke nights.",
+   "atmosphere": [
+    "festive",
+    "karaoke"
+   ],
+   "music_entertainment": "Karaoke (review mention)",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/karismaresto/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/karaoke-Alger-Centre-m9963",
+     "title": "Top restaurants with karaoke in Alger Centre (Restaurant Guru, Dec 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/karismaresto/",
+     "title": "Karisma restaurant (Facebook page, seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.waze.com/live-map/directions/dz/wilaya-dalger/bir-mourad-rais/karisma-restaurant?to=place.ChIJY1dPQcOtjxIRNWnDR3KVsEg",
+     "title": "Karisma Restaurant, Bir Mourad Raïs (Waze)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "single review mention"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "karaoke nights schedule",
+     "hours",
+     "prices",
+     "coordinates"
+    ]
+   },
+   "notes": "Restaurant Guru rating 3.3 (149). [wave 4, night stream]"
+  },
+  {
+   "id": "dz-algiers-mounlight-lounge-discotheque",
+   "name": "Mounlight Lounge Discothèque",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Staouéli (Les Bungalows)",
+   "address": "Bungalows, Staouéli",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "lounge"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lounge-discothèque listed in Staouéli's bungalow resort area on the west coast.",
+   "atmosphere": [
+    "club",
+    "seaside resort"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://akhbardzair.com/makan/mounlight-lounge-discotheque-staoueli",
+     "title": "Mounlight Lounge Discothèque – Staouéli (Akhbar Dzair listing)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "single auto-generated directory; page not opened"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "existence on site",
+     "hours",
+     "season",
+     "second source"
+    ]
+   },
+   "notes": "Directory rating 3.7. Name spelling as listed. [wave 4, night stream]"
+  }
+ ]
+}

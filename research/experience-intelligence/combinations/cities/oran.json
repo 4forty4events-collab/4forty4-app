@@ -75,7 +75,15 @@
     "Les Ambassadeurs dinner hours",
     "Le Pacha closing time",
     "prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-oran-cliff-hotels-sunset-to-late",
@@ -156,7 +164,15 @@
    "needs_verification": [
     "Latitude 35 closing time (01:00 vs 04:00)",
     "Café Cosy hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-oran-old-town-to-zabana",
@@ -258,7 +274,16 @@
     "museum hours",
     "Le Corsaire lunch service"
    ],
-   "weather_note": "Mostly outdoors until lunch; museum is the rainy-day anchor."
+   "weather_note": "Mostly outdoors until lunch; museum is the rainy-day anchor.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Pêcherie Le Corsaire: hours not published",
+     "stop 4 Ahmed Zabana National Museum: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-santa-cruz-and-seafront",
@@ -346,7 +371,13 @@
     "fort hours and fee",
     "taxi fares"
    ],
-   "weather_note": "Windy and shadeless on the hill; bring water in summer."
+   "weather_note": "Windy and shadeless on the hill; bring water in summer.",
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-oran-late-dinner-and-rai",
@@ -410,7 +441,15 @@
    "needs_verification": [
     "Le Cardinal raï nights and closing time",
     "alcohol and smoking at Le Cardinal ground floor"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 1 Las Palmas: slot runs past closing"
+    ],
+    "unknown": []
+   }
   },
   {
    "id": "combo-oran-ain-el-turk-beach-to-club",
@@ -494,7 +533,15 @@
     "entry policy",
     "safe late taxis"
    ],
-   "alternatives_note": "Swap the club for the Corniche terraces if nightlife is not wanted."
+   "alternatives_note": "Swap the club for the Corniche terraces if nightlife is not wanted.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Neptune Club (Aïn El Turk): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-les-andalouses-day",
@@ -561,7 +608,13 @@
     "parking fees",
     "lifeguard dates"
    ],
-   "weather_note": "Summer only; check sea conditions."
+   "weather_note": "Summer only; check sea conditions.",
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-oran-theatre-night",
@@ -635,7 +688,16 @@
    "needs_verification": [
     "show schedule",
     "ticket prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Regional Theatre Abdelkader Alloula: hours not published",
+     "stop 3 Le Pacha (Royal Hotel Oran bar): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-canastel-sunset-coralia-sky-lounge",
@@ -719,7 +781,16 @@
       "dz-oran-latitude-35-meridien"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 3 Sky Lounge by Liberté: no position"
+    ]
+   }
   },
   {
    "id": "combo-oran-old-port-fish-and-gardens",
@@ -822,7 +893,15 @@
      "dwell_minutes": 60,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Restaurant La Mouette II: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-family-zoo-park-lunch-rides",
@@ -929,7 +1008,16 @@
       "dz-oran-cool-park"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Restaurant M'Sirda (مطعم مسيردة): no position",
+     "stop 3 Restaurant M'Sirda (مطعم مسيردة): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-kids-birthday-kiddy-pralin-vanille",
@@ -1013,7 +1101,16 @@
       "dz-oran-deylice-glaces"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Restaurant Pralin Illusion: hours not published",
+     "stop 3 Vanille Fraise: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-bollywood-then-modjo-lounge",
@@ -1087,7 +1184,16 @@
       "dz-oran-latitude-35-meridien"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Bollywood Restaurant (مطعم بوليوود): hours not published",
+     "stop 2 Le Modjo Lounge: no position"
+    ]
+   }
   },
   {
    "id": "combo-oran-ain-el-turk-beach-fish-club",
@@ -1175,7 +1281,16 @@
       "dz-oran-sun-club-house"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 El Bahri (Bousfer Plage): hours not published",
+     "stop 3 Neptune Club (Aïn El Turk): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-madagh-bousfer-day-trip",
@@ -1258,7 +1373,16 @@
       "dz-oran-cap-falcon"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 El Bahri (Bousfer Plage): hours not published",
+     "stop 3 Aïn El Turk corniche: no position"
+    ]
+   }
   },
   {
    "id": "combo-oran-literary-coffee-zabana-central-perk",
@@ -1350,7 +1474,17 @@
       "dz-oran-le-marquis"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Le Manifeste: hours not published",
+     "stop 2 Ahmed Zabana National Museum: hours not published",
+     "stop 3 Central Perk Oran: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-teen-cinema-dinner-juice",
@@ -1434,7 +1568,18 @@
       "dz-oran-vanille-fraise"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 AZ Grand Ciné: hours not published",
+     "stop 2 The Mexican - Mexican Food: no position",
+     "stop 2 The Mexican - Mexican Food: hours not published",
+     "stop 3 Fruitella: hours not published"
+    ]
+   }
   }
  ]
 }

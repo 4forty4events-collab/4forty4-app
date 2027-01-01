@@ -84,7 +84,17 @@
     "Pacha Club current operation",
     "Cosmopolitain party nights",
     "PianoPiano Lounge floor reopening"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 1 PianoPiano.dz: arrives 20:00 before opening"
+    ],
+    "unknown": [
+     "stop 2 Cosmopolitain: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-birthday-le-101",
@@ -159,7 +169,13 @@
    "needs_verification": [
     "cake/birthday arrangements",
     "prices"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-algiers-birthday-teri-park-taj-mahal-tmv",
@@ -244,7 +260,17 @@
     "Teri Park hours and card prices",
     "TMV screening times",
     "restaurant booking for groups"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Teri Park: hours not published",
+     "stop 2 Taj Mahal Chéraga: hours not published",
+     "stop 3 TMV Cinemas Garden City: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-annaba-cours-corniche-sheraton-night",
@@ -271,9 +297,7 @@
     "fri"
    ],
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 330,
    "stops": [
@@ -338,7 +362,16 @@
    "confidence": "high",
    "needs_verification": [
     "Al Pesto reservation"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Annaba Corniche (seafront): no position"
+    ]
+   },
+   "weather_note": "Limited to summer because Annaba Corniche (seafront) operates in summer only."
   },
   {
    "id": "combo-annaba-friends-sheraton-evening",
@@ -405,7 +438,13 @@
    "confidence": "high",
    "needs_verification": [
     "DJ schedule"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-annaba-w2-farouk-land-birthday",
@@ -488,7 +527,15 @@
    "needs_verification": [
     "Farouk Land evening closing time",
     "Hugo Lounge age/entry policy"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Farouk Land Park: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-birthday-fun-park-burgers-desserts",
@@ -571,7 +618,15 @@
     "amusement park hours and ride prices",
     "House Of Burgers group booking"
    ],
-   "alternatives_note": "On Friday start after 17:00 because House Of Burgers opens late."
+   "alternatives_note": "On Friday start after 17:00 because House Of Burgers opens late.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Parc de Loisirs (amusement park): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-boumerdes-w2-group-grill-seafront-cafe",
@@ -595,7 +650,7 @@
     "fri"
    ],
    "season": [
-    "all_year"
+    "summer"
    ],
    "duration_minutes": 210,
    "budget": {
@@ -656,7 +711,17 @@
       "dz-boumerdes-buono-gelato"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 الكباب البوسني Bosnian Kabab: hours not published",
+     "stop 3 Aquarium café restaurant: hours not published"
+    ]
+   },
+   "weather_note": "Limited to summer because Boumerdès seafront (front de mer) operates in summer only."
   },
   {
    "id": "combo-constantine-sunset-dinner-lounge",
@@ -742,7 +807,15 @@
    "confidence": "high",
    "needs_verification": [
     "reservation at Jannah"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-sunset-karaoke-nightcap",
@@ -831,7 +904,15 @@
     "which nights TakeOff runs karaoke or live music",
     "TakeOff Friday opening"
    ],
-   "weather_note": "The monument is exposed to wind; in winter sunset is around 17:30."
+   "weather_note": "The monument is exposed to wind; in winter sunset is around 17:30.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-birthday-snober-tinbox",
@@ -923,7 +1004,15 @@
     "La Calèche address",
     "Snober Land winter hours",
     "ride prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 La Calèche café restaurant pâtisserie: no position"
+    ]
+   }
   },
   {
    "id": "combo-oran-cliff-hotels-sunset-to-late",
@@ -1004,7 +1093,15 @@
    "needs_verification": [
     "Latitude 35 closing time (01:00 vs 04:00)",
     "Café Cosy hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-oran-ain-el-turk-beach-to-club",
@@ -1088,7 +1185,15 @@
     "entry policy",
     "safe late taxis"
    ],
-   "alternatives_note": "Swap the club for the Corniche terraces if nightlife is not wanted."
+   "alternatives_note": "Swap the club for the Corniche terraces if nightlife is not wanted.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Neptune Club (Aïn El Turk): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-kids-birthday-kiddy-pralin-vanille",
@@ -1172,7 +1277,16 @@
       "dz-oran-deylice-glaces"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Restaurant Pralin Illusion: hours not published",
+     "stop 3 Vanille Fraise: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-family-park-and-mall",
@@ -1252,7 +1366,13 @@
    "needs_verification": [
     "prices",
     "rink session times"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-setif-w2-birthday-laser-dinner-gelato",
@@ -1339,7 +1459,15 @@
    "needs_verification": [
     "laser game hours and price",
     "Marina group booking"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Laser game arena (Dream Games, Park Mall): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-w2-family-tipazia-parc-beach",
@@ -1365,7 +1493,6 @@
     "sat"
    ],
    "season": [
-    "spring",
     "summer"
    ],
    "duration_minutes": 390,
@@ -1380,7 +1507,7 @@
     "status": "unchecked",
     "note": "Tipazia Parc days and hours not published; RCDB phone +213 24 37 11 54"
    },
-   "weather_note": "Beach stop suits May–September; in cooler months swap it for the Tipaza port promenade.",
+   "weather_note": "Beach stop suits May–September; in cooler months swap it for the Tipaza port promenade. Limited to summer because Chenoua beach operates in summer only.",
    "alternatives_note": "Pizzeria la parisienne instead of Aloha vibes.",
    "confidence": "medium",
    "needs_verification": [
@@ -1437,7 +1564,17 @@
      "dwell_minutes": 30,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Tipazia Parc: hours not published",
+     "stop 2 Aloha vibes: hours not published",
+     "stop 4 So-frisc'o Glace shop tipaza: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-birthday-games-sadoudi",
@@ -1521,7 +1658,15 @@
    "needs_verification": [
     "Flash Games hours",
     "exact addresses of Flash Games and Maison Sadoudi"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Flash Games: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-aqua-center-sebs-garden-gelato",
@@ -1607,7 +1752,20 @@
     "Aqua Center address, hours and season",
     "Seb's Garden booking",
     "Quindi Gelato address"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Aqua Center: no position",
+     "stop 1 Aqua Center: hours not published",
+     "stop 2 Seb's Garden: no position",
+     "stop 2 Seb's Garden: hours not published",
+     "stop 3 Quindi Gelato: no position",
+     "stop 3 Quindi Gelato: hours not published"
+    ]
+   }
   }
  ]
 }

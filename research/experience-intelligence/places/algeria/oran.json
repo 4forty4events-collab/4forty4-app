@@ -1317,9 +1317,17 @@
     "note": "guides say it charges a premium; no figures"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Nightly 22:30–05:00 (directory)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
    },
    "reservations": null,
    "entry_requirements": null,
@@ -1394,18 +1402,22 @@
      "title": "Wikipedia: Hotel Oran Bay",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/activite/arena-club-oran-31000",
+     "title": "Arena Club à Oran 31000 (Winrouh)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2",
-      "s4",
-      "s6"
+      "w4a"
      ],
-     "note": "hotel lists a 'disco'; name unconfirmed"
+     "note": "Evendo and Winrouh both name it Arena Club at Hôtel Oran Bay (129 reviews)"
     },
     "category": {
      "status": "secondary",
@@ -1417,8 +1429,7 @@
     "music_entertainment": {
      "status": "secondary",
      "source_ids": [
-      "s2",
-      "s4"
+      "w4a"
      ]
     },
     "price": {
@@ -1430,19 +1441,24 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s8",
-      "s2"
+      "w4a"
      ]
     },
     "suitable_for": {
      "status": "inference",
      "note": "from venue type and setting"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "current club name (Arena Club vs Atmosphère)",
      "whether open during renovation",
@@ -1451,7 +1467,15 @@
      "dress code"
     ]
    },
-   "notes": "Possibly two names for one venue; Atmosphère evidence is old (expat forum c. 2010, Wikivoyage). Do not publish a name until checked."
+   "notes": "Possibly two names for one venue; Atmosphère evidence is old (expat forum c. 2010, Wikivoyage). Do not publish a name until checked.",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Two current directories agree on the name 'Arena Club' at Hôtel Oran Bay; 'Atmosphère' is the old name. Phone +213 770 07 38 89 per Winrouh. Entry, dress code, alcohol unknown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-sky-lounge-by-liberte",
@@ -1957,21 +1981,44 @@
      "title": "Petit Futé: Le Titanic",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.tripadvisor.com/ShowUserReviews-g303167-d3511764-r239046928-Le_Titanic-Oran_Oran_Province.html",
+     "title": "'Good beer and good price' – review of Le Titanic, Oran (Tripadvisor; older review)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://mapcarta.com/fr/N2270864915",
+     "title": "Le Titanic – restaurant, Oran (Mapcarta/OpenStreetMap; seen in search results)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4c",
+     "url": "https://www.snapchat.com/place/le-titanic/e04697d8-9994-11e8-948b-3f2653d2561c",
+     "title": "Le Titanic (Snapchat place)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "undated Petit Futé listing"
+      "w4a",
+      "w4b",
+      "w4c"
+     ]
     },
     "alcohol": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "review title mentions beer; review is old"
     },
     "hours": {
      "status": "secondary",
@@ -1981,7 +2028,7 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -1990,7 +2037,15 @@
      "hours"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Several independent listings (Tripadvisor, OSM, Snapchat, Petit Futé) but no dated recent evidence; OSM coordinates available on the Mapcarta page (not opened).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-le-cardinal",
@@ -2209,14 +2264,20 @@
      "title": "Evendo: Best nightclubs in Oran region (2026)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://djawhara.wheree.com/",
+     "title": "Djawhara – Night Clubs in Oran Province (Wheree, updated Nov 2025)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w4a"
      ]
     },
     "location": {
@@ -2232,7 +2293,7 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -2242,7 +2303,15 @@
      "music"
     ]
    },
-   "notes": "Directory descriptions are generic; Aïn El Turk clubs change often."
+   "notes": "Directory descriptions are generic; Aïn El Turk clubs change often.",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "A third directory (Wheree, Nov 2025) lists it as a night club; a blog names a separate 'Cabaret El Djawhara' on rue Frih Mohammed in Oran (new record dz-oran-cabaret-el-djawhara-rue-frih-mohammed) — check whether they are related. Still no official account.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-solazur-club",
@@ -2322,22 +2391,28 @@
      "title": "Evendo: Best nightclubs in Oran region (2026)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/activite/solazur-club-ain-el-turk",
+     "title": "Solazur Club à Aïn El Turk (Winrouh)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
-     ]
+      "w4a"
+     ],
+     "note": "second directory, 163 reviews"
     },
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "decoded from plus code"
+      "w4a"
+     ]
     },
     "suitable_for": {
      "status": "inference",
@@ -2345,8 +2420,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "hours",
@@ -2355,7 +2430,15 @@
      "music"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Second directory with coordinates; still no hours, season or music details.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-neptune-club",
@@ -2716,17 +2799,30 @@
      "title": "Trip.com: Hotel les Pins d'Or, Aïn El Turk (search result listing)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/p/Salle-Des-F%C3%AAtes-Les-Pins-DOr-100054409393233/",
+     "title": "Salle des Fêtes Les Pins d'Or (Facebook, seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/groupe_lespinsdor/",
+     "title": "Les Pins d'Or (@groupe_lespinsdor), Instagram (seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s4",
-      "s3",
-      "s1"
+      "w4a",
+      "w4b"
      ],
-     "note": "hotel listing confirms the hotel; club named in guides"
+     "note": "the complex exists (hotel, residence, party hall); the nightclub itself is not confirmed"
     },
     "category": {
      "status": "secondary",
@@ -2741,7 +2837,7 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -2750,7 +2846,15 @@
      "nights"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Les Pins d'Or today shows up as a tourist complex with a hotel, residence and wedding/party hall (salle des fêtes). No current evidence of a nightclub; consider recording it as a celebration venue instead.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-le-murdjadjo-corniche-club",
@@ -2770,7 +2874,9 @@
     "precision": "unknown"
    },
    "primary_category": "nightclub",
-   "secondary_categories": [],
+   "secondary_categories": [
+    "cabaret"
+   ],
    "purday_category": "nightlife",
    "existing_venue_id": null,
    "short_reason": "Corniche nightclub/bar named by Wikivoyage alongside Les Pins d'Or and SunHouse; no recent evidence found.",
@@ -2823,28 +2929,42 @@
      "title": "Sygic Travel guide: Oran",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.petitfute.co.uk/v74020-bou-sfer/c1169-s-amuser-sortir/c1048-spectacles/1631874-cabaret-murdjadjo-plus.html",
+     "title": "Cabaret Murdjadjo Plus – Spectacle – Bou Sfer (Petit Futé; seen in search results)",
+     "type": "publication",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w4a"
      ],
-     "note": "undated guide text"
+     "note": "Petit Futé lists 'Cabaret Murdjadjo Plus' in Bou Sfer; likely the same corniche venue"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "existence",
      "location"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Probably the raï cabaret 'Murdjadjo Plus' in Bou Sfer on the western corniche; page not opened, so no details.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-king-discotheque-phenix",
@@ -2856,8 +2976,8 @@
    "record_type": "permanent_venue",
    "city": "oran",
    "wilaya": "Oran",
-   "neighbourhood": null,
-   "address": null,
+   "neighbourhood": "Es Sénia (airport roundabout)",
+   "address": "Rond-point de l'aéroport, Es Sénia (Hôtel Phoenix, Groupe Eden)",
    "location": {
     "lat": null,
     "lng": null,
@@ -2910,27 +3030,47 @@
      "title": "Expat.com forum: Where to go out in Oran (posts c. 2010)",
      "type": "other",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.petitfute.co.uk/p64-algerie/c1169-s-amuser-sortir/c1045-club-discotheque/",
+     "title": "Where to go dancing – Algeria (Petit Futé 2027 edition)",
+     "type": "publication",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "c. 2010 forum post"
+      "w4a"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "existence",
      "hotel address"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Petit Futé's current club list still carries King Club in the Phoenix hotel at the Es Sénia airport roundabout; no dated activity found, so status left unknown rather than possibly_closed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-le-qg-lounge",
@@ -3240,14 +3380,28 @@
      "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.tripadvisor.in/Attraction_Review-g303167-d25412855-Reviews-Penelope_Lounge-Oran_Oran_Province.html",
+     "title": "Penelope Lounge, Oran (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://wanderlog.com/place/details/7646415/penelope-lounge",
+     "title": "Penelope lounge (Wanderlog)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1",
-      "s2"
+      "w4a",
+      "w4b"
      ]
     },
     "location": {
@@ -3263,8 +3417,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "hours",
@@ -3272,7 +3426,15 @@
      "music"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Tripadvisor and Wanderlog listings add independent confirmation; hours, music and alcohol still unknown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-las-palmas",
@@ -3995,26 +4157,43 @@
      "title": "Petit Futé: S'amuser et sortir à Oran",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://ticketster.net/blog/oran-nightlife-guide/",
+     "title": "Oran nightlife guide (Ticketster, 17 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Cinéma Le Maghreb hosts film, theatre and comedy"
     }
    },
    "verification": {
     "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "programme",
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "duplicate_of": "dz-oran-la-salle-maghreb-le-regent",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "duplicate_of:dz-oran-la-salle-maghreb-le-regent",
+     "note": "Same hall as the existing cinema record; Dec 2026 guide says Cinéma Le Maghreb programmes film, theatre and comedy.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-kaia-pool-club",
@@ -4041,10 +4220,11 @@
    "existing_venue_id": null,
    "short_reason": "Premium pool club on the Andalouses road, opened 4 July 2026 by a Franco-Algerian entrepreneur.",
    "atmosphere": [],
-   "music_entertainment": null,
+   "music_entertainment": "Resident Franco-Algerian DJ during the day",
    "suitable_for": [
     "friends",
-    "couples"
+    "couples",
+    "groups"
    ],
    "time_of_day": [
     "afternoon",
@@ -4057,21 +4237,24 @@
    "indoor_outdoor": "outdoor",
    "price": {
     "level": 3,
-    "min_dzd": null,
-    "max_dzd": null,
+    "min_dzd": 5000,
+    "max_dzd": 6000,
     "note": "described as premium; no prices found"
    },
    "hours": {
-    "text": null,
+    "text": "10:00–20:00 (summer season; per Algérie Nomades, July 2026)",
     "opening_days": null,
-    "late_close": null
+    "late_close": false
    },
-   "reservations": null,
+   "reservations": "Recommended, ideally 15+ days ahead for weekends and high season; online or by phone",
    "entry_requirements": null,
    "dress_code": null,
    "alcohol": "unknown",
    "moments": {
-    "pool": true
+    "pool": true,
+    "sea": true,
+    "view": true,
+    "dj": true
    },
    "links": {
     "website": null,
@@ -4096,25 +4279,55 @@
      "title": "Visa-Algérie: Kaïa Pool Club ouvre à Oran (search result title only; page not read)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://algerienomades.com/oran-kaia-pool-club/",
+     "title": "Oran : Kaïa Pool Club (Algérie Nomades, 4 July 2026, updated 17 July 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1",
-      "s2"
+      "w4a"
      ],
-     "note": "visa-algerie known from search title only"
+     "note": "Two independent publications (visa-algerie.com and Algérie Nomades) report the July 2026 opening"
     },
     "suitable_for": {
      "status": "inference",
      "note": "from venue type and setting"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "reservations": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact location",
@@ -4124,7 +4337,15 @@
      "entry rules"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Day pool club (10:00–20:00) rather than an evening venue; no official social account found; alcohol and dress code not stated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-front-de-mer",
@@ -4939,8 +5160,8 @@
    "indoor_outdoor": "outdoor",
    "price": {
     "level": 1,
-    "min_dzd": null,
-    "max_dzd": null,
+    "min_dzd": 30,
+    "max_dzd": 60,
     "note": "moderate public fee (2026); Generation Voyage says from about €0.50"
    },
    "hours": {
@@ -5002,6 +5223,13 @@
      "title": "Middle East Eye: 'In Oran, people live' (undated, after Aug 2022)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-oran-top-25-30-activites/",
+     "title": "Le Mag Voyage: Que faire à Oran (2 Sep 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -5028,13 +5256,12 @@
     "price": {
      "status": "secondary",
      "source_ids": [
-      "s2",
-      "s3"
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "high",
     "operating_status": "operating",
     "needs_verification": [
@@ -5042,7 +5269,15 @@
      "current fee"
     ]
    },
-   "notes": "Access by a narrow, steep switchback road; uneven ground inside."
+   "notes": "Access by a narrow, steep switchback road; uneven ground inside.",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Adds a published entry fee.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-santa-cruz-chapel",
@@ -7490,11 +7725,12 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": null,
-   "address": null,
+   "address": "El Moudjahid Naouri Abdelkader, Oran 31000",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 35.7318649,
+    "lng": -0.5844918,
+    "precision": "approximate",
+    "source_id": "w4b"
    },
    "primary_category": "lounge",
    "secondary_categories": [
@@ -7508,10 +7744,12 @@
     "dim",
     "intimate"
    ],
-   "music_entertainment": null,
+   "music_entertainment": "Karaoke evenings",
    "suitable_for": [
     "couples",
-    "friends"
+    "friends",
+    "birthdays",
+    "groups"
    ],
    "time_of_day": [
     "evening"
@@ -7531,17 +7769,19 @@
     "opening_days": null,
     "late_close": null
    },
-   "reservations": null,
+   "reservations": "Recommended, via Instagram @cafe.delmaroran",
    "entry_requirements": null,
    "dress_code": null,
    "alcohol": "unknown",
    "moments": {
     "terrace": true,
-    "view": true
+    "view": true,
+    "sea": true,
+    "late_food": true
    },
    "links": {
     "website": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/cafe.delmaroran/",
     "facebook": null,
     "tiktok": null,
     "maps": null,
@@ -7555,25 +7795,71 @@
      "title": "Winrouh: Restaurants romantiques à Oran (28 Feb 2026)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/blog/restaurants-vue-sur-mer-oran-terrasses",
+     "title": "Winrouh: Restaurants avec vue sur mer à Oran (7 Mar 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a-2",
+     "url": "https://www.instagram.com/cafe.delmaroran/",
+     "title": "Cafe_Del Mar (@cafe.delmaroran), Instagram (seen in search results; page not opened)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://winrouh.com/activite/cafe-del-mar-oran-31000",
+     "title": "Café Del Mar à Oran 31000 (Winrouh)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
+      "w4a-2",
+      "w4b"
      ]
     },
     "price": {
      "status": "estimate",
      "source_ids": [
-      "s1"
+      "w4a"
+     ]
+    },
+    "moments": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
+     ]
+    },
+    "reservations": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "address",
@@ -7581,7 +7867,21 @@
      "alcohol"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Café-restaurant-lounge on the Corniche (Bd de l'ALN) with an elevated terrace.",
+     "on": "2027-01-01"
+    },
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Official Instagram plus two directories (Winrouh rating 4.0 from 83). 'Cocktails' may be alcohol-free; alcohol policy not stated. Hours unknown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-el-firdaous",
@@ -12809,7 +13109,7 @@
    "links": {
     "website": null,
     "instagram": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/Canastelrestaurant/",
     "tiktok": null,
     "maps": null,
     "booking": null
@@ -12836,15 +13136,20 @@
      "title": "Le Canastel 19853507 (trip.com) (search result)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/Canastelrestaurant/",
+     "title": "Restaurant le Canastel (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "official",
      "source_ids": [
-      "s1",
-      "s2",
-      "s3"
+      "w4a"
      ]
     },
     "category": {
@@ -12865,11 +13170,17 @@
     },
     "suitable_for": {
      "status": "inference"
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -12879,7 +13190,15 @@
      "prices"
     ]
    },
-   "notes": "Restaurant Guru rating 2.7 at access; check current quality. [wave 2]"
+   "notes": "Restaurant Guru rating 2.7 at access; check current quality. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Adds official social to existing Restaurant Guru/Evendo/Trip.com listings.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-arabesque",
@@ -19027,7 +19346,8 @@
    "dress_code": null,
    "alcohol": "unknown",
    "moments": {
-    "dancing": true
+    "dancing": true,
+    "live_music": true
    },
    "links": {
     "website": null,
@@ -19045,13 +19365,28 @@
      "title": "Evendo: best nightclubs in Oran Region",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g303167-d4372339-i109168011-Hotel_Liberte-Oran_Oran_Province.html",
+     "title": "piano bar HAVANA – picture of Hôtel Liberté, Oran (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://winrouh.com/activite/havana-club-oran-31000",
+     "title": "HAVANA CLUB, Oran (Winrouh nightlife listing, rating 3.0 from 10)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
+      "w4a",
+      "w4b"
      ]
     },
     "category": {
@@ -19079,7 +19414,7 @@
     "music_entertainment": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
      ]
     },
     "atmosphere": {
@@ -19094,8 +19429,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "current operating status",
@@ -19103,7 +19438,15 @@
      "prices"
     ]
    },
-   "notes": "Only 5 reviews on Evendo; check it is still operating. [wave 2]"
+   "notes": "Only 5 reviews on Evendo; check it is still operating. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Hôtel Liberté's Havana is described as a piano bar; now three listings (Evendo, Winrouh, Tripadvisor photo). Hours and current programme unconfirmed; low ratings.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-q-lounge-coffee",
@@ -19204,7 +19547,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Only Evendo pages and an unlocated Snapchat place named 'Q Lounge'.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-skyros-billard",
@@ -22886,9 +23237,10 @@
    "neighbourhood": "Bir El Djir",
    "address": "Chemin de la Reina, îlot 2 7/1, Bir El Djir",
    "location": {
-    "lat": 35.72,
-    "lng": -0.545,
-    "precision": "approximate"
+    "lat": 35.7216,
+    "lng": -0.5631,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "theme_park",
    "secondary_categories": [
@@ -22902,7 +23254,10 @@
    "music_entertainment": null,
    "suitable_for": [
     "families",
-    "young_children"
+    "young_children",
+    "teenagers",
+    "birthdays",
+    "friends"
    ],
    "time_of_day": [
     "afternoon",
@@ -22913,15 +23268,23 @@
    ],
    "indoor_outdoor": "outdoor",
    "price": {
-    "level": null,
-    "min_dzd": null,
-    "max_dzd": null,
-    "note": null
+    "level": 1,
+    "min_dzd": 100,
+    "max_dzd": 1200,
+    "note": "Trampoline 800 DA/h; laser game 600 DA/game; karting 1,200 DA/10 min; arcade 100 DA/token; bumper cars 300 DA/5 min; creative workshop 500 DA (official site)."
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Sat–Sun 10:00–23:00; Mon–Thu 14:00–23:00; Fri 14:30–23:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
    },
    "reservations": null,
    "entry_requirements": null,
@@ -22932,7 +23295,7 @@
     "play": true
    },
    "links": {
-    "website": null,
+    "website": "https://coolparkdz.com/en",
     "instagram": null,
     "facebook": null,
     "tiktok": null,
@@ -22961,6 +23324,13 @@
      "title": "Cool Park: A Family-Friendly Oasis in Bir El Djir (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://coolparkdz.com/en",
+     "title": "Cool Park Oran – official site",
+     "type": "official_site",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -22979,22 +23349,36 @@
      ]
     },
     "location": {
-     "status": "inference",
-     "note": "Approximate area coordinates from the neighbourhood/town named in the sources"
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     },
     "address": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
+      "w4a"
      ]
     },
     "suitable_for": {
      "status": "inference"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "price": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "medium",
+    "last_verified": "2027-01-01",
+    "confidence": "high",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -23002,7 +23386,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Official site publishes address, coordinates, hours and per-attraction prices; phone 0659 94 56 98.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-kiddy-garden",
@@ -27274,12 +27666,13 @@
    "record_type": "permanent_venue",
    "city": "oran",
    "wilaya": "Oran",
-   "neighbourhood": null,
+   "neighbourhood": "Forêt de M'sila (meeting point)",
    "address": null,
    "location": {
-    "lat": 35.6971,
-    "lng": -0.6308,
-    "precision": "city_centre"
+    "lat": 35.6229,
+    "lng": -0.8991,
+    "precision": "approximate",
+    "source_id": "w4a"
    },
    "primary_category": "adventure",
    "secondary_categories": [
@@ -27298,17 +27691,25 @@
    "season": [],
    "indoor_outdoor": "outdoor",
    "price": {
-    "level": null,
-    "min_dzd": null,
+    "level": 2,
+    "min_dzd": 5000,
     "max_dzd": null,
-    "note": null
+    "note": "From 5,000 DA per 1-hour ride; transport extra (Tahwissa)."
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
+    "text": "Every day by reservation; arrive 20 min early (Tahwissa)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
     "late_close": null
    },
-   "reservations": null,
+   "reservations": "Reservation only.",
    "entry_requirements": null,
    "dress_code": null,
    "alcohol": "unknown",
@@ -27334,6 +27735,13 @@
      "title": "ORAN QUAD AVENTURES - Instagram",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://tahwissa.app/fr/providers/oranquadaventures-t0001",
+     "title": "Tahwissa provider page: Oran Quad Aventures (19 reviews, Oct 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -27344,19 +27752,33 @@
      ]
     },
     "location": {
-     "status": "inference",
-     "note": "city centre placeholder; exact position not found"
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     },
     "category": {
      "status": "official",
      "source_ids": [
       "s1"
      ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -27364,7 +27786,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Recent reviews (Oct 2026) on the booking platform; coordinates are the provider pin, near the Forêt de M'sila meeting point.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-wahran-quad-location",
@@ -29720,11 +30150,12 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Gambetta",
-   "address": null,
+   "address": "Av. Djellat Habib, Gambetta, Oran 31000",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 35.709405,
+    "lng": -0.619045,
+    "precision": "exact",
+    "source_id": "w4b"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -29736,8 +30167,8 @@
    "indoor_outdoor": "unknown",
    "price": {
     "level": 1,
-    "min_dzd": null,
-    "max_dzd": null,
+    "min_dzd": 550,
+    "max_dzd": 2490,
     "note": "Restaurant Guru price band $ (of $$$$)"
    },
    "alcohol": "unknown",
@@ -29748,15 +30179,29 @@
      "title": "Restaurant Guru — Restaurantes en Oran (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://sopizz.com/",
+     "title": "So Pizz — official site (7 branches)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://wanderlog.com/place/details/16157123/so-pizz-gambetta",
+     "title": "So pizz Gambetta — Wanderlog",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -29767,28 +30212,74 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4b"
      ],
-     "note": "area as given on the list page"
+     "note": "Google Maps link on Wanderlog"
     },
     "price": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "address": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4b"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b",
+      "w4a"
+     ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "high",
+    "operating_status": "operating",
     "needs_verification": [
      "exact location / coordinates",
      "opening hours",
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 4.9 (425 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 4.9 (425 votes). [wave 3]",
+   "hours": {
+    "text": "Sat–Thu 11:00–00:00; Fri 18:00–00:00 (Google via Wanderlog); official: opens 11:00, Fridays call ahead",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "links": {
+    "website": "https://sopizz.com/",
+    "instagram": "https://www.instagram.com/sopizz_dz/",
+    "facebook": "https://www.facebook.com/Sopizzdz",
+    "tiktok": "https://www.tiktok.com/@sopizzdz"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Google 4.8 (370) per Wanderlog.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-box-eat",
@@ -30281,11 +30772,12 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Bir El Djir",
-   "address": null,
+   "address": "PCF5+QW9, Bir El Djir",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 35.724416,
+    "lng": -0.590148,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -30307,15 +30799,29 @@
      "title": "Restaurant Guru — Restaurantes en Oran (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://wanderlog.com/place/details/10526214/restaurant-la-corniche",
+     "title": "Restaurant la corniche — Wanderlog",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/r.lacorniche/",
+     "title": "Restaurant la corniche — Facebook (listed as website on Wanderlog)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -30326,28 +30832,63 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "area as given on the list page"
+      "w4a"
+     ]
     },
     "price": {
      "status": "secondary",
      "source_ids": [
       "s1"
      ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "exact location / coordinates",
      "opening hours",
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.3 (117 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.3 (117 votes). [wave 3]",
+   "hours": {
+    "text": "Daily 09:00–23:45 (Google via Wanderlog)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "links": {
+    "facebook": "https://www.facebook.com/r.lacorniche/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Google 3.9 (87), mixed reviews (slow service, high prices noted). Phone +213 660 45 83 31.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-le-macaron-patisserie-2",
@@ -30657,6 +31198,13 @@
      "title": "Restaurant Guru — Restaurantes en Oran (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/tastyfooddz31/",
+     "title": "Tasty Food (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -30685,10 +31233,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -30697,7 +31252,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.1 (70 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.1 (70 votes). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/tastyfooddz31/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "'31' = Oran; USTO branch not stated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-le-resto",
@@ -30985,7 +31551,7 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Maraval",
-   "address": null,
+   "address": "Trig 6, Maraval, Oran",
    "location": {
     "lat": null,
     "lng": null,
@@ -31001,8 +31567,8 @@
    "indoor_outdoor": "unknown",
    "price": {
     "level": 2,
-    "min_dzd": null,
-    "max_dzd": null,
+    "min_dzd": 550,
+    "max_dzd": 2490,
     "note": "Restaurant Guru price band $$ (of $$$$)"
    },
    "alcohol": "unknown",
@@ -31013,15 +31579,29 @@
      "title": "Restaurant Guru — Restaurantes en Oran (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://sopizz.com/locaux/so-pizz-maraval/",
+     "title": "So Pizz MARAVAL — official branch page",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://sopizz.com/",
+     "title": "So Pizz — official site (7 branches)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -31037,23 +31617,68 @@
      "note": "area as given on the list page"
     },
     "price": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
+      "w4b"
+     ]
+    },
+    "address": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "exact location / coordinates",
      "opening hours",
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 4.8 (310 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 4.8 (310 votes). [wave 3]",
+   "hours": {
+    "text": "Mon & Thu 11:00–23:00; Tue, Wed, Sat, Sun 11:00–22:30; Fri confirm by phone (Google listing as recorded on official page, 27 Dec 2026)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "links": {
+    "website": "https://sopizz.com/locaux/so-pizz-maraval/",
+    "maps": "https://maps.app.goo.gl/XG976XHXvrg7UaEN9",
+    "instagram": "https://www.instagram.com/sopizz_dz/",
+    "facebook": "https://www.facebook.com/Sopizzdz"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Official branch page (corner shopfront on Trig 6); branch phone 0558 89 10 94; no lat/lng stated (short Maps link only).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-tasty-crousty-dz",
@@ -31504,15 +32129,21 @@
      "title": "Restaurant Guru — Restaurantes en Oran (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/cookersoran/",
+     "title": "Cookers (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -31532,11 +32163,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -31544,7 +32181,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.8 (26 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.8 (26 votes). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/cookersoran/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Handle 'cookersoran'.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-raifood",
@@ -32410,11 +33058,12 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Bir El Djir",
-   "address": null,
+   "address": "W75, Bir El Djir (PCG6+H48), Bir El Djir",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 35.726413,
+    "lng": -0.589672,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -32438,15 +33087,21 @@
      "title": "Restaurant Guru — Restaurantes en Oran (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://wanderlog.com/list/geoCategory/208561/where-to-eat-best-restaurants-in-oran-province",
+     "title": "Where to eat: the 50 best restaurants in Oran Province — Wanderlog",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -32457,9 +33112,9 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
      ],
-     "note": "area as given on the list page"
+     "note": "decoded from plus code PCG6+H48 on Wanderlog"
     },
     "price": {
      "status": "secondary",
@@ -32469,8 +33124,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -32478,7 +33133,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: 2.9 (6 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: 2.9 (6 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Google 3.0 (46). Wanderlog shows an IP-address 'website', ignored. Second independent directory (Google data via Wanderlog).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-the-factory-fish",
@@ -32620,7 +33283,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: 2.8 (161 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: 2.8 (161 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Mariscos Gambetta Oran' + Gambetta/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. 'Pêcherie Marisco' / @restaurant_marisco found without city; not matched.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-golden-fish-rivau",
@@ -32764,9 +33435,10 @@
    "neighbourhood": "Seddikia",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 35.712757,
+    "lng": -0.60712,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -32790,15 +33462,36 @@
      "title": "Restaurant Guru — Restaurantes en Oran (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://wanderlog.com/place/details/3193077",
+     "title": "Pizza UP! — Wanderlog (Oran)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/pizzauporan/",
+     "title": "PIZZA UP! (@pizzauporan) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4c",
+     "url": "https://www.facebook.com/PizzaUP31/",
+     "title": "PIZZA UP (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -32809,28 +33502,66 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
      ],
-     "note": "area as given on the list page"
+     "note": "full plus code 8C7XP97V+45; falls east of Cité Courbet in the Seddikia area — branch match by name+area, not stated"
     },
     "price": {
      "status": "secondary",
      "source_ids": [
       "s1"
      ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4b",
+      "w4c"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "exact location / coordinates",
      "opening hours",
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 4.8 (256 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 4.8 (256 votes). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/pizzauporan/",
+    "facebook": "https://www.facebook.com/PizzaUP31/"
+   },
+   "hours": {
+    "text": "Sat–Thu 11:30–15:30 and 18:30–23:30; Fri 18:30–23:30 (Google via Wanderlog)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Google 4.5 (154). Wanderlog listing is 'Pizza UP!' Oran without branch name; matched to Seddikia by location.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-la-bonne-pizza-feu-de-bois",
@@ -32935,15 +33666,21 @@
      "title": "Restaurant Guru — Restaurantes en Oran (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/foodloveroran/",
+     "title": "food lover (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -32963,11 +33700,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -32975,7 +33718,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 2.7 (312 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 2.7 (312 votes). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/foodloveroran/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Handle 'foodloveroran'.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-west-pizza-kraouti",
@@ -33884,11 +34638,12 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Courbet",
-   "address": null,
+   "address": "02 Cité Courbet, Hai Seddikia, Oran 31000",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 35.712739,
+    "lng": -0.61176,
+    "precision": "exact",
+    "source_id": "w4b"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -33912,15 +34667,29 @@
      "title": "Restaurant Guru — Restaurantes en Oran (list page 2)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "http://maharajadz.com/",
+     "title": "Maharaja Indian Restaurant — official site",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://wanderlog.com/place/details/2802382",
+     "title": "Maharaja Indian Restaurant, Courbet, Oran — Wanderlog",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -33931,28 +34700,94 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4b"
      ],
-     "note": "area as given on the list page"
+     "note": "coordinates from the Google Maps link on the Wanderlog page"
     },
     "price": {
      "status": "secondary",
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ],
+     "note": "official site gives one chain-wide schedule; Google listing differs slightly"
+    },
+    "reservations": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "atmosphere": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "site: 'digne d'une grande production Bollywoodienne'; 'cadre agréable, conviviale et serein'"
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "high",
+    "operating_status": "operating",
     "needs_verification": [
      "exact location / coordinates",
      "opening hours",
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: indian. Rating text shown on list page — Restaurant Guru: 4.8 (694 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: indian. Rating text shown on list page — Restaurant Guru: 4.8 (694 votes). [wave 3]",
+   "hours": {
+    "text": "Official site: Sat–Thu 11:30–23:30, Fri 18:00–23:30 (chain-wide). Wanderlog/Google: Sun–Thu 11:30–23:00, Fri 18:30–23:30, Sat 11:30–23:30",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": "Table booking form on the official site; phone 041 749 106 / 0550 495 562",
+   "atmosphere": [
+    "indian_themed_decor",
+    "bollywood_style_setting"
+   ],
+   "links": {
+    "website": "http://maharajadz.com/",
+    "facebook": "https://www.facebook.com/maharaja.algerie/",
+    "instagram": "https://www.instagram.com/maharaja.indian.restaurant",
+    "tiktok": "https://www.tiktok.com/@maharaja.indian.restau"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Google 4.0 (577 reviews), Tripadvisor 3.8 (114) per Wanderlog. Official site lists Oran branches: Courbet, Khemisti (ex El Akid), AZ Mall Grand.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-walid-karti",
@@ -34040,11 +34875,12 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Bir El Djir",
-   "address": null,
+   "address": "PCG6+36R, Bir El Djir",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 35.725237,
+    "lng": -0.589484,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -34068,6 +34904,20 @@
      "title": "Restaurant Guru — Restaurantes en Oran (list page 2)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://wanderlog.com/list/geoCategory/557653/best-family-restaurants-in-oran",
+     "title": "The 27 best family restaurants in Oran — Wanderlog (LE CINQ entry)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/LECINQORAN/",
+     "title": "LE CINQ ORAN — Facebook (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -34087,28 +34937,46 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
      ],
-     "note": "area as given on the list page"
+     "note": "decoded from Google plus code PCG6+36R shown on Wanderlog"
     },
     "price": {
      "status": "secondary",
      "source_ids": [
       "s1"
      ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "Wanderlog entry marked 'Permanently Closed'"
     }
    },
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "unknown",
+    "operating_status": "possibly_closed",
     "needs_verification": [
      "exact location / coordinates",
      "opening hours",
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant, café, pizzeria, pub; algerian. Rating text shown on list page — Restaurant Guru: 4.8 (263 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant, café, pizzeria, pub; algerian. Rating text shown on list page — Restaurant Guru: 4.8 (263 votes). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/LECINQORAN/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "closed",
+     "note": "Wanderlog/Google marks LE CINQ 'Permanently Closed'; a Facebook page LE CINQ ORAN exists but its activity could not be checked (Facebook not fetchable).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-burj-wahran",
@@ -34354,6 +35222,13 @@
      "title": "Restaurant Guru — Restaurantes en Oran (list page 3)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/restaurantlaguinguette/",
+     "title": "Restaurant la Guinguette (@restaurantlaguinguette) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -34382,10 +35257,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -34394,7 +35276,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 4.8 (99 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 4.8 (99 votes). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/restaurantlaguinguette/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Surfaced with Canastel query; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-machawi-ilyes",
@@ -35103,7 +35996,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 4.9 (311). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 4.9 (311). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Nahlo's Restaurant' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-atempo-restaurant",
@@ -35140,15 +36041,36 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/atempo_restaurant/",
+     "title": "Atempo Restaurant (@atempo_restaurant) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/atemporest/",
+     "title": "Atempo Restaurant (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4c",
+     "url": "https://freshuporan.com/",
+     "title": "Fresh'Up Café Restaurant — official site (links 'notre voisin' Atempo)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4c",
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -35168,11 +36090,19 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ],
+     "note": "accounts matched by name; Oran context from Fresh'Up site"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -35180,7 +36110,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Italian. Rating text shown on list page — Restaurant Guru: 4.9 (281). [wave 3]"
+   "notes": "Cuisine/type on list page: Italian. Rating text shown on list page — Restaurant Guru: 4.9 (281). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/atempo_restaurant/",
+    "facebook": "https://www.facebook.com/atemporest/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Fresh'Up's official site links Atempo as its neighbouring Italian restaurant (Boulevard des Lions area, Bir El Djir).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-fresh-up-restaurant-cafe-brunch",
@@ -35189,11 +36131,12 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Bir El Djir",
-   "address": null,
+   "address": "Boulevard des Lions, Bir El Djir (plus code PC6M+752)",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 35.7107279,
+    "lng": -0.5673191,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -35217,15 +36160,29 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://freshuporan.com/",
+     "title": "Fresh'Up Café Restaurant — official site",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://wanderlog.com/place/details/16233149/freshup-restaurant-caf%C3%A9--brunch",
+     "title": "FRESH'UP restaurant, café & brunch — Wanderlog",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -35234,30 +36191,97 @@
      ]
     },
     "location": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
+      "w4a",
+      "w4b"
      ],
-     "note": "area as given on the list page"
+     "note": "embedded Google Maps coordinates on official site, match Wanderlog"
     },
     "price": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4b"
+     ],
+     "note": "level inferred from one dish price"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
+     ]
+    },
+    "reservations": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "atmosphere": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ],
+     "note": "'une ambiance chaleureuse' (site); 'cozy and welcoming' (review summary)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "high",
+    "operating_status": "operating",
     "needs_verification": [
      "exact location / coordinates",
      "opening hours",
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant, café, brunch. Rating text shown on list page — Restaurant Guru: 4.9 (335). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant, café, brunch. Rating text shown on list page — Restaurant Guru: 4.9 (335). [wave 3]",
+   "hours": {
+    "text": "Sat–Thu 08:30–23:00; Fri 09:00–12:30 and 15:30–23:00 (Google via Wanderlog)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": "Phone +213 561 07 10 45 (official 'Réserver une table')",
+   "atmosphere": [
+    "cosy",
+    "warm"
+   ],
+   "moments": {
+    "breakfast": true
+   },
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "links": {
+    "website": "https://freshuporan.com/",
+    "instagram": "https://www.instagram.com/freshup.oran",
+    "tiktok": "https://www.tiktok.com/@freshup.oran"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Google 4.3 (396). Official site also links the neighbouring Italian restaurant Atempo (dz-oran-atempo-restaurant).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-fresh-and-green-dz",
@@ -35292,15 +36316,21 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/freshandgreen_dz/",
+     "title": "FRESH & GREEN (@freshandgreen_dz) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -35320,11 +36350,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -35332,7 +36368,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Gluten-free, healthy. Rating text shown on list page — Restaurant Guru: 4.8 (304). [wave 3]"
+   "notes": "Cuisine/type on list page: Gluten-free, healthy. Rating text shown on list page — Restaurant Guru: 4.8 (304). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/freshandgreen_dz/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-ghost-buns",
@@ -35409,7 +36456,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 4.8 (89). [wave 3]"
+   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 4.8 (89). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Ghost Buns' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-lebanon-lebanese-restaurant-cafe",
@@ -35446,15 +36501,28 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/lebanoncafeoran",
+     "title": "Lebanon restaurant (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://wanderlog.com/list/geoCategory/208561/where-to-eat-best-restaurants-in-oran-province",
+     "title": "Where to eat: the 50 best restaurants in Oran Province — Wanderlog ('Café' → wanderlog.com/place/details/2802297/café-lebanon)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -35474,11 +36542,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
+     ],
+     "note": "Wanderlog entry 2802297 ('Café Lebanon') marked Permanently Closed; Restaurant Guru Bir El Djir list still shows it (4.8, 87)"
     }
    },
    "verification": {
     "last_verified": "2026-12-31",
-    "confidence": "low",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -35486,7 +36561,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: lebanese. Rating text shown on list page — Restaurant Guru: 4.8 (87). [wave 3]"
+   "notes": "Cuisine/type on list page: lebanese. Rating text shown on list page — Restaurant Guru: 4.8 (87). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/lebanoncafeoran"
+   },
+   "duplicate_of": "dz-oran-cafe-lebanon",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "duplicate_of:dz-oran-cafe-lebanon",
+     "note": "Same business as dz-oran-cafe-lebanon (Café Lebanon, Haï El Nour — in Bir El Djir commune); Facebook handle 'lebanoncafeoran'. Conflict: Wanderlog/Google shows Café Lebanon 'Permanently Closed' while dz-oran-cafe-lebanon is high/operating — recheck that record.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-rustino-lion-fire-bae",
@@ -35521,15 +36608,21 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/p/Rustino-Lion-fire-bae-100065272699424/",
+     "title": "Rustino Lion fire bae (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -35549,11 +36642,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -35561,7 +36660,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 4.8 (338). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 4.8 (338). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/p/Rustino-Lion-fire-bae-100065272699424/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Exact unique name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-philly-s-buns",
@@ -35598,6 +36708,13 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/phillys.bun/",
+     "title": "PHILLY’S ® (@phillys.bun) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -35626,10 +36743,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -35638,7 +36762,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Fast food. Rating text shown on list page — Restaurant Guru: 4.8 (311). [wave 3]"
+   "notes": "Cuisine/type on list page: Fast food. Rating text shown on list page — Restaurant Guru: 4.8 (311). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/phillys.bun/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Surfaced in Oran burger search; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-piconi-oran",
@@ -35675,15 +36810,29 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/piconi.oran/",
+     "title": "Piconi (@piconi.oran) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/p/Piconioran-61555426777496/",
+     "title": "Piconi.oran (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -35703,11 +36852,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -35715,7 +36871,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 4.8 (207). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 4.8 (207). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/piconi.oran/",
+    "facebook": "https://www.facebook.com/p/Piconioran-61555426777496/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-mainama-oussama",
@@ -35790,7 +36958,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 4.8 (146). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 4.8 (146). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Mainama Oussama' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-sweet-g",
@@ -35827,15 +37003,29 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/sweetgfood/",
+     "title": "Sweet G (@sweetgfood) · Oran (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/SWEETGELATO/",
+     "title": "SWEET G. Ice, Food & Drink (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -35855,11 +37045,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -35867,7 +37064,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: desserts, café. Rating text shown on list page — Restaurant Guru: 4.8 (418). [wave 3]"
+   "notes": "Cuisine/type on list page: desserts, café. Rating text shown on list page — Restaurant Guru: 4.8 (418). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/sweetgfood/",
+    "facebook": "https://www.facebook.com/SWEETGELATO/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Ice cream, food & drink.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-abra-kebab-oran",
@@ -35942,7 +37151,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: kebab. Rating text shown on list page — Restaurant Guru: 4.7 (244). [wave 3]"
+   "notes": "Cuisine/type on list page: kebab. Rating text shown on list page — Restaurant Guru: 4.7 (244). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Abra Kebab Oran' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Two Instagram accounts @abra__kebab and @abra_kebab, neither with city.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-restaurant-le-nautile",
@@ -35977,6 +37194,20 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/Restaurant.Lenautile/",
+     "title": "Restaurant Le Nautile (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/restaurant_le_nautile/",
+     "title": "Restaurant Le Nautile (@restaurant_le_nautile) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -36005,10 +37236,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -36017,7 +37256,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 4.6 (417). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 4.6 (417). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/Restaurant.Lenautile/",
+    "instagram": "https://www.instagram.com/restaurant_le_nautile/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Surfaced in Oran seafood searches; city not in title (a French 'Le Nautile' also exists).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-shawarma-ya-hala-shawrma-ya-hla",
@@ -36052,15 +37303,29 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/shawarma_yahala/",
+     "title": "Shawarma Ya hala (@shawarma_yahala) · Oran, Algeria (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/p/%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7-%D9%8A%D8%A7-%D9%87%D9%84%D8%A7-Shawarma-ya-hala-100088142950231/",
+     "title": "شاورما يا هلا Shawarma ya hala (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -36080,11 +37345,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -36095,7 +37367,19 @@
    "notes": "Cuisine/type on list page: shawarma. Rating text shown on list page — Restaurant Guru: 4.2 (356). [wave 3]",
    "name_alt": {
     "ar": "شاورما يا هلا"
-   }
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/shawarma_yahala/",
+    "facebook": "https://www.facebook.com/p/%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7-%D9%8A%D8%A7-%D9%87%D9%84%D8%A7-Shawarma-ya-hala-100088142950231/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-take-5",
@@ -36172,7 +37456,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.2 (44). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.2 (44). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Take 5' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Facebook 'LE CINQ ORAN' appeared (different venue, see dz-oran-le-cinq-oran).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-gourmandise-fz",
@@ -36332,7 +37624,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: 3 (52). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: 3 (52). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Café Royal' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-steak-land",
@@ -36410,7 +37710,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: grill, steakhouse. Rating text shown on list page — Restaurant Guru: 3 (119). [wave 3]"
+   "notes": "Cuisine/type on list page: grill, steakhouse. Rating text shown on list page — Restaurant Guru: 3 (119). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Steak Land' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-crunchy",
@@ -36447,15 +37755,21 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/crunchy_oran/",
+     "title": "Crunchy (@crunchy_oran) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -36469,11 +37783,17 @@
       "s1"
      ],
      "note": "area as given on the list page"
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -36482,7 +37802,18 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 2.9 (20). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 2.9 (20). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/crunchy_oran/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-brams-food",
@@ -36519,6 +37850,13 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/bramsfood/",
+     "title": "Brams Food (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -36541,10 +37879,17 @@
       "s1"
      ],
      "note": "area as given on the list page"
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -36554,7 +37899,18 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 2.7 (27). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 2.7 (27). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/bramsfood/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "City not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-cafe-el-hachimia",
@@ -36624,7 +37980,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: 2.6 (12). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: 2.6 (12). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Café El Hachimia' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-take-eat",
@@ -36701,7 +38065,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 2.4 (21). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 2.4 (21). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Take Eat' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-pizzeria-restaurant-garden",
@@ -36738,6 +38110,13 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/gardenpizzeriaetrestaurant/",
+     "title": "Garden Restaurant & Pizzeria (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -36766,10 +38145,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -36778,7 +38164,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (219). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (219). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/gardenpizzeriaetrestaurant/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Surfaced with Oran/Bir El Djir query; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-premium-coffee-house",
@@ -36813,6 +38210,13 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/Premium.coffee.house/",
+     "title": "Premium coffee house (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -36841,10 +38245,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -36853,7 +38264,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (85). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (85). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/Premium.coffee.house/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Opening post: 'un nouveau concept dans un univers cosy & unique avec des produits locaux et internationaux'; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-boubou-snack",
@@ -36930,7 +38352,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (177). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (177). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Boubou Snack' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Several 'Boubou Snack' pages, none with city.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-khodlak-shawarma-khdlk-shawrma",
@@ -36965,15 +38395,29 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/khodlakshawarma/",
+     "title": "Khodlak Shawarma (@khodlakshawarma) · Oran (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/p/Khodlak-shawarma-100076564410709/",
+     "title": "Khodlak shawarma (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -36993,11 +38437,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -37008,7 +38459,19 @@
    "notes": "Cuisine/type on list page: shawarma. Rating text shown on list page — Restaurant Guru: (107). [wave 3]",
    "name_alt": {
     "ar": "خدلك شاورما"
-   }
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/khodlakshawarma/",
+    "facebook": "https://www.facebook.com/p/Khodlak-shawarma-100076564410709/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-doner-king",
@@ -37087,7 +38550,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Turkish, Pizza, Fast food. Rating text shown on list page — Restaurant Guru: (67). [wave 3]"
+   "notes": "Cuisine/type on list page: Turkish, Pizza, Fast food. Rating text shown on list page — Restaurant Guru: (67). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Döner King' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-so-pizz-usto",
@@ -37096,7 +38567,7 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Bir El Djir (USTO)",
-   "address": null,
+   "address": "USTO, Bir El Djir, Oran 31000",
    "location": {
     "lat": null,
     "lng": null,
@@ -37113,8 +38584,8 @@
    "indoor_outdoor": "unknown",
    "price": {
     "level": 1,
-    "min_dzd": null,
-    "max_dzd": null,
+    "min_dzd": 550,
+    "max_dzd": 2490,
     "note": "Restaurant Guru price band $ (of $$$$)"
    },
    "alcohol": "unknown",
@@ -37125,15 +38596,29 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://sopizz.com/locaux/so-pizz-usto/",
+     "title": "So Pizz USTO — official branch page",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://sopizz.com/",
+     "title": "So Pizz — official site (7 branches)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -37149,23 +38634,68 @@
      "note": "area as given on the list page"
     },
     "price": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
+      "w4b"
+     ]
+    },
+    "address": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "exact location / coordinates",
      "opening hours",
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Italian, pizza. Rating text shown on list page — Restaurant Guru: (175). [wave 3]"
+   "notes": "Cuisine/type on list page: Italian, pizza. Rating text shown on list page — Restaurant Guru: (175). [wave 3]",
+   "hours": {
+    "text": "Sat–Thu 11:00–22:30; Fri confirm by phone (Google listing as recorded on official page, 27 Dec 2026)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "links": {
+    "website": "https://sopizz.com/locaux/so-pizz-usto/",
+    "maps": "https://maps.app.goo.gl/j4ZHY5thzi7nZE6Z8",
+    "instagram": "https://www.instagram.com/sopizz_dz/",
+    "facebook": "https://www.facebook.com/Sopizzdz"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Official branch page (wooden shopfront near the USTO district); branch phone 0552 25 78 00; no lat/lng stated (short Maps link only).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-o-dwich-oran",
@@ -37203,15 +38733,29 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/people/Odwich-Oran/100040185116059/",
+     "title": "O'dwich Oran (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/odwich_oran/",
+     "title": "O'DWICH (@odwich_oran) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -37231,11 +38775,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -37243,7 +38794,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: French fast food. Rating text shown on list page — Restaurant Guru: 3.8 (95). [wave 3]"
+   "notes": "Cuisine/type on list page: French fast food. Rating text shown on list page — Restaurant Guru: 3.8 (95). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/people/Odwich-Oran/100040185116059/",
+    "instagram": "https://www.instagram.com/odwich_oran/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-capriccio",
@@ -37280,15 +38843,21 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/capriccio.31/",
+     "title": "Capriccio Oran (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -37308,11 +38877,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -37320,7 +38895,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 3.5 (38). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 3.5 (38). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/capriccio.31/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "'.31' = Oran.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-yummy-z",
@@ -37397,7 +38983,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 3.2 (14). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 3.2 (14). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Yummy'z' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-kabdet-el-hawma",
@@ -37434,6 +39028,13 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/kabdet_elhawma/",
+     "title": "كبدة الحومة (@kabdet_elhawma) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -37462,10 +39063,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -37474,7 +39082,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: grill (liver). Rating text shown on list page — Restaurant Guru: 2.6 (200). [wave 3]"
+   "notes": "Cuisine/type on list page: grill (liver). Rating text shown on list page — Restaurant Guru: 2.6 (200). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/kabdet_elhawma/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "City not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-le-bronx-burger-chicken",
@@ -37509,6 +39128,13 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/lebronxburger/",
+     "title": "LeBronx Burger (@lebronxburger) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -37537,10 +39163,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -37549,7 +39182,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: American. Rating text shown on list page — Restaurant Guru: 2.4 (124). [wave 3]"
+   "notes": "Cuisine/type on list page: American. Rating text shown on list page — Restaurant Guru: 2.4 (124). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/lebronxburger/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "City not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-la-baraque-cheese-burger-oran",
@@ -37586,15 +39230,29 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/p/La-baraque-cheese-burger-Oran-100063746336942/",
+     "title": "La baraque cheese burger Oran (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/la_baraque_cheeseburger/",
+     "title": "La Baraque Cheese Burger (@la_baraque_cheeseburger) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -37614,11 +39272,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -37626,7 +39291,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Fast food. Rating text shown on list page — Restaurant Guru: (89). [wave 3]"
+   "notes": "Cuisine/type on list page: Fast food. Rating text shown on list page — Restaurant Guru: (89). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/p/La-baraque-cheese-burger-Oran-100063746336942/",
+    "instagram": "https://www.instagram.com/la_baraque_cheeseburger/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-pizza-et-cremerie-el-bahdja-plus",
@@ -37664,15 +39341,29 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/Pizza.ElBahdja.plus/",
+     "title": "Pizza El-Bahdja plus (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/pizza_elbahdja_plus_31/",
+     "title": "Pizza El-Bahdja plus 31 (@pizza_elbahdja_plus_31) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -37692,11 +39383,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -37704,7 +39402,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza, ice cream. Rating text shown on list page — Restaurant Guru: 4.7 (325). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza, ice cream. Rating text shown on list page — Restaurant Guru: 4.7 (325). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/Pizza.ElBahdja.plus/",
+    "instagram": "https://www.instagram.com/pizza_elbahdja_plus_31/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "'31' = Oran; brand also exists in Ouargla.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-coralia-restaurant-fishery",
@@ -37715,9 +39425,10 @@
    "neighbourhood": "Bir El Djir",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 35.7253035,
+    "lng": -0.5879755,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -37741,15 +39452,29 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "http://pecheriecoralia-restoakid.com/",
+     "title": "Pêcherie Coralia — Restaurant & Poissonnerie, Oran (official site)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://wanderlog.com/list/geoCategory/205503/where-to-eat-best-restaurants-in-oran",
+     "title": "Where to eat: the 50 best restaurants in Oran — Wanderlog",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -37758,16 +39483,29 @@
      ]
     },
     "location": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
+      "w4a"
      ],
-     "note": "area as given on the list page"
+     "note": "coordinates in official site metadata"
+    },
+    "reservations": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "domain 'restoakid' + Wanderlog 'Bir El Djir'"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "high",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -37776,7 +39514,19 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: 2.3 (398). [wave 3]"
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: 2.3 (398). [wave 3]",
+   "reservations": "By phone: +213 559 28 56 10",
+   "links": {
+    "website": "http://pecheriecoralia-restoakid.com/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Google 3.5 (~430 reviews) per Wanderlog lists. Second branch is dz-oran-restaurant-coralia-n-2.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-mister-fish-oran",
@@ -37813,15 +39563,21 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/misterfishoran/",
+     "title": "Mister fish oran (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -37841,11 +39597,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -37853,7 +39615,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: 3 (49). [wave 3]"
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: 3 (49). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/misterfishoran/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-la-fregate",
@@ -37891,15 +39664,21 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/2312872718729159",
+     "title": "Restaurant La Frégate Akid Lotfi Oran (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -37919,11 +39698,23 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -37931,7 +39722,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Grill, seafood. Rating text shown on list page — Restaurant Guru: (902). [wave 3]"
+   "notes": "Cuisine/type on list page: Grill, seafood. Rating text shown on list page — Restaurant Guru: (902). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/2312872718729159"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Seafood restaurant; a 'lafregatedz' page posted about Algerian oysters available at La Frégate (possibly same venue).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-restaurant-coralia-n-2",
@@ -37968,15 +39770,21 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/p/Restaurant-Coralia-n-2-100071032960359/",
+     "title": "Restaurant Coralia n 2 (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -37996,11 +39804,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -38008,7 +39822,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Arab, Algerian. Rating text shown on list page — Restaurant Guru: 2.7 (92). [wave 3]"
+   "notes": "Cuisine/type on list page: Arab, Algerian. Rating text shown on list page — Restaurant Guru: 2.7 (92). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/p/Restaurant-Coralia-n-2-100071032960359/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Second branch of Coralia (see dz-oran-coralia-restaurant-fishery).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-mo-pizza-oran",
@@ -38085,7 +39910,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (368). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (368). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Mo Pizza Oran' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-restaurant-le-corail",
@@ -38157,7 +39990,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Seafood, Barbecue. Rating text shown on list page — Restaurant Guru: (11). [wave 3]"
+   "notes": "Cuisine/type on list page: Seafood, Barbecue. Rating text shown on list page — Restaurant Guru: (11). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Restaurant Le Corail' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Instagram 'Corail Brasserie Panoramique' found without city; not matched.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-mtam-wmshawy-alrtaj",
@@ -38237,7 +40078,15 @@
    "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Restaurant Guru: (31). [wave 3]",
    "name_alt": {
     "ar": "مطعم ومشاوي الرتاج"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'مطعم ومشاوي الرتاج' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. 'مطعم الرتاج' pages exist without city.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-machaoui-mondiale-chef-morsli",
@@ -38314,7 +40163,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Restaurant Guru: 2.8 (14). [wave 3]"
+   "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Restaurant Guru: 2.8 (14). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Machaoui Mondiale Chef Morsli' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-pizza-morchid",
@@ -38323,11 +40180,12 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Bir El Djir",
-   "address": null,
+   "address": "(PC53+9PV), Bir El Djir",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 35.708488,
+    "lng": -0.595703,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -38351,15 +40209,21 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://wanderlog.com/list/geoCategory/208561/where-to-eat-best-restaurants-in-oran-province",
+     "title": "Where to eat: the 50 best restaurants in Oran Province — Wanderlog",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -38370,9 +40234,9 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
      ],
-     "note": "area as given on the list page"
+     "note": "decoded from plus code PC53+9PV on Wanderlog"
     },
     "price": {
      "status": "secondary",
@@ -38382,8 +40246,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -38391,7 +40255,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (255). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (255). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Google 3.6 (256). Second independent directory (Google data via Wanderlog).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-speed-zza-oran",
@@ -38428,15 +40300,21 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/p/Speedzza-Oran-100085878373426/",
+     "title": "Speed’zza Oran (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -38450,11 +40328,17 @@
       "s1"
      ],
      "note": "area as given on the list page"
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -38463,7 +40347,18 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 3.4 (20). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 3.4 (20). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/p/Speedzza-Oran-100085878373426/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-l-excellence",
@@ -38500,6 +40395,13 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/AmrLExcellence/",
+     "title": "مطعم وكافية الإكسلانس L'Excellence (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -38522,10 +40424,17 @@
       "s1"
      ],
      "note": "area as given on the list page"
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -38535,7 +40444,18 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 3.3 (24). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 3.3 (24). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/AmrLExcellence/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "City not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-snack-family-au-feu-de-bois",
@@ -38612,7 +40532,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 3.2 (19). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 3.2 (19). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Snack Family au Feu de Bois' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-shawarma-street",
@@ -38687,7 +40615,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: shawarma. Rating text shown on list page — Restaurant Guru: 3.1 (24). [wave 3]"
+   "notes": "Cuisine/type on list page: shawarma. Rating text shown on list page — Restaurant Guru: 3.1 (24). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Shawarma Street' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-pizzeria-la-vida",
@@ -38764,7 +40700,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.7 (19). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.7 (19). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Pizzeria La Vida' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Pages 'Pizzeria La Vida' exist without city.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-gambinos-pizza",
@@ -38836,7 +40780,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.6 (15). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.6 (15). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Gambinos Pizza' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-pizzeria-harrachi",
@@ -38913,7 +40865,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.1 (31). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.1 (31). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Pizzeria Harrachi' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-food-park",
@@ -38990,7 +40950,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (77). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (77). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Food Park' + Bir El Djir/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-nap-s-eat",
@@ -39027,6 +40995,13 @@
      "title": "Restaurant Guru — Restaurantes en Bir El Djir (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/naps_eat/",
+     "title": "NAPS EAT 🇮🇹 (@naps_eat) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -39055,10 +41030,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -39067,7 +41049,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (46). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (46). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/naps_eat/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "City not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-restaurant-king-ii",
@@ -39145,7 +41138,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Grill, Arabic, Algerian. Rating text shown on list page — Restaurant Guru: 3.7 (118). [wave 3]"
+   "notes": "Cuisine/type on list page: Grill, Arabic, Algerian. Rating text shown on list page — Restaurant Guru: 3.7 (118). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Restaurant King II' + Es Senia/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. 'Restaurant king' pages and 'Salle des fêtes king Es Senia' found; King II not matched.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-i-food",
@@ -39222,7 +41223,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.7 (50). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.7 (50). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'i-food' + Es Senia/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-lion-fire-bae",
@@ -39437,7 +41446,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (19). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (19). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'M10 Pizzeria' + Es Senia/oran (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-maharadja-es-senia",
@@ -39474,15 +41491,22 @@
      "title": "Restaurant Guru — Restaurantes en Es Senia (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "http://maharajadz.com/",
+     "title": "Maharaja Indian Restaurant — official site (branch list)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "unknown",
      "source_ids": [
-      "s1"
+      "w4a"
      ],
-     "note": "directory list-page mention only"
+     "note": "official branch list names Courbet, Khemisti (ex El Akid) and AZ Mall Grand in Oran; no Es Senia branch"
     },
     "category": {
      "status": "secondary",
@@ -39514,7 +41538,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Indian. Rating text shown on list page — Restaurant Guru: (40). [wave 3]"
+   "notes": "Cuisine/type on list page: Indian. Rating text shown on list page — Restaurant Guru: (40). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Official Maharaja site lists no Es Senia branch; may be a differently spelled independent business or the AZ Mall branch. Check for duplication with dz-oran-maharaja-indian-restaurant-az-mall.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-maharaja-indian-restaurant-az-mall",
@@ -39523,7 +41555,7 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Oran (AZ Mall)",
-   "address": null,
+   "address": "AZ Mall Grand, Oran",
    "location": {
     "lat": null,
     "lng": null,
@@ -39551,15 +41583,21 @@
      "title": "Restaurant Guru — Restaurantes en Es Senia (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "http://maharajadz.com/",
+     "title": "Maharaja Indian Restaurant — official site (branch list)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -39579,11 +41617,30 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "chain-wide schedule, not branch-specific"
+    },
+    "reservations": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -39591,7 +41648,32 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Indian. Rating text shown on list page — Restaurant Guru: (38). [wave 3]"
+   "notes": "Cuisine/type on list page: Indian. Rating text shown on list page — Restaurant Guru: (38). [wave 3]",
+   "reservations": "Table booking form on the official site; branch mobile 05 60 60 60 02",
+   "hours": {
+    "text": "Official site (chain-wide): Sat–Thu 11:30–23:30, Fri 18:00–23:30",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "links": {
+    "website": "http://maharajadz.com/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Branch listed on official site; no coordinates found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-restaurant-le-bon-coin-es-senia",
@@ -57007,6 +59089,1068 @@
     ]
    },
    "notes": "[wave 3]"
+  },
+  {
+   "id": "dz-oran-oran-nautique",
+   "name": "Oran Nautique",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "boat_trip",
+    "boat_hire"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Oran pleasure-boat hire company that organises sea outings along the Oran coast.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "couples",
+    "birthdays",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": "https://oranautique.com/",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/people/Oran-nautique/100086449085014/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://oranautique.com/",
+     "title": "Oran Nautique – official site (title seen; page not readable)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.entreprise-oran.com/entreprises/oran-nautique-location-bateaux-de-plaisance-organisateur-de-sorties-en-mer/",
+     "title": "Entreprise Oran: Oran nautique – location bateaux de plaisance & organisateur de sorties en mer",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.facebook.com/people/Oran-nautique/100086449085014/",
+     "title": "Oran nautique – Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "departure port",
+     "prices",
+     "season"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-oran-location-jetski-oran-instagram",
+   "name": "Location Jetski Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "jet_ski"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Jet-ski hire in Oran run through an Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/location_jetski_oran/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/location_jetski_oran/",
+     "title": "location jetski oran (@location_jetski_oran) – Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "beach/base",
+     "prices",
+     "whether active"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-oran-bleu-beach-nautic-oran",
+   "name": "Bleu Beach Nautic Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "water_sports"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Nautical-activities company listed in the Oran business directory.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.entreprise-oran.com/entreprises/bleu-beach-nautic-oran/",
+     "title": "Entreprise Oran: Bleu Beach Nautic Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "activities offered",
+     "base",
+     "contact"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-oran-location-bateaux-oran",
+   "name": "Location Bateaux Oran (sea and sunset trips)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.7108,
+    "lng": -0.6545,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "boat_trip",
+    "sunset_cruise"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Boat-hire provider running sea trips off Oran, including sunset outings; eight 5-star reviews from June 2026 praise the clean boat and crew.",
+   "atmosphere": [
+    "seaside",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "groups",
+    "tourists"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "sunset": true,
+    "view": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://tahwissa.app/en/providers/location-bateaux-oran-t0001",
+     "title": "Tahwissa provider page: location bateaux oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://tahwissa.app/en/transport/oran/balade-en-bateau-a-oran-t10037",
+     "title": "Tahwissa: Balade en Bateau à Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "operator name",
+     "departure port",
+     "prices"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-oran-rooftop-santa-cruz-lounis-hotel",
+   "name": "Rooftop Santa Cruz (Lounis Hôtel by Atlantis)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": 35.6879,
+    "lng": -0.645,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "rooftop",
+   "secondary_categories": [
+    "hotel",
+    "viewpoint"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Panoramic roof terrace of a city-centre Oran hotel, looking across the city to the Santa Cruz fort and chapel on the Murdjadjo.",
+   "atmosphere": [
+    "panoramic",
+    "urban"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "rooftop": true,
+    "view": true,
+    "sunset": true
+   },
+   "links": {
+    "website": "https://atlantishotels-dz.com/hotels/lounis",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://atlantishotels-dz.com/hotels/lounis",
+     "title": "Lounis Hôtel by Atlantis – official page (rooftop panoramique)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "open to non-guests?",
+     "hours",
+     "food and drink offer",
+     "prices"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-oran-mazaj-lounge-ain-el-turk",
+   "name": "Mazaj Lounge (Aïn El Turk)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": "Plus code Q629+WQ6, Aïn El Turk",
+   "location": {
+    "lat": 35.7522789,
+    "lng": -0.7806243,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lounge in the Aïn El Turk resort strip, listed among Oran's nightlife spots; busiest in July–August.",
+   "atmosphere": [
+    "lounge",
+    "seaside resort"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/activite/mazaj-lounge-ain-el-turk",
+     "title": "Mazaj Lounge à Aïn El Turk (Winrouh)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "hours",
+     "music",
+     "shisha",
+     "alcohol",
+     "second source"
+    ]
+   },
+   "notes": "Single directory, rating 3.3 (3). [wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-oran-azure-beach-hotel-restaurant-miramar",
+   "name": "Azure Beach Hotel (restaurant Miramar)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": "Aïn El Turk, Oran corniche",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant",
+    "celebration_venue"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Seaside hotel in Aïn El Turk whose Miramar restaurant hosts gala dinners with singers and a DJ, for example New Year's Eve 2027 at 13,900–21,000 DZD.",
+   "atmosphere": [
+    "seaside",
+    "gala"
+   ],
+   "music_entertainment": "Gala evenings with singers and DJ (New Year's Eve 2027)",
+   "suitable_for": [
+    "families",
+    "couples",
+    "groups"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": 13900,
+    "max_dzd": 21000,
+    "note": "New Year's Eve 2027 dinner per person by formula"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "dj": true,
+    "live_music": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://ticketster.net/blog/oran-nightlife-guide/",
+     "title": "Oran nightlife guide (Ticketster, 17 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://ticketster.net/fr/events/lolivier-dazure-reveillon-2027/",
+     "title": "Réveillon 2027 at Azure Beach Hotel, restaurant Miramar (Ticketster event page)",
+     "type": "event_organiser",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "event price only"
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "official site",
+     "regular restaurant hours",
+     "coordinates"
+    ]
+   },
+   "notes": "Only event listings found; possible overlap with the existing 'Restaurant Miramar' record in Oran (dz-oran-restaurant-miramar). [wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-oran-cabaret-mezghena",
+   "name": "Cabaret Mezghena",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Cap Falcon, Aïn El Turk",
+   "address": "Cap Falcon, Aïn El Turk",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cabaret",
+   "secondary_categories": [
+    "live_music"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "One of the region's well-known raï cabarets at Cap Falcon, open every night from midnight; no entry fee but a purchase is required.",
+   "atmosphere": [
+    "festive",
+    "raï cabaret",
+    "late-night"
+   ],
+   "music_entertainment": "Raï concerts",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Every evening from midnight (Petit Futé)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": "No entrance fee; purchase (consumption) required",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true,
+    "dancing": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v74021-ain-el-turk/c1169-s-amuser-sortir/c1048-spectacles/1631875-cabaret-mezghena.html",
+     "title": "Cabaret Mezghena – Aïn El Turk (Petit Futé)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "date of information",
+     "operating status",
+     "alcohol",
+     "coordinates"
+    ]
+   },
+   "notes": "Raï cabarets are adult venues; photography usually not welcome (per blog on Oran nightlife). [wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-oran-cabaret-manara",
+   "name": "Cabaret Manara",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": "Aïn El Turk",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cabaret",
+   "secondary_categories": [
+    "live_music"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Raï cabaret in Aïn El Turk named in a first-hand account of Oran nightlife, with live raï performers.",
+   "atmosphere": [
+    "raï cabaret",
+    "loud",
+    "late-night"
+   ],
+   "music_entertainment": "Live raï performers",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.theconfusedarab.com/oranohnight",
+     "title": "Oran-OhNight (The Confused Arab blog, undated)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "date of information",
+     "address",
+     "operating status",
+     "second source"
+    ]
+   },
+   "notes": "Blog gives phone +213 550 40 94 51. Undated single source. [wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-oran-cabaret-el-djawhara-rue-frih-mohammed",
+   "name": "Cabaret El Djawhara (rue Frih Mohammed)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Oran",
+   "address": "Rue Frih Mohammed, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cabaret",
+   "secondary_categories": [
+    "live_music"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Raï cabaret in Oran named in a first-hand account of the city's cabaret scene, with live raï singers.",
+   "atmosphere": [
+    "raï cabaret",
+    "late-night"
+   ],
+   "music_entertainment": "Live raï",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.theconfusedarab.com/oranohnight",
+     "title": "Oran-OhNight (The Confused Arab blog, undated)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "date of information",
+     "whether it is the same business as Djawhara in Aïn El Turk (dz-oran-djawhara-ain-el-turk)",
+     "operating status"
+    ]
+   },
+   "notes": "Blog gives phone +213 796 59 99 94. May be the same name family as the Aïn El Turk 'Djawhara' club; kept separate because the addresses differ. [wave 4, night stream] [wave 4]"
   }
  ],
  "waves": [
@@ -57023,6 +60167,11 @@
    "wave": 3,
    "generated": "2026-12-31",
    "added": 421
+  },
+  {
+   "wave": 4,
+   "generated": "2026-12-31",
+   "added": 10
   }
  ]
 }

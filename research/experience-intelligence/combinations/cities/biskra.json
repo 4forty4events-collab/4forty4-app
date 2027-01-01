@@ -75,7 +75,15 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Mosquée Sidi Okba puis bain à Hammam Salihine",
-   "title_ar": "مسجد سيدي عقبة ثم حمام الصالحين"
+   "title_ar": "مسجد سيدي عقبة ثم حمام الصالحين",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Hammam Salihine thermal baths: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-biskra-aures-gorges-road-trip",
@@ -136,7 +144,15 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Route du nord : gorges d'El Kantara et balcons de Ghoufi",
-   "title_ar": "طريق الشمال: مضيق القنطرة وشرفات غوفي"
+   "title_ar": "طريق الشمال: مضيق القنطرة وشرفات غوفي",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Ghoufi Balconies (Balcons de Ghoufi): no position"
+    ]
+   }
   }
  ]
 }

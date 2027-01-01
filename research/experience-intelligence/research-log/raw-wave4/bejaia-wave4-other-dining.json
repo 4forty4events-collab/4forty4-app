@@ -1,0 +1,506 @@
+{
+ "city": "bejaia",
+ "city_name": "Béjaïa",
+ "wilaya": "Béjaïa",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "stream": "other-dining",
+ "researcher_notes": "Wave 4 other-dining stream: places seen on Restaurant Guru commune lists while enriching low-confidence records, not in the city file at time of writing. Single list-page source each, so low confidence.",
+ "records": [
+  {
+   "id": "dz-bejaia-hotel-la-roseraie-aokas",
+   "name": "Hôtel La Roseraie (restaurant)",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "hotel_restaurant"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Hotel restaurant in the seaside town of Aokas, among the most-reviewed places to eat there (285 votes on Restaurant Guru).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Aokas",
+     "title": "Restaurant Guru: restaurants in Aokas (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-level only, from the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Restaurant Guru Aokas list: 285 votes, rating not shown. Coastal hotel; check for a terrace or sea view. [wave 4, other-dining]"
+  },
+  {
+   "id": "dz-bejaia-restaurant-le-refuge-aokas",
+   "name": "Restaurant Le Refuge",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mediterranean",
+    "bar"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mediterranean restaurant with a pub and bar in Aokas (Restaurant Guru 3.2 from 24 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Aokas",
+     "title": "Restaurant Guru: restaurants in Aokas (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-level only, from the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Restaurant Guru types it as Mediterranean restaurant and pub & bar, so it probably serves alcohol (not confirmed). [wave 4, other-dining]"
+  },
+  {
+   "id": "dz-bejaia-residence-le-platane-tichy",
+   "name": "Résidence Le Platane (restaurant)",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Residence restaurant in Tichy with 121 votes on Restaurant Guru (2.9).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tichy",
+     "title": "Restaurant Guru: restaurants in Tichy (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-level only, from the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Restaurant Guru Tichy list: 2.9 from 121 votes. [wave 4, other-dining]"
+  },
+  {
+   "id": "dz-bejaia-restaurant-cristal-tichy",
+   "name": "Restaurant Cristal",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Tichy listed on Restaurant Guru (2.0 from 73 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tichy",
+     "title": "Restaurant Guru: restaurants in Tichy (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-level only, from the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Restaurant Guru Tichy list: 2.0 from 73 votes. Low rating. [wave 4, other-dining]"
+  },
+  {
+   "id": "dz-bejaia-pizzeria-mont-blanc-tichy",
+   "name": "Pizzeria Mont Blanc",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria in Tichy rated 5 on Restaurant Guru from 67 votes.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tichy",
+     "title": "Restaurant Guru: restaurants in Tichy (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-level only, from the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Restaurant Guru Tichy list: 5 from 67 votes in \"Otros resultados\". [wave 4, other-dining]"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "city": "tizi-ouzou",
+ "city_name": "Tizi Ouzou",
+ "wilaya": "Tizi Ouzou",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "researcher_notes": "Wave 4 night stream: new evening and celebration venues (lounges, clubs, rooftops, beach clubs, live music, late cafés) found via French/Arabic/English web search, directories and publications. Instagram/Facebook pages could not be opened (robots), so accounts are cited from search listings only.",
+ "records": [
+  {
+   "id": "dz-tizi-ouzou-jumus-lounge",
+   "name": "Jumus Lounge",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "cafe",
+    "restaurant"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Lounge café in Tizi Ouzou listed on Tripadvisor, one of the few lounge-style evening spots in the city.",
+   "atmosphere": [
+    "lounge"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g2602621-d15572261-Reviews-Jumus_lounge-Tizi_Ouzou_Tizi_Ouzou_Province.html",
+     "title": "Jumus Lounge, Tizi Ouzou (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "hours",
+     "shisha",
+     "operating status",
+     "second source"
+    ]
+   },
+   "notes": " [wave 4, night stream]"
+  }
+ ]
+}

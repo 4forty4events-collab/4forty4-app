@@ -16,6 +16,15 @@ Research-to-engineering package for Purday's experience engine. Built 2026-12-31
 | Engineering | `engineering/` | data dictionary, integration spec, backlog, aesthetic framework, proposed migration, ingest NDJSON and seed SQL |
 | Schemas and tools | `schemas/`, `tools/` | JSON Schemas; validators and build scripts |
 
+## Status files
+
+- `research-progress.md`: counts regenerated from the data.
+- `gap-assessment.md`: where coverage is still thin and why.
+- `engineering/coverage/`: Algiers commune matrix and nationwide quality metrics.
+- `engineering/harvest/RUN-PLAN.md`: how to run Purday's discovery engine for the other cities.
+
+The layout of `places/`, `combinations/`, `content/`, `rankings/`, `nightlife/` and `engineering/harvest/*.json` is stable: `tools/intelligence/package.mjs` on the collection branch reads it straight from this branch.
+
 ## Start here (for Claude Code)
 
 1. `python3 -I tools/validate_all.py` must print `errors 0`.

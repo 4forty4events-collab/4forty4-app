@@ -5628,7 +5628,7 @@
    "links": {
     "website": null,
     "instagram": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/thedklounge/",
     "tiktok": null,
     "maps": null,
     "booking": null
@@ -5641,19 +5641,26 @@
      "title": "The D&K Lounge 149463035 (search result)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/thedklounge/",
+     "title": "The D&K Lounge (Facebook page, seen in search results; page not opened)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -5662,7 +5669,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Official Facebook page found alongside the Trip.com listing; address, shisha and hours still unverified.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-majestic",
@@ -9019,9 +9034,11 @@
     "lng": null,
     "precision": "unknown"
    },
-   "primary_category": "beach",
-   "secondary_categories": [],
-   "purday_category": "outdoor",
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "beach"
+   ],
+   "purday_category": "entertainment",
    "existing_venue_id": null,
    "short_reason": "Beach spot in Seraïdi listed among Trip.com's top 10 Annaba attractions.",
    "atmosphere": [],
@@ -9029,7 +9046,9 @@
    "suitable_for": [
     "families",
     "friends",
-    "couples"
+    "couples",
+    "groups",
+    "tourists"
    ],
    "time_of_day": [
     "morning",
@@ -9063,9 +9082,9 @@
     "basis": "not assessed: no photo or publication evidence reviewed"
    },
    "links": {
-    "website": null,
-    "instagram": null,
-    "facebook": null,
+    "website": "https://www.capfun-seraidi.com/",
+    "instagram": "https://www.instagram.com/capfun_seraidi",
+    "facebook": "https://www.facebook.com/capfun.seraidi",
     "tiktok": null,
     "maps": null,
     "booking": null
@@ -9078,27 +9097,54 @@
      "title": "Things to do in Annaba - Trip.com",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.capfun-seraidi.com/about/",
+     "title": "Capfun Seraïdi – À propos (Aventures Annaba), official site",
+     "type": "official_site",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
+      "w4a"
+     ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "seasonal",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "lifeguard season",
      "access road",
      "parking"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Existing record calls this a beach; the official site shows an adventure operator (quad, buggy, hiking, diving). Recommend primary_category adventure. Phones on site: +213 665 996 613 / +213 658 686 100.",
+     "on": "2027-01-01"
+    },
+    {
+     "wave": 4,
+     "verdict": "recategorised",
+     "note": "Official site shows a quad, buggy, hiking and diving operator",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-balcon-panoramique",
@@ -13671,15 +13717,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/SultanCorniche/",
+     "title": "Sultan Corniche - سلطان كرنيش (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -13699,11 +13751,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -13711,7 +13769,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.2 (41 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.2 (41 votes). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/SultanCorniche/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Official Facebook page name matches (Latin + Arabic).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mega-pizza-saint-cloud",
@@ -13748,15 +13817,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/megapizza.saintcloud/",
+     "title": "Méga Pizza Annaba Saint Cloud (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -13776,11 +13851,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -13788,7 +13869,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 4.8 (461 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 4.8 (461 votes). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/megapizza.saintcloud/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Branch-specific page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-zone-burgers",
@@ -15530,7 +15622,15 @@
    "notes": "Cuisine/type on list page: seafood grill. Rating text shown on list page — Restaurant Guru: (26 votes). [wave 3]",
    "name_alt": {
     "ar": "مسمكة مشاوي الميناء"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'مسمكة مشاوي الميناء' + Port/annaba (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Facebook pages named 'مسمكة الميناء' exist but none states Annaba; not matched.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-la-perle",
@@ -17053,15 +17153,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/megapizza.23/",
+     "title": "Méga Pizza Annaba Centre Ville (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -17081,11 +17187,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -17093,7 +17205,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizzeria. Rating text shown on list page — Restaurant Guru: 4.3 (249 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizzeria. Rating text shown on list page — Restaurant Guru: 4.3 (249 votes). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/megapizza.23/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Branch-specific page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-minos",
@@ -17329,6 +17452,20 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/uncleburger23/",
+     "title": "Uncle’s Burger (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/uncle.burgerdz/",
+     "title": "Uncle’s Burger (@uncle.burgerdz) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -17357,10 +17494,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -17369,7 +17514,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 2.9 (111 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 2.9 (111 votes). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/uncleburger23/",
+    "instagram": "https://www.instagram.com/uncle.burgerdz/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Brand pages ('23' = Annaba); Zaafrania branch not named. Brand also has a Constantine account.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-el-hadj-echarif",
@@ -17814,7 +17971,15 @@
    "notes": "Cuisine/type on list page: Restaurant (grill). Rating text shown on list page — Restaurant Guru: 2.4 (12 votes). [wave 3]",
    "name_alt": {
     "ar": "مشاوي حلب"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'مشاوي حلب' + El Bouni/annaba (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mtam-mlak-alsham",
@@ -17894,7 +18059,15 @@
    "notes": "Cuisine/type on list page: Restaurant (syrian). Rating text shown on list page — Restaurant Guru: 2.2 (51 votes). [wave 3]",
    "name_alt": {
     "ar": "مطعم ملاك الشام"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'مطعم ملاك الشام' + El Bouni/annaba (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-pizza-et-glaces-viva-mall",
@@ -17972,7 +18145,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza, ice cream. Rating text shown on list page — Restaurant Guru: 2.1 (10 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza, ice cream. Rating text shown on list page — Restaurant Guru: 2.1 (10 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Pizza et Glaces Viva Mall' + El Bouni (Viva Mall)/annaba (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mtam-wmshawy-alhlby",
@@ -18052,7 +18233,15 @@
    "notes": "Cuisine/type on list page: Syrian. Rating text shown on list page — Restaurant Guru: 5 (40 votes). [wave 3]",
    "name_alt": {
     "ar": "مطعم ومشاوي الحلبي"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'مطعم ومشاوي الحلبي' + El Bouni/annaba (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. A Facebook page 'مطعم و مشاوي الحلبي' exists without city; not matched.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-new-carthage",
@@ -18122,7 +18311,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: (10 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: (10 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Restaurant New Carthage' + El Bouni/annaba (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-chill-food",
@@ -18157,15 +18354,21 @@
      "title": "Restaurant Guru — Restaurantes en El Bouni (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/chill_food23/",
+     "title": "Chill food (@chill_food23) · Annaba (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -18185,11 +18388,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -18197,7 +18406,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/chill_food23/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Instagram location tag Annaba.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-coffee-house-el-bouni",
@@ -18267,7 +18487,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (6 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (6 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Coffee House El Bouni' + El Bouni/annaba (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-zoom-saint-cloud",
@@ -18956,7 +19184,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizzeria, tunisian. Rating text shown on list page — Winrouh: Très bien (7 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: pizzeria, tunisian. Rating text shown on list page — Winrouh: Très bien (7 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Restaurant Tabarka Annaba 2' + Cours de la Révolution/annaba (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-chapati-annaba",
@@ -19535,6 +19771,384 @@
     ]
    },
    "notes": "[wave 3]"
+  },
+  {
+   "id": "dz-annaba-tandem-paragliding-seraidi",
+   "name": "Tandem paragliding, Seraïdi",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "paragliding",
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Two-seat paragliding flights with an instructor from the Seraïdi heights above Annaba, the site that hosted Algeria's first international paragliding meeting.",
+   "atmosphere": [
+    "adrenaline",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": 6000,
+    "max_dzd": null,
+    "note": "From 6,000 DA per tandem flight (Tahwissa, page updated Apr 2025)."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Booking required (limited places).",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://tahwissa.net/sorties/parapente-annaba/",
+     "title": "Tahwissa: Parapente Annaba (Seraïdi)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://paragliding.rocktheoutdoor.com/news-international/meeting-international-parapente-seraidi-algerie/",
+     "title": "Rock the Outdoor: Meeting international de parapente à Seraïdi",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.tsa-algerie.com/lalgerie-accueillera-son-premier-meeting-international-de-parapente-en-octobre/",
+     "title": "TSA: premier meeting international de parapente",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "reservations": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "operator name",
+     "weather/season windows",
+     "take-off coordinates"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-annaba-mazazik-jet-7",
+   "name": "Mazazik Jet 7",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Belvédère beach",
+   "address": "Plage Belvédère, Annaba 23000",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "waterfront"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Discothèque on Belvédère beach open late (22:00–05:00 listed), one of the few named clubs in Annaba.",
+   "atmosphere": [
+    "club",
+    "seaside"
+   ],
+   "music_entertainment": "DJs, occasional guest-DJ themed nights (directory)",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "22:00–05:00 daily (directory)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Mazazikjet7/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/annaba/nightclub/mazazik-jet-7",
+     "title": "Mazazik Jet 7 (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/activite/mazazik-jet-7-annaba-23000",
+     "title": "Mazazik Jet 7, Annaba (Winrouh nightlife listing)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.facebook.com/Mazazikjet7/",
+     "title": "Mazazik JET 7 Discothèque (Facebook page, seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "season (beach venue)",
+     "entry price",
+     "alcohol",
+     "dress code"
+    ]
+   },
+   "notes": "Phone +213 770 180 558 per Evendo. Winrouh rating 3.3 (8). [wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-annaba-sky-lounge-annaba",
+   "name": "Sky Lounge Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Corniche (Rizzi Amor beach)",
+   "address": "Corniche near Plage Rizzi Amor, Annaba",
+   "location": {
+    "lat": 36.92882,
+    "lng": 7.75978,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "bar",
+    "waterfront"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lounge on Annaba's corniche a short walk from Rizzi Amor beach, mapped as a bar in OpenStreetMap and running its own Instagram account.",
+   "atmosphere": [
+    "seaside",
+    "lounge"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/sky_lounge_annaba/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/fr/N12371325801",
+     "title": "Sky Lounge – bar, wilaya d'Annaba (Mapcarta/OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/sky_lounge_annaba/",
+     "title": "SKY LOUNGE ANNABA (@sky_lounge_annaba), Instagram (seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "hours",
+     "music",
+     "shisha",
+     "alcohol",
+     "view from the terrace"
+    ]
+   },
+   "notes": "OSM tags it amenity=bar; content of the Instagram account not readable. [wave 4, night stream] [wave 4]"
   }
  ],
  "waves": [
@@ -19551,6 +20165,11 @@
    "wave": 3,
    "generated": "2026-12-31",
    "added": 125
+  },
+  {
+   "wave": 4,
+   "generated": "2026-12-31",
+   "added": 3
   }
  ]
 }

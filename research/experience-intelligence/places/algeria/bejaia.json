@@ -7513,7 +7513,7 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "La Zone",
-   "address": null,
+   "address": "Plus code P3P6+83X, Béjaïa (La Zone)",
    "location": {
     "lat": null,
     "lng": null,
@@ -7580,6 +7580,13 @@
      "title": "Bar restaurant Youcef la Zone — Evendo",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://evendo.com/locations/algeria/bejaia/best-bars",
+     "title": "Best Bars in Béjaïa (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -7594,12 +7601,18 @@
      "source_ids": [
       "evr"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "licence/alcohol",
      "opening hours",
@@ -7608,7 +7621,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Only the plus code added (same platform as existing source, rating 4.5 from 10). No social account found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-kings-chapati",
@@ -9769,7 +9790,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "commune (Winrouh 'Béjaïa' covers the whole wilaya)",
      "opening hours",
@@ -9778,7 +9799,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searches return only French venues of the same name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-bar-restaurant-lunivers",
@@ -9871,7 +9900,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "commune (Winrouh 'Béjaïa' covers the whole wilaya)",
      "opening hours",
@@ -9880,7 +9909,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searches return only Barcelona/Boulogne venues of the same name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-maison-lopera",
@@ -13477,6 +13514,13 @@
      "title": "Hotels in Aokas area — Expedia",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "m3",
+     "url": "https://es.restaurantguru.com/Tichy",
+     "title": "Restaurant Guru: restaurants in Tichy (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -13505,7 +13549,7 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2] [also listed by dz-bejaia-restaurant-cristal-tichy]"
   },
   {
    "id": "dz-bejaia-villa-tazeboujt",
@@ -13683,7 +13727,7 @@
    "links": {
     "website": null,
     "instagram": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/p/Paradise-Beach-Club-Capritour-100082607254224/",
     "tiktok": null,
     "maps": null,
     "booking": null
@@ -13703,14 +13747,42 @@
      "title": "Paradise Beach Club Dz — Evendo",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/p/Paradise-Beach-Club-Capritour-100082607254224/",
+     "title": "Paradise Beach Club Capritour (Facebook page, seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.tiktok.com/@bileltacchini/video/7534439153140911378",
+     "title": "'Rendez-vous le 9 août (Béjaïa) Paradise Beach' – artist post tagging @Paradise Beach Club Dz (TikTok)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4c",
+     "url": "https://www.snapchat.com/place/paradise-beach-club-dz/f0f7cab0-1dec-11ef-b8af-7bd248aabac5",
+     "title": "Paradise Beach Club Dz (Snapchat place)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4d",
+     "url": "https://winrouh.com/activite/paradise-beach-club-lentree-boukhelifa",
+     "title": "Paradise beach club, l'entrée à Boukhelifa (Winrouh; seen in search results)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "official",
      "source_ids": [
-      "mia",
-      "evn"
+      "w4a",
+      "w4c"
      ]
     },
     "category": {
@@ -13723,13 +13795,21 @@
     "music_entertainment": {
      "status": "secondary",
      "source_ids": [
-      "mia"
+      "w4b"
      ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a",
+      "w4d"
+     ],
+     "note": "Facebook name (Capritour) and Winrouh (Boukhelifa) both point to the Tichy–Boukhelifa coast"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "2025–2026 seasons",
@@ -13739,7 +13819,15 @@
      "coordinates"
     ]
    },
-   "notes": "Evendo puts it about 10 km from the centre. [wave 2]"
+   "notes": "Evendo puts it about 10 km from the centre. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Location corrected toward the Tichy–Boukhelifa coast (Facebook 'Paradise Beach Club Capritour'; Winrouh 'l'entrée à Boukhelifa'), not El Djebia as Evendo suggests. Artist post shows a summer event (video id dates to Aug 2025).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-porte-sarrasine",
@@ -16596,7 +16684,15 @@
      "season"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched paragliding operators around Béjaïa; found Hèmla.dz (Melbou) and Tahwissa listings, none naming this club.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-bejaia-sahel-parapente",
@@ -18093,9 +18189,10 @@
    "neighbourhood": "Akfadou",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.630338,
+    "lng": 4.613672,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -18145,14 +18242,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://es.restaurantguru.com/Sidi-Aich",
+     "title": "Restaurant Guru: restaurants in Sidi Aïch (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -18170,13 +18284,14 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code JJJ7+4FM (reference Akfadou)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -18185,7 +18300,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (8) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (8) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh plus code JJJ7+4FM (Akfadou) is shared with Maklay cafeteria, so likely one building. Restaurant Guru lists \"Restaurant zemouri et frères\" under Sidi Aïch: name matches with word order swapped, commune label differs. Treat the match as probable.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-restaurant-mardoume-bouchoucha-karim",
@@ -18248,14 +18371,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://es.restaurantguru.com/Aokas",
+     "title": "Restaurant Guru: restaurants in Aokas (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -18278,8 +18410,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -18288,7 +18420,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien (11) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien (11) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru (Aokas list) links to a page slugged Souk-El-Tenine: 2.9 from 13 votes. It also lists a separate \"Restaurant Karim Bouchoucha\" in Aokas with no data, which may be the same owner.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-pizzeria-l-escale",
@@ -18603,11 +18743,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Amizour",
-   "address": null,
+   "address": "06102 Amizour",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.6843027,
+    "lng": 4.9605482,
+    "precision": "exact",
+    "source_id": "w4b"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -18629,9 +18770,17 @@
     "note": "List-page price band: €"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Daily 09:00–00:00 (Winrouh listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
    },
    "reservations": null,
    "entry_requirements": null,
@@ -18657,14 +18806,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://es.restaurantguru.com/Amizour",
+     "title": "Restaurant Guru: restaurants in Amizour (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://winrouh.com/restaurant/rk-food",
+     "title": "Winrouh detail page: Rk Food",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -18682,13 +18848,26 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4b"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -18697,7 +18876,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (10) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (10) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Amizour: 3.2 from 10 votes. Winrouh phone +213 668 15 98 85.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-hola-pollo",
@@ -19066,14 +19253,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://es.restaurantguru.com/Amizour",
+     "title": "Restaurant Guru: restaurants in Amizour (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -19096,8 +19292,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -19106,7 +19302,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru Amizour lists One Dollar (2 votes, no rating).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-chilla-rotisserie-et-restaurant",
@@ -19217,11 +19421,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Tibane",
-   "address": null,
+   "address": "JM72+QH8, Unnamed Road, Tibane",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.6144122,
+    "lng": 4.651455,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -19243,9 +19448,16 @@
     "note": "List-page price band: €"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Mon–Thu, Sat–Sun 09:00–20:00; Fri closed (directory marks hours unverified)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
    },
    "reservations": null,
    "entry_requirements": null,
@@ -19258,7 +19470,7 @@
    "links": {
     "website": null,
     "instagram": null,
-    "facebook": null,
+    "facebook": "https://web.facebook.com/Tibane-FOOD-348495252403272/",
     "tiktok": null,
     "maps": null,
     "booking": null
@@ -19269,6 +19481,13 @@
      "id": "s1",
      "url": "https://winrouh.com/restaurants/bejaia/cuisine-generale",
      "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/tibane-food",
+     "title": "Winrouh detail page: Tibane Food",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -19296,12 +19515,32 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "Social link as listed by the directory; account not opened"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -19311,7 +19550,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Facebook page link is from Winrouh. The page itself was not opened, so confidence stays low. Phone +213 556 38 51 97.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-royal-food-chez-saidi-boujemaa",
@@ -19422,11 +19669,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Souk Oufella",
-   "address": null,
+   "address": "Mosquée, N26, Souk Oufella",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.5805516,
+    "lng": 4.6536737,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -19448,15 +19696,25 @@
     "note": "List-page price band: €"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Daily 11:00–02:00 (Winrouh listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
    },
    "reservations": null,
    "entry_requirements": null,
    "dress_code": null,
    "alcohol": "unknown",
-   "moments": {},
+   "moments": {
+    "late_food": true
+   },
    "aesthetic": {
     "basis": "not assessed (list-page mention only)"
    },
@@ -19474,6 +19732,13 @@
      "id": "s1",
      "url": "https://winrouh.com/restaurants/bejaia/cuisine-generale",
      "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/restaurant-familial-chez-dali",
+     "title": "Winrouh detail page: Restaurant Familial Chez Dali",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -19501,12 +19766,31 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "moments": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -19516,7 +19800,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Single directory only. Phone +213 791 65 95 12. Late close (02:00) noted for late-food use.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-akbou-food",
@@ -19525,11 +19817,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Akbou",
-   "address": null,
+   "address": "FG4P+GQ9, Akbou",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.456181,
+    "lng": 4.5367548,
+    "precision": "exact",
+    "source_id": "w4b"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -19579,14 +19872,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Akbou",
+     "title": "Restaurant Guru: restaurants in Akbou (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://winrouh.com/restaurant/akbou-food",
+     "title": "Winrouh detail page: Akbou Food",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -19604,13 +19914,20 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4b"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -19619,7 +19936,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien (7) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien (7) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Akbou lists \"Akbou Food\" (20 votes) on a page slugged BBQ-Food-Akbou.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-restaurant-oumoussa",
@@ -20955,11 +21280,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Sidi Aïch",
-   "address": null,
+   "address": "JM4R+V5M, W15, Sidi Aïch",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.607213,
+    "lng": 4.690422,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "patisserie",
    "secondary_categories": [],
@@ -21009,6 +21335,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -21034,12 +21367,19 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Decoded from plus code JM4R+V5M (reference Sidi Aïch)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21049,7 +21389,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (10) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (10) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh 5.0 from 10 reviews. No second source found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-amirouche",
@@ -21160,7 +21508,7 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Aokas",
-   "address": null,
+   "address": "À côté de l'APC, Aokas",
    "location": {
     "lat": null,
     "lng": null,
@@ -21216,14 +21564,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://es.restaurantguru.com/Aokas",
+     "title": "Restaurant Guru: restaurants in Aokas (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -21243,11 +21608,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -21256,7 +21627,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (8) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (8) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Aokas: café/restaurant, 8 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-pizzeria-hamlat-tazmalt",
@@ -21265,11 +21644,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Tazmalt",
-   "address": null,
+   "address": "Tazmalt 06006",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.3842142,
+    "lng": 4.4021252,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "patisserie",
    "secondary_categories": [],
@@ -21291,15 +21671,24 @@
     "note": "List-page price band: €"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Mon–Thu, Sun 06:30–19:30; Sat 07:00–19:00; Fri closed (directory marks hours unverified)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
    },
    "reservations": null,
    "entry_requirements": null,
    "dress_code": null,
    "alcohol": "unknown",
-   "moments": {},
+   "moments": {
+    "breakfast": true
+   },
    "aesthetic": {
     "basis": "not assessed (list-page mention only)"
    },
@@ -21317,6 +21706,13 @@
      "id": "s1",
      "url": "https://winrouh.com/restaurants/bejaia/cafe-desserts",
      "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/patisserie-pizzeria-hamlat-tazmalt",
+     "title": "Winrouh detail page: Patisserie Pizzeria Hamlat Tazmalt",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -21344,12 +21740,31 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "moments": {
+     "status": "inference",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21359,7 +21774,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (7) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (7) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Not on Restaurant Guru Tazmalt list. Phone +213 778 16 08 48.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-la-rose",
@@ -21370,9 +21793,10 @@
    "neighbourhood": "Akbou",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.457188,
+    "lng": 4.525672,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "patisserie",
    "secondary_categories": [],
@@ -21422,6 +21846,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -21447,12 +21878,13 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code FG4G+V7F (reference Akbou)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21462,7 +21894,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Not on Restaurant Guru Akbou list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-boulangerie-patisserie-hannachi",
@@ -21575,9 +22015,10 @@
    "neighbourhood": "Ouzellaguen",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.541162,
+    "lng": 4.610422,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "patisserie",
    "secondary_categories": [],
@@ -21627,14 +22068,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://es.restaurantguru.com/Ouzellaguen",
+     "title": "Restaurant Guru: restaurants in Ouzellaguen (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -21652,13 +22110,14 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code GJR6+F57 (reference Ouzellaguen)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -21667,7 +22126,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Ouzellaguen lists \"Patisserie pizzeria L'Escale 2\" (5 votes).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-pizzeria-magic-senoune-mahfoud",
@@ -21678,9 +22145,10 @@
    "neighbourhood": "Aokas",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.631538,
+    "lng": 5.245734,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "patisserie",
    "secondary_categories": [],
@@ -21730,6 +22198,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -21755,12 +22230,13 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code J6JW+J79 (reference Aokas)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21770,7 +22246,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien (9) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien (9) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh 3.9 from 31 reviews. A second branch (\"2ème magasin\") is listed separately on Winrouh. Not found on Restaurant Guru Aokas.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-boukhiar",
@@ -21779,11 +22263,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Barbacha",
-   "address": null,
+   "address": "HXG2+Q5V, Barbacha",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.5769805,
+    "lng": 4.9504227,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "cafe",
    "secondary_categories": [],
@@ -21833,6 +22318,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/cafe-boukhiar",
+     "title": "Winrouh detail page: Café Boukhiar",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -21858,12 +22350,19 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21873,7 +22372,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh lists \"Café Bien Fort Boukhiar (Mourad & Ouahib)\" separately. The two may be linked; not merged without evidence. Phone +213 779 55 17 56.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-des-artistes",
@@ -21976,7 +22483,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-chafik",
@@ -22079,7 +22594,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (4) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (4) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-restaurant-tivouche",
@@ -22184,7 +22707,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-de-village-boughiden",
@@ -22193,11 +22724,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Barbacha",
-   "address": null,
+   "address": "Boughiden, Barbacha",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.598112,
+    "lng": 4.950109,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "cafe",
    "secondary_categories": [],
@@ -22247,6 +22779,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -22272,12 +22811,19 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Decoded from plus code HXX2+62X (reference Barbacha)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -22287,7 +22833,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Village café; Winrouh only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-viennoise-saidi",
@@ -22390,7 +22944,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-fares-1",
@@ -22595,7 +23157,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (3) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (3) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisseries-et-gateaux-lynda",
@@ -22708,9 +23278,10 @@
    "neighbourhood": "Tala Hamza",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.698637,
+    "lng": 5.022891,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "cafe",
    "secondary_categories": [],
@@ -22760,6 +23331,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -22785,12 +23363,13 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code M2XF+F52 (reference Tala Hamza)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -22800,7 +23379,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-nuage-gourmand",
@@ -22811,9 +23398,10 @@
    "neighbourhood": "Akbou",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.474688,
+    "lng": 4.527016,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "patisserie",
    "secondary_categories": [],
@@ -22863,6 +23451,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -22888,12 +23483,13 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code FGFG+VRC (reference Akbou)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -22903,7 +23499,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Not on Restaurant Guru Akbou list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-fast-food-patisserie-king",
@@ -23006,7 +23610,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-bien-fort-boukhiar",
@@ -23069,14 +23681,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://es.restaurantguru.com/Barbacha",
+     "title": "Restaurant Guru: restaurants in Barbacha (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -23099,8 +23720,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -23109,7 +23730,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru Barbacha lists \"Café bien fort BOUKHIAR (Mourad & Ouahib)\" (2 votes). See also Café Boukhiar at HXG2+Q5V Barbacha.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-touati-mustapha",
@@ -23212,7 +23841,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-de-l-union",
@@ -23315,7 +23952,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-boulangerie-patisserie-ayeman",
@@ -23378,14 +24023,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://es.restaurantguru.com/Sidi-Aich",
+     "title": "Restaurant Guru: restaurants in Sidi Aïch (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -23408,8 +24062,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -23418,7 +24072,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru Sidi Aïch lists \"Boulangerie pâtisserie ayeman\" (2 votes).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-nechaouni",
@@ -23521,7 +24183,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-bourmani",
@@ -23632,11 +24302,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Tifra",
-   "address": null,
+   "address": "JMXF+HMR, Tifra",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.6489834,
+    "lng": 4.6741484,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "cafe",
    "secondary_categories": [],
@@ -23686,6 +24357,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/bistro-1980-ches-si-lahcen",
+     "title": "Winrouh detail page: Bistro 1980 Ches Si Lahcen",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -23711,12 +24389,19 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -23726,7 +24411,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (4) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (4) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Both Winrouh reviews are from one reviewer; weak signal.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-maison-serir",
@@ -23939,11 +24632,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Ouzellaguen",
-   "address": null,
+   "address": "GJP5+M23, N26, Ouzellaguen",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.5366065,
+    "lng": 4.6075204,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "cafe",
    "secondary_categories": [],
@@ -23965,9 +24659,17 @@
     "note": "List-page price band: €"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Daily 08:00–19:00 (Winrouh listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
    },
    "reservations": null,
    "entry_requirements": null,
@@ -23991,6 +24693,13 @@
      "id": "s1",
      "url": "https://winrouh.com/restaurants/bejaia/cafe-desserts",
      "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/atelier-des-chefs-ouzellaguen",
+     "title": "Winrouh detail page: Atelier des Chefs Ouzellaguen",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -24018,12 +24727,25 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -24033,7 +24755,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Phone +213 795 04 57 67. Next to Fast Food Djerroud (GJP5+M3W) on the N26.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-chez-djouhra",
@@ -24646,7 +25376,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-baazouzou",
@@ -24655,11 +25393,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Béjaïa",
-   "address": null,
+   "address": "Q2FG+97V, Béjaïa",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.7734912,
+    "lng": 5.025668,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "cafe",
    "secondary_categories": [],
@@ -24709,6 +25448,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/cafe-baazouzou",
+     "title": "Winrouh detail page: Café Baazouzou",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -24734,12 +25480,19 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -24749,7 +25502,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh hours (Sunday only, 00:00–23:59) look like a data error, so not used. 0 reviews.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-coffee-shop-ath-halfa",
@@ -24758,11 +25519,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Ouzellaguen",
-   "address": null,
+   "address": "HH3R+2H8, Ouzellaguen",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.5525489,
+    "lng": 4.5914631,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "cafe",
    "secondary_categories": [],
@@ -24792,7 +25554,9 @@
    "entry_requirements": null,
    "dress_code": null,
    "alcohol": "unknown",
-   "moments": {},
+   "moments": {
+    "breakfast": true
+   },
    "aesthetic": {
     "basis": "not assessed (list-page mention only)"
    },
@@ -24810,6 +25574,13 @@
      "id": "s1",
      "url": "https://winrouh.com/restaurants/bejaia/cafe-desserts",
      "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/coffee-shop-ath-halfa",
+     "title": "Winrouh detail page: Coffee Shop Ath Halfa",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -24837,12 +25608,25 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "moments": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -24852,7 +25636,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh lists breakfast as a service.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-iazzouzen",
@@ -24955,7 +25747,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-karia-cafi",
@@ -24964,11 +25764,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Tala Hamza",
-   "address": null,
+   "address": "P23V+G39, Tala Hamza",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.7037949,
+    "lng": 5.0427441,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "cafe",
    "secondary_categories": [],
@@ -24990,15 +25791,26 @@
     "note": "List-page price band: €"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Daily 04:00–01:00 (Winrouh listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
    },
    "reservations": null,
    "entry_requirements": null,
    "dress_code": null,
    "alcohol": "unknown",
-   "moments": {},
+   "moments": {
+    "late_food": true,
+    "breakfast": true
+   },
    "aesthetic": {
     "basis": "not assessed (list-page mention only)"
    },
@@ -25016,6 +25828,13 @@
      "id": "s1",
      "url": "https://winrouh.com/restaurants/bejaia/cafe-desserts",
      "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/karia-cafi",
+     "title": "Winrouh detail page: Karia Cafi",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -25043,12 +25862,31 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "moments": {
+     "status": "inference",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -25058,7 +25896,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien (4) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien (4) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Very long hours (04:00–01:00), useful for early or late stops. Phone +213 551 41 67 06.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-sadi",
@@ -25365,7 +26211,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-rond-point-chez-laaziz",
@@ -25878,7 +26732,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafeteria-chafaa",
@@ -26083,7 +26945,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafeteria-khobzaoui-slimane",
@@ -26798,7 +27668,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien (3) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien (3) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-djamel",
@@ -26901,7 +27779,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien (3) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien (3) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-pizzeria-du-littoral",
@@ -27004,7 +27890,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien (2) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafeteria-bezzy",
@@ -27313,7 +28207,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafeteria-ghilas",
@@ -27416,7 +28318,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien (3) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien (3) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafeteria-yazid-farid",
@@ -27519,7 +28429,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cafe-oumlil",
@@ -30290,9 +31208,10 @@
    "neighbourhood": "Tichy",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.671037,
+    "lng": 5.151391,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -30344,14 +31263,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://es.restaurantguru.com/Tichy",
+     "title": "Restaurant Guru: restaurants in Tichy (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -30369,13 +31305,14 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code M5C2+CH6 (reference Tichy)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -30384,7 +31321,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien (56) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien (56) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Tichy: 2.6 from 59 votes. Winrouh 4.1 from 56. Same plus-code block as Restaurant les 2 Frères (M5C2+CHM) on the Tichy seafront strip.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-restaurant-pizzeria-valora",
@@ -30395,9 +31340,10 @@
    "neighbourhood": "Tazmalt",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.391112,
+    "lng": 4.395453,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -30459,15 +31405,32 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://es.restaurantguru.com/Tazmalt",
+     "title": "Restaurant Guru: restaurants in Tazmalt (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
       "s1",
-      "s2"
-     ]
+      "s2",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -30487,14 +31450,14 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code 99RW+C5W (reference Tazmalt)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -30503,7 +31466,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (18) [Winrouh]; Excellent (7) [Winrouh]. Listed type/cuisine: Pizzeria; Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (18) [Winrouh]; Excellent (7) [Winrouh]. Listed type/cuisine: Pizzeria; Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Tazmalt: 2.3 from 36 votes. Winrouh also lists a separate \"Restaurant Maison Valora\" in Tazmalt.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-pizzeria-kamilya",
@@ -30512,11 +31483,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Tazmalt",
-   "address": null,
+   "address": "Unnamed Road, 99QV+QX6, Tazmalt",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.389412,
+    "lng": 4.394891,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -30568,14 +31540,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://es.restaurantguru.com/Tazmalt",
+     "title": "Restaurant Guru: restaurants in Tazmalt (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -30593,13 +31582,20 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Decoded from plus code 99QV+QX6 (reference Tazmalt)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -30608,7 +31604,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien (29) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien (29) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Tazmalt: 2.6 from 31 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-fast-food-mario-s",
@@ -30619,9 +31623,10 @@
    "neighbourhood": "Tazmalt",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.387788,
+    "lng": 4.400547,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -30673,14 +31678,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://es.restaurantguru.com/Tazmalt",
+     "title": "Restaurant Guru: restaurants in Tazmalt (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -30698,13 +31720,14 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code 9CQ2+467 (reference Tazmalt)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -30713,7 +31736,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien (24) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien (24) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Tazmalt: 1.5 from 37 votes. Winrouh 3.9 from 24. Mixed reviews.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-eden-food",
@@ -30722,7 +31753,7 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Akbou",
-   "address": null,
+   "address": "Rue de la Gare, Akbou",
    "location": {
     "lat": null,
     "lng": null,
@@ -30778,14 +31809,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://restaurantguru.com/Akbou",
+     "title": "Restaurant Guru: restaurants in Akbou (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -30805,11 +31853,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -30818,7 +31872,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (13) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (13) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Akbou lists \"Eden\" (slug Eden-Food-Akbou): pizzeria, 3.4 from 23 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-fast-food-djerroud",
@@ -30827,11 +31889,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Ouzellaguen",
-   "address": null,
+   "address": "GJP5+M3W, N26, Ouzellaguen",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.536737,
+    "lng": 4.607703,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -30883,14 +31946,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://es.restaurantguru.com/Ouzellaguen",
+     "title": "Restaurant Guru: restaurants in Ouzellaguen (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -30908,13 +31988,20 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Decoded from plus code GJP5+M3W (reference Ouzellaguen)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -30923,7 +32010,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (8) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (8) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Ouzellaguen: 8 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-maklay-cafeteria-fast-food-pizzeria",
@@ -30934,9 +32029,10 @@
    "neighbourhood": "Akfadou",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.630338,
+    "lng": 4.613672,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -30988,109 +32084,11 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
-    }
-   ],
-   "evidence": {
-    "existence": {
-     "status": "secondary",
-     "source_ids": [
-      "s1"
-     ]
     },
-    "category": {
-     "status": "secondary",
-     "source_ids": [
-      "s1"
-     ]
-    },
-    "price": {
-     "status": "secondary",
-     "source_ids": [
-      "s1"
-     ],
-     "note": "Directory price-band symbol only"
-    },
-    "location": {
-     "status": "secondary",
-     "source_ids": [
-      "s1"
-     ]
-    }
-   },
-   "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
-    "needs_verification": [
-     "exact location/coordinates",
-     "opening hours",
-     "operating status",
-     "price in DZD"
-    ]
-   },
-   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
-  },
-  {
-   "id": "dz-bejaia-osteria",
-   "name": "Osteria",
-   "record_type": "permanent_venue",
-   "city": "bejaia",
-   "wilaya": "Béjaïa",
-   "neighbourhood": "Ouzellaguen",
-   "address": null,
-   "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
-   },
-   "primary_category": "restaurant",
-   "secondary_categories": [
-    "pizzeria"
-   ],
-   "purday_category": "restaurant",
-   "existing_venue_id": null,
-   "short_reason": "Restaurant (pizzeria) in Ouzellaguen, listed on Winrouh list pages.",
-   "atmosphere": [],
-   "music_entertainment": null,
-   "suitable_for": [],
-   "time_of_day": [],
-   "season": [
-    "all_year"
-   ],
-   "indoor_outdoor": "unknown",
-   "price": {
-    "level": 1,
-    "min_dzd": null,
-    "max_dzd": null,
-    "note": "List-page price band: €"
-   },
-   "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
-   },
-   "reservations": null,
-   "entry_requirements": null,
-   "dress_code": null,
-   "alcohol": "unknown",
-   "moments": {},
-   "aesthetic": {
-    "basis": "not assessed (list-page mention only)"
-   },
-   "links": {
-    "website": null,
-    "instagram": null,
-    "facebook": null,
-    "tiktok": null,
-    "maps": null,
-    "booking": null
-   },
-   "images": [],
-   "sources": [
     {
-     "id": "s1",
-     "url": "https://winrouh.com/restaurants/bejaia/pizzeria",
-     "title": "Winrouh restaurant directory list page",
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -31118,12 +32116,13 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code JJJ7+4FM (reference Akfadou)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -31133,7 +32132,167 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (7) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Same plus code as Restaurant des Frères Zemouri (JJJ7+4FM).",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-bejaia-osteria",
+   "name": "Osteria",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Ouzellaguen",
+   "address": "Ouzellaguen 06010",
+   "location": {
+    "lat": 36.5413363,
+    "lng": 4.6135836,
+    "precision": "exact",
+    "source_id": "w4b"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria) in Ouzellaguen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": "Mon–Thu, Sat 08:30–22:30; Fri 15:00–00:00; Sun 08:30–22:00 (Winrouh listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/bejaia/pizzeria",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Akbou",
+     "title": "Restaurant Guru: restaurants in Akbou (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://winrouh.com/restaurant/osteria",
+     "title": "Winrouh detail page: Osteria",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4b"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Excellent (7) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru lists \"Osteria\" (Italian, pizza) under Akbou. Winrouh puts it in Ouzellaguen, about 10 km from Akbou, with pizza and Italian as specialities. Probable same venue. Takeaway available.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-patisserie-et-pizzerias-olivier-nourdine",
@@ -31142,7 +32301,7 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Sidi Aïch",
-   "address": null,
+   "address": "ZHUN, 06005, Sidi Aïch",
    "location": {
     "lat": null,
     "lng": null,
@@ -31198,14 +32357,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://es.restaurantguru.com/Sidi-Aich",
+     "title": "Restaurant Guru: restaurants in Sidi Aïch (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -31225,11 +32401,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -31238,7 +32420,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (7) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (7) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Sidi Aïch: 7 votes. The Winrouh address string is garbled.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-quick-yes",
@@ -31407,14 +32597,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://es.restaurantguru.com/Sidi-Aich",
+     "title": "Restaurant Guru: restaurants in Sidi Aïch (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -31437,8 +32636,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -31447,7 +32646,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (3) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (3) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru Sidi Aïch lists \"Fast-food pizzeria rôtisserie SALHI\" (6 votes).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-maison-hk-patisserie-pizzeria",
@@ -31664,11 +32871,12 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Aokas",
-   "address": null,
+   "address": "J6QR+Q5W, Rue des 80 logements, Aokas",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.639488,
+    "lng": 5.240453,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -31720,14 +32928,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://es.restaurantguru.com/Aokas",
+     "title": "Restaurant Guru: restaurants in Aokas (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -31745,13 +32970,20 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Decoded from plus code J6QR+Q5W (reference Aokas)"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -31760,7 +32992,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Aokas: pizza, 6 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-only-pizza-bejaia",
@@ -31769,7 +33009,7 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Béjaïa",
-   "address": null,
+   "address": "Quartier Séghir, Béjaïa",
    "location": {
     "lat": null,
     "lng": null,
@@ -31825,6 +33065,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -31852,10 +33099,22 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -31865,7 +33124,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien (5) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien (5) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh 4.4 from 5. Restaurant Guru Béjaïa list could not be loaded.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cite-burger-baccaro",
@@ -31970,7 +33237,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien (5) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien (5) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-mega-pizza",
@@ -33125,9 +34400,10 @@
    "neighbourhood": "Akbou",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.418262,
+    "lng": 4.481297,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -33181,6 +34457,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -33206,12 +34489,13 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code CF9J+8G3 (reference Akbou)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -33221,7 +34505,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (15) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (15) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Plus code CF9J+8G3 decodes about 6 km south-west of Akbou centre; the commune is not confirmed beyond the Winrouh \"Akbou\" label. Winrouh 4.8 from 15. Not on Restaurant Guru Akbou list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-le-repere-des-saveurs",
@@ -33232,9 +34524,10 @@
    "neighbourhood": "Tichy",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.668162,
+    "lng": 5.159984,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -33288,14 +34581,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://es.restaurantguru.com/Tichy",
+     "title": "Restaurant Guru: restaurants in Tichy (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -33313,13 +34623,14 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ]
+      "w4a"
+     ],
+     "note": "Decoded from plus code M595+7X9 (reference Tichy)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -33328,7 +34639,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (15) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (15) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Tichy: 3.2 from 22 votes. Winrouh 4.5 from 15.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-residence-palavas-les-flots-restaurant",
@@ -33395,14 +34714,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://es.restaurantguru.com/Tichy",
+     "title": "Restaurant Guru: restaurants in Tichy (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -33425,8 +34753,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -33435,7 +34763,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien (42) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien (42) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru Tichy: \"Rèsidence Palavas Les Flôts (Restaurant)\", 2.2 from 42 votes. A separate \"Palavas les flots\" (French restaurant, 13 votes) is also listed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-mum-s-quick",
@@ -33542,7 +34878,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (12) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (12) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-confidentiel-lunch",
@@ -33551,7 +34895,7 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Béjaïa",
-   "address": null,
+   "address": "Bd Boudechicha Tahar, Béjaïa",
    "location": {
     "lat": null,
     "lng": null,
@@ -33609,6 +34953,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/bejaia/occasion/budget",
+     "title": "Winrouh Béjaïa budget list page with per-venue addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -33636,10 +34987,16 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -33649,7 +35006,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (6) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh 4.5 from 6. Same boulevard as House of Burgers Béjaïa.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-garden-house",
@@ -33822,14 +35187,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://es.restaurantguru.com/Amizour",
+     "title": "Restaurant Guru: restaurants in Amizour (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -33852,8 +35226,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -33862,7 +35236,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru Amizour lists Rôtisserie Bakli (4 votes).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-restaurant-brandy",
@@ -35694,9 +37076,10 @@
    "neighbourhood": "Béjaïa",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.748838,
+    "lng": 5.058297,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -35774,11 +37157,12 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code P3X5+G8M (reference Béjaïa)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -35788,7 +37172,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 5.0 (5) [Winrouh]. Listed type/cuisine: Américain. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 5.0 (5) [Winrouh]. Listed type/cuisine: Américain. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Plus code is from the Winrouh budget page, which is already this record's s1.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-streetfood-oued-ghir",
@@ -35799,9 +37191,10 @@
    "neighbourhood": "Oued Ghir",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.695687,
+    "lng": 4.937797,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -35879,11 +37272,12 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code MWWQ+74F (reference Oued Ghir)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -35893,7 +37287,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 5.0 (6) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 5.0 (6) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Listed on Winrouh as \"Streetfood\" at MWWQ+74F, Oued Ghir.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-fast-food-aloui",
@@ -35902,7 +37304,7 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": "Semaoun",
-   "address": null,
+   "address": "Aggarage, Semaoun",
    "location": {
     "lat": null,
     "lng": null,
@@ -35958,14 +37360,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://es.restaurantguru.com/Semaoun",
+     "title": "Restaurant Guru: restaurants in Semaoun (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -35985,11 +37396,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -35998,7 +37415,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 4.7 (15) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 4.7 (15) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Semaoun: fast food, 3.4 from 16 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-chawarma-originale",
@@ -36009,9 +37434,10 @@
    "neighbourhood": "Akbou",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.459663,
+    "lng": 4.527109,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -36063,14 +37489,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Akbou",
+     "title": "Restaurant Guru: restaurants in Akbou (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -36089,12 +37524,13 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code FG5G+VR9 (reference Akbou)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -36103,7 +37539,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 4.7 (15) [Winrouh]. Listed type/cuisine: Viandes & Grillades. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 4.7 (15) [Winrouh]. Listed type/cuisine: Viandes & Grillades. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Akbou: 3.4 from 18 votes. Winrouh 4.7 from 15.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-restaurant-traditionnel-ithri",
@@ -36114,9 +37558,10 @@
    "neighbourhood": "Tazmalt",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.390387,
+    "lng": 4.395484,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -36168,14 +37613,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://es.restaurantguru.com/Tazmalt",
+     "title": "Restaurant Guru: restaurants in Tazmalt (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -36194,12 +37648,13 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code 99RW+555 (reference Tazmalt)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -36208,7 +37663,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 4.6 (11) [Winrouh]. Listed type/cuisine: Fast Food / traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 4.6 (11) [Winrouh]. Listed type/cuisine: Fast Food / traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru Tazmalt: 3.2 from 14 votes. Winrouh gives the same plus code for Café Chick'oo next door.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cesar-snack-cafe",
@@ -36944,7 +38407,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien (57) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien (57) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched FR/EN for the name with the commune: nothing found. Not on the Restaurant Guru lists for its commune (where loaded) or on the Winrouh budget page with an address. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-restaurant-mon-pays",
@@ -41870,6 +43341,797 @@
     ]
    },
    "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration. [wave 3]"
+  },
+  {
+   "id": "dz-bejaia-jet7-sensation",
+   "name": "JET7 Sensation",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Boulimat",
+   "address": "Plage de Boulimat, Piste 1, Béjaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "jet_ski",
+    "flyboard",
+    "boat_trip"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Boulimat beach water-sports base: jet-ski with or without licence, flyboard, towed rings and boat trips to Cap Carbon, Les Aiguades and the sea caves.",
+   "atmosphere": [
+    "adrenaline",
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "teenagers",
+    "groups"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": 2000,
+    "max_dzd": 25000,
+    "note": "Jet-ski from 20,000 DA; boat trip 25,000 DA; flyboard from 15,000 DA; kids e-jet-ski 2,000 DA; towed ring 2,000 DA/person (official site)."
+   },
+   "hours": {
+    "text": "June–September, daily 09:00–19:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": null
+   },
+   "reservations": "Phone/WhatsApp +213 781 22 26 68.",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "view": true
+   },
+   "links": {
+    "website": "https://jet7sensation.com/",
+    "instagram": "https://www.instagram.com/jet7sensation/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://jet7sensation.com/",
+     "title": "JET7 Sensation – official site",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://jet7sensation.com/contact/",
+     "title": "JET7 Sensation – Contact & Réservation",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "address": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "second independent source"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-bejaia-hemla-parapente-melbou",
+   "name": "Hèmla.dz – Parapente Algérie (Melbou)",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Melbou beach",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "paragliding"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Tandem paragliding flights landing on Melbou beach, east of Béjaïa, booked by phone or WhatsApp.",
+   "atmosphere": [
+    "adrenaline",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": 6000,
+    "max_dzd": null,
+    "note": "6,000 DA per flight (Miqat Mag, Jun 2025)."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Phone/WhatsApp 0549 10 49 57.",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "view": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/hemladz/",
+    "facebook": null,
+    "tiktok": "https://www.tiktok.com/@hemla.dz",
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://miqatmag.com/ete-algerie-bonsplans-samuser/",
+     "title": "Miqat Mag: Respirer l'Algérie, les activités pour un été qui bouge (30 Jun 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/hemladz/",
+     "title": "Hèmla.Dz – Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.tiktok.com/@hemla.dz/video/7396087719698402566",
+     "title": "Hèmla.dz TikTok: parapente Melbou plage Béjaïa, booking 0549 10 49 57",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://tahwissa.app/en/activity/bejaia/parapente-algerie-t10172",
+     "title": "Tahwissa: Parapente Algerie in Béjaïa",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "reservations": {
+     "status": "official",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "take-off site name",
+     "season dates"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-bejaia-beau-rivage-night-club",
+   "name": "Beau-Rivage Night Club",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa (Hôtel Beau Rivage)",
+   "address": "Hôtel Beau Rivage, Béjaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "hotel"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Béjaïa's hotel nightclub at the Beau Rivage, with its own official Facebook pages and a steady stream of club-night clips on TikTok.",
+   "atmosphere": [
+    "club"
+   ],
+   "music_entertainment": "DJ club nights (social posts)",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Beau-Rivage-Night-Club-B%C3%A9ja%C3%AFa-Officiel-100063464336991/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Beau-Rivage-Night-Club-B%C3%A9ja%C3%AFa-Officiel-100063464336991/",
+     "title": "Beau-Rivage Night Club Béjaïa Officiel (Facebook, seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/massidjm06/",
+     "title": "Beau-Rivage Night-Club Béjaïa (second Facebook page, seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://casbahtrips.com/en/hotels/hotel-beau-rivage-bejaia",
+     "title": "Hotel Beau Rivage in Béjaïa (Casbah Trips)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.tiktok.com/discover/night-club-bejaia-beau-rivage",
+     "title": "Night Club Béjaïa Beau Rivage (TikTok topic page)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "music_entertainment": {
+     "status": "inference",
+     "source_ids": [
+      "s4"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hotel street address",
+     "nights and hours",
+     "entry price",
+     "alcohol",
+     "dress code",
+     "coordinates"
+    ]
+   },
+   "notes": "Two official-looking Facebook pages; content not readable. Hotel existence from a travel directory. [wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-bejaia-hotel-la-roseraie-aokas",
+   "name": "Hôtel La Roseraie (restaurant)",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "hotel_restaurant"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Hotel restaurant in the seaside town of Aokas, among the most-reviewed places to eat there (285 votes on Restaurant Guru).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Aokas",
+     "title": "Restaurant Guru: restaurants in Aokas (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-level only, from the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Restaurant Guru Aokas list: 285 votes, rating not shown. Coastal hotel; check for a terrace or sea view. [wave 4, other-dining] [wave 4]"
+  },
+  {
+   "id": "dz-bejaia-restaurant-le-refuge-aokas",
+   "name": "Restaurant Le Refuge",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mediterranean",
+    "bar"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mediterranean restaurant with a pub and bar in Aokas (Restaurant Guru 3.2 from 24 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Aokas",
+     "title": "Restaurant Guru: restaurants in Aokas (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-level only, from the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Restaurant Guru types it as Mediterranean restaurant and pub & bar, so it probably serves alcohol (not confirmed). [wave 4, other-dining] [wave 4]"
+  },
+  {
+   "id": "dz-bejaia-residence-le-platane-tichy",
+   "name": "Résidence Le Platane (restaurant)",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Residence restaurant in Tichy with 121 votes on Restaurant Guru (2.9).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tichy",
+     "title": "Restaurant Guru: restaurants in Tichy (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-level only, from the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Restaurant Guru Tichy list: 2.9 from 121 votes. [wave 4, other-dining] [wave 4]"
+  },
+  {
+   "id": "dz-bejaia-pizzeria-mont-blanc-tichy",
+   "name": "Pizzeria Mont Blanc",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria in Tichy rated 5 on Restaurant Guru from 67 votes.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tichy",
+     "title": "Restaurant Guru: restaurants in Tichy (list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-level only, from the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Restaurant Guru Tichy list: 5 from 67 votes in \"Otros resultados\". [wave 4, other-dining] [wave 4]"
   }
  ],
  "waves": [
@@ -41886,6 +44148,11 @@
    "wave": 3,
    "generated": "2026-12-31",
    "added": 248
+  },
+  {
+   "wave": 4,
+   "generated": "2026-12-31",
+   "added": 7
   }
  ]
 }

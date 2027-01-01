@@ -366,6 +366,8 @@ def build(root):
                 blockers.append("confidence_low")
             if ops == "possibly_closed":
                 blockers.append("possibly_closed")
+            if rec.get("duplicate_of"):
+                blockers.append("duplicate_of:" + rec["duplicate_of"])
             updates.append({
                 "venue_id": vid, "research_id": rid, "confidence": conf, "operating_status": ops,
                 "last_verified": ver["last_verified"], "auto_apply": not blockers, "auto_apply_blockers": blockers,
@@ -428,6 +430,8 @@ def build(root):
             reasons.append("confidence_low")
         if ops == "possibly_closed":
             reasons.append("possibly_closed")
+        if rec.get("duplicate_of"):
+            reasons.append("research_duplicate_of_record")
         if rec["record_type"] == "recurring_event":
             reasons.append("record_type_recurring_event_may_belong_in_events")
         suspects = duplicate_suspects(rec)

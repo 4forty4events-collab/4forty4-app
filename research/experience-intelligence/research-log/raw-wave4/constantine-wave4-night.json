@@ -1,0 +1,169 @@
+{
+ "city": "constantine",
+ "city_name": "Constantine",
+ "wilaya": "Constantine",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "researcher_notes": "Wave 4 night stream: new evening and celebration venues (lounges, clubs, rooftops, beach clubs, live music, late cafés) found via French/Arabic/English web search, directories and publications. Instagram/Facebook pages could not be opened (robots), so accounts are cited from search listings only.",
+ "records": [
+  {
+   "id": "dz-constantine-restaurant-piscine-boulefkhad",
+   "name": "Restaurant-piscine Boulefkhad",
+   "name_alt": {
+    "fr": "Restaurant et Piscine Boulefkhad"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Aïn Smara (zone industrielle)",
+   "address": "Zone Industrielle Aïn Smara, Constantine 25000 (plus code 7GPC+M45)",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "celebration_venue",
+    "pool"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pool restaurant with a party hall in Aïn Smara that hosts family celebrations and gala nights, such as a 2027 New Year's dinner with singers, violin and DJ.",
+   "atmosphere": [
+    "festive",
+    "family celebrations"
+   ],
+   "music_entertainment": "Gala nights with singers, violin and DJ (New Year's Eve 2027)",
+   "suitable_for": [
+    "families",
+    "groups",
+    "birthdays",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": 8500,
+    "max_dzd": 10000,
+    "note": "New Year's Eve 2027 dinner: 8,500 DZD, VIP 10,000 DZD"
+   },
+   "hours": {
+    "text": "Sun–Thu 11:00–22:00; Sat 09:00–22:00; Fri 13:00–23:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": "Party hall and private-space rental (weddings, circumcisions, year-end events); phone 0560 12 12 27",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "live_music": true,
+    "dj": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://hotel-hocine.com/restaurant-boulefkhad/",
+     "title": "Restaurant Boulefkhad (Groupe Boulefkhad / Hôtel Hocine site)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://ticketster.net/events/reveillon-2027-une-soiree-dexception-a-constantine/",
+     "title": "New Year's Eve 2027 at Restaurant-piscine Boulfkad, Constantine (Ticketster)",
+     "type": "event_organiser",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.dzadvisor.com/listing/piscine-restaurant-boulefkhad-82504",
+     "title": "Piscine Restaurant Boulefkhad (DZAdvisor)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "event price only"
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "reservations": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "regular menu prices",
+     "pool season and fees",
+     "coordinates"
+    ]
+   },
+   "notes": " [wave 4, night stream]"
+  }
+ ]
+}

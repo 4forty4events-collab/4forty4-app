@@ -1,0 +1,260 @@
+{
+ "city": "annaba",
+ "city_name": "Annaba",
+ "wilaya": "Annaba",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "researcher_notes": "Wave 4 night stream: new evening and celebration venues (lounges, clubs, rooftops, beach clubs, live music, late cafés) found via French/Arabic/English web search, directories and publications. Instagram/Facebook pages could not be opened (robots), so accounts are cited from search listings only.",
+ "records": [
+  {
+   "id": "dz-annaba-mazazik-jet-7",
+   "name": "Mazazik Jet 7",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Belvédère beach",
+   "address": "Plage Belvédère, Annaba 23000",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "waterfront"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Discothèque on Belvédère beach open late (22:00–05:00 listed), one of the few named clubs in Annaba.",
+   "atmosphere": [
+    "club",
+    "seaside"
+   ],
+   "music_entertainment": "DJs, occasional guest-DJ themed nights (directory)",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "22:00–05:00 daily (directory)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Mazazikjet7/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/annaba/nightclub/mazazik-jet-7",
+     "title": "Mazazik Jet 7 (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/activite/mazazik-jet-7-annaba-23000",
+     "title": "Mazazik Jet 7, Annaba (Winrouh nightlife listing)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.facebook.com/Mazazikjet7/",
+     "title": "Mazazik JET 7 Discothèque (Facebook page, seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "season (beach venue)",
+     "entry price",
+     "alcohol",
+     "dress code"
+    ]
+   },
+   "notes": "Phone +213 770 180 558 per Evendo. Winrouh rating 3.3 (8). [wave 4, night stream]"
+  },
+  {
+   "id": "dz-annaba-sky-lounge-annaba",
+   "name": "Sky Lounge Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Corniche (Rizzi Amor beach)",
+   "address": "Corniche near Plage Rizzi Amor, Annaba",
+   "location": {
+    "lat": 36.92882,
+    "lng": 7.75978,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "bar",
+    "waterfront"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lounge on Annaba's corniche a short walk from Rizzi Amor beach, mapped as a bar in OpenStreetMap and running its own Instagram account.",
+   "atmosphere": [
+    "seaside",
+    "lounge"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/sky_lounge_annaba/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/fr/N12371325801",
+     "title": "Sky Lounge – bar, wilaya d'Annaba (Mapcarta/OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/sky_lounge_annaba/",
+     "title": "SKY LOUNGE ANNABA (@sky_lounge_annaba), Instagram (seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "hours",
+     "music",
+     "shisha",
+     "alcohol",
+     "view from the terrace"
+    ]
+   },
+   "notes": "OSM tags it amenity=bar; content of the Instagram account not readable. [wave 4, night stream]"
+  }
+ ]
+}

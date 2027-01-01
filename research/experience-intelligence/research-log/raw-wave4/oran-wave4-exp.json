@@ -1,0 +1,517 @@
+{
+ "city": "oran",
+ "city_name": "Oran",
+ "wilaya": "Oran",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "stream": "exp",
+ "researcher_notes": "Wave 4 experience-led stream: operators and experience places not in the city file at time of writing. Sources are mostly official sites/social pages or directory listings found by French/Arabic/English web search; prices only where published.",
+ "records": [
+  {
+   "id": "dz-oran-oran-nautique",
+   "name": "Oran Nautique",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "boat_trip",
+    "boat_hire"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Oran pleasure-boat hire company that organises sea outings along the Oran coast.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "couples",
+    "birthdays",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": "https://oranautique.com/",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/people/Oran-nautique/100086449085014/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://oranautique.com/",
+     "title": "Oran Nautique – official site (title seen; page not readable)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.entreprise-oran.com/entreprises/oran-nautique-location-bateaux-de-plaisance-organisateur-de-sorties-en-mer/",
+     "title": "Entreprise Oran: Oran nautique – location bateaux de plaisance & organisateur de sorties en mer",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.facebook.com/people/Oran-nautique/100086449085014/",
+     "title": "Oran nautique – Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "departure port",
+     "prices",
+     "season"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp)."
+  },
+  {
+   "id": "dz-oran-location-jetski-oran-instagram",
+   "name": "Location Jetski Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "jet_ski"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Jet-ski hire in Oran run through an Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/location_jetski_oran/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/location_jetski_oran/",
+     "title": "location jetski oran (@location_jetski_oran) – Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "beach/base",
+     "prices",
+     "whether active"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp)."
+  },
+  {
+   "id": "dz-oran-bleu-beach-nautic-oran",
+   "name": "Bleu Beach Nautic Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "water_sports"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Nautical-activities company listed in the Oran business directory.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.entreprise-oran.com/entreprises/bleu-beach-nautic-oran/",
+     "title": "Entreprise Oran: Bleu Beach Nautic Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "activities offered",
+     "base",
+     "contact"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp)."
+  },
+  {
+   "id": "dz-oran-location-bateaux-oran",
+   "name": "Location Bateaux Oran (sea and sunset trips)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.7108,
+    "lng": -0.6545,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "boat_trip",
+    "sunset_cruise"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Boat-hire provider running sea trips off Oran, including sunset outings; eight 5-star reviews from June 2026 praise the clean boat and crew.",
+   "atmosphere": [
+    "seaside",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "groups",
+    "tourists"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "sunset": true,
+    "view": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://tahwissa.app/en/providers/location-bateaux-oran-t0001",
+     "title": "Tahwissa provider page: location bateaux oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://tahwissa.app/en/transport/oran/balade-en-bateau-a-oran-t10037",
+     "title": "Tahwissa: Balade en Bateau à Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "operator name",
+     "departure port",
+     "prices"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp)."
+  },
+  {
+   "id": "dz-oran-rooftop-santa-cruz-lounis-hotel",
+   "name": "Rooftop Santa Cruz (Lounis Hôtel by Atlantis)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": 35.6879,
+    "lng": -0.645,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "rooftop",
+   "secondary_categories": [
+    "hotel",
+    "viewpoint"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Panoramic roof terrace of a city-centre Oran hotel, looking across the city to the Santa Cruz fort and chapel on the Murdjadjo.",
+   "atmosphere": [
+    "panoramic",
+    "urban"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "rooftop": true,
+    "view": true,
+    "sunset": true
+   },
+   "links": {
+    "website": "https://atlantishotels-dz.com/hotels/lounis",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://atlantishotels-dz.com/hotels/lounis",
+     "title": "Lounis Hôtel by Atlantis – official page (rooftop panoramique)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "open to non-guests?",
+     "hours",
+     "food and drink offer",
+     "prices"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp)."
+  }
+ ]
+}

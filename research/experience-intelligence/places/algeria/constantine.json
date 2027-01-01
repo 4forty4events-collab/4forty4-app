@@ -5341,7 +5341,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Evendo's own page calls it 'Seven Eleven Pizza Lounge' (Italian food), so it is a pizzeria-lounge rather than an evening venue; no other source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-chicha-club",
@@ -5446,7 +5454,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Only Evendo and the Jarnias guide (shisha lounge with Algerian and international music, no dance floor) mention it; no address or social account found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-nirvana-night-club",
@@ -5535,7 +5551,15 @@
      "coordinates"
     ]
    },
-   "notes": "Named only as a related venue on Evendo; no own page fetched. [wave 2]"
+   "notes": "Named only as a related venue on Evendo; no own page fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "No listing found; Cybo shows no nightclubs in El Khroub. Weak candidate for removal.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-dar-younes",
@@ -5632,7 +5656,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Only Evendo cross-links; searches return Tunisian guesthouses of the same name. Candidate for removal.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cristal-pub",
@@ -5729,7 +5761,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Only Evendo pages (duplicated under several regions).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-beskri",
@@ -5825,7 +5865,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "No source beyond Evendo.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-zanqat-tabarna",
@@ -5924,7 +5972,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "'Zanqat Tabarna' (زنقت طبرنة) reads as an old-medina alley name; only Evendo lists it, as a 'bar'. Probably not a venue; candidate for removal.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-boukadou",
@@ -6012,7 +6068,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Evendo files it as a medina 'nightclub' and 'hidden gem'; no other trace. Likely a mislabelled local business.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-club-night-pool",
@@ -19276,15 +19340,21 @@
      "title": "Restaurant Guru — Restaurantes en Constantine (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/mkcfood/",
+     "title": "MO&KA Coffee & Food (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -19304,11 +19374,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -19316,7 +19392,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: café, food. Rating text shown on list page — Restaurant Guru: 3.8 (41 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: café, food. Rating text shown on list page — Restaurant Guru: 3.8 (41 votes). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/mkcfood/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Distinctive name; page found with Constantine/Ali Mendjeli query.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mmlka-mlyk",
@@ -19469,7 +19556,15 @@
    "notes": "Cuisine/type on list page: desserts (qalb el louz). Rating text shown on list page — Restaurant Guru: (9 votes). [wave 3]",
    "name_alt": {
     "ar": "قلب اللوز البطحة"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'قلب اللوز البطحة' + El Batha/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-blendly",
@@ -19809,7 +19904,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (104 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (104 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Mega Pizza Boussouf' + Boussouf/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-pizzeria-friends-byzyrya-alasdqa",
@@ -19919,15 +20022,21 @@
      "title": "Restaurant Guru — Restaurantes en Constantine (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/pizza.en.tailles/",
+     "title": "La Méga Pizza Sidi Mabrouk (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -19947,11 +20056,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -19959,7 +20074,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (51 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (51 votes). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/pizza.en.tailles/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Branch-specific page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mams-pizza",
@@ -20755,7 +20881,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3 (20). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3 (20). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Master Chef El Khroub' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mtam-kbdaty",
@@ -20835,7 +20969,15 @@
    "notes": "Cuisine/type on list page: Restaurant (grill). Rating text shown on list page — Restaurant Guru: 2.5 (58). [wave 3]",
    "name_alt": {
     "ar": "مطعم كبداتي"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'مطعم كبداتي' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-il-capo-pizzeria-restaurant",
@@ -20978,7 +21120,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 5 (20). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 5 (20). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Magic Meals' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mam-s-burger-nouvelle-ville",
@@ -21015,6 +21165,13 @@
      "title": "Restaurant Guru — Restaurantes en Ali Mendjeli (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/MamsBurger.cne/",
+     "title": "Mams Burger Constantine (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -21043,10 +21200,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21055,7 +21219,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant (burgers). Rating text shown on list page — Restaurant Guru: 3.7 (106). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant (burgers). Rating text shown on list page — Restaurant Guru: 3.7 (106). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/MamsBurger.cne/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Brand page for Constantine; Nouvelle Ville branch not named.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-wonder-food-s-nouvelle-ville-uv5",
@@ -21090,6 +21265,20 @@
      "title": "Restaurant Guru — Restaurantes en Ali Mendjeli (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/p/Wonder-food-constantine-100078207994331/",
+     "title": "Wonder food constantine (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/wonder_food_constantine_1/",
+     "title": "WONDER FOOD CONSTANTINE (@wonder_food_constantine_1) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -21118,10 +21307,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21130,7 +21327,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: (55). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: (55). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/p/Wonder-food-constantine-100078207994331/",
+    "instagram": "https://www.instagram.com/wonder_food_constantine_1/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Brand-level Constantine pages (crêpes/donuts/chocolate per IG title); UV5 branch not stated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-valentino-coffee",
@@ -21167,6 +21376,13 @@
      "title": "Restaurant Guru — Restaurantes en Ali Mendjeli (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/akram.valentino25/",
+     "title": "Valentino coffee (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -21195,10 +21411,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21207,7 +21430,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Coffee house. Rating text shown on list page — Restaurant Guru: 2.2 (11). [wave 3]"
+   "notes": "Cuisine/type on list page: Coffee house. Rating text shown on list page — Restaurant Guru: 2.2 (11). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/akram.valentino25/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "'25' handle suggests Constantine.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-nexo-pizza",
@@ -21282,7 +21516,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizzeria. Rating text shown on list page — Restaurant Guru: 4.9 (310). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizzeria. Rating text shown on list page — Restaurant Guru: 4.9 (310). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Nexo Pizza' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Facebook/Instagram 'Nexo Pizza' exist without city; not matched.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-l-osmose-restaurant",
@@ -21357,7 +21599,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 4.8 (47). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 4.8 (47). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'L'Osmose Restaurant' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Instagram @restaurant_losmose and Facebook 'L’Osmose' (handle Osmose23 suggests Annaba) found; El Khroub link not established.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-thaisty-crousty-cosider",
@@ -21394,6 +21644,13 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/thaisty.dz/",
+     "title": "Thaisty.dz (@thaisty.dz) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -21422,10 +21679,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21434,7 +21698,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Thai. Rating text shown on list page — Restaurant Guru: 4.8 (34). [wave 3]"
+   "notes": "Cuisine/type on list page: Thai. Rating text shown on list page — Restaurant Guru: 4.8 (34). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/thaisty.dz/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "National brand account; Cosider/El Khroub branch not confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-sushiro",
@@ -21471,6 +21746,13 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/sushiro.dz/",
+     "title": "Sushiro / سوشي رو (@sushiro.dz) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -21499,10 +21781,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21511,7 +21800,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Asian. Rating text shown on list page — Restaurant Guru: 4.2 (70). [wave 3]"
+   "notes": "Cuisine/type on list page: Asian. Rating text shown on list page — Restaurant Guru: 4.2 (70). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/sushiro.dz/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Algerian account; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mshawy-alshawy",
@@ -21546,6 +21846,13 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/p/%D9%85%D8%B7%D8%B9%D9%85-%D9%85%D8%B4%D8%A7%D9%88%D9%8A-%D8%A7%D9%84%D8%B4%D8%A7%D9%88%D9%8A-100068650562488/",
+     "title": "مطعم مشاوي الشاوي / Steak house مشاوي الشاوي (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -21574,10 +21881,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21589,7 +21903,18 @@
    "notes": "Cuisine/type on list page: Barbecue. Rating text shown on list page — Restaurant Guru: 4 (261). [wave 3]",
    "name_alt": {
     "ar": "مشاوي الشاوي"
-   }
+   },
+   "links": {
+    "facebook": "https://www.facebook.com/p/%D9%85%D8%B7%D8%B9%D9%85-%D9%85%D8%B4%D8%A7%D9%88%D9%8A-%D8%A7%D9%84%D8%B4%D8%A7%D9%88%D9%8A-100068650562488/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Page surfaced in El Khroub queries; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-zahrat-el-madaen",
@@ -21664,7 +21989,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 4 (221). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 4 (221). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Zahrat El Madaen' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Restaurant page 'مطعم زهرة المدائن .Fleur de villes' found without city; not matched.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-le-verdant-restaurant-traiteur-coffee-shop",
@@ -21699,6 +22032,13 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/leverdant/",
+     "title": "Le Verdant (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -21727,10 +22067,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -21739,7 +22086,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant, café. Rating text shown on list page — Restaurant Guru: 4 (62). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant, café. Rating text shown on list page — Restaurant Guru: 4 (62). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/leverdant/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Found with Constantine query; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-wikipizza",
@@ -21814,7 +22172,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizzeria. Rating text shown on list page — Restaurant Guru: 3.9 (39). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizzeria. Rating text shown on list page — Restaurant Guru: 3.9 (39). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Wikipizza' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mega-food-city",
@@ -21891,7 +22257,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.6 (192). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.6 (192). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Méga Food City' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Instagram 'Mega Food City' (@megafoodcityyesmall, @mega_food_city) found; location not established.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-machawi-best",
@@ -21963,7 +22337,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant (grill). Rating text shown on list page — Restaurant Guru: 3.5 (12). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant (grill). Rating text shown on list page — Restaurant Guru: 3.5 (12). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Restaurant Machawi Best' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-casa-grillades",
@@ -22000,15 +22382,21 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/Casagrillades/",
+     "title": "Restaurant casa grillades (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -22022,11 +22410,17 @@
       "s1"
      ],
      "note": "area as given on the list page"
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -22035,7 +22429,18 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant (grill). Rating text shown on list page — Restaurant Guru: 3.5 (78). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant (grill). Rating text shown on list page — Restaurant Guru: 3.5 (78). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/Casagrillades/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Surfaced repeatedly in El Khroub searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-oscar-s-coffee",
@@ -22107,7 +22512,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Coffee house, Restaurant. Rating text shown on list page — Restaurant Guru: 3.5 (12). [wave 3]"
+   "notes": "Cuisine/type on list page: Coffee house, Restaurant. Rating text shown on list page — Restaurant Guru: 3.5 (12). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Oscar's Coffee' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-frenchy-constantine",
@@ -22145,15 +22558,35 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/FrenchyDz/",
+     "title": "FRENCHY (FrenchyDz) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/FrenchyDz/videos/constantine-la-capitale-historique-a-d%C3%A9sormais-son-1er-espace-frenchy-situ%C3%A9-%C3%A0-la/1725401737647828/",
+     "title": "FrenchyDz video: 'Constantine… son 1er espace FRENCHY, situé à la nouvelle ville… UV05' (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4c",
+     "url": "https://www.instagram.com/frenchy_dz/",
+     "title": "FRENCHY (@frenchy_dz) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -22173,11 +22606,25 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "official",
+     "source_ids": [
+      "w4b"
+     ],
+     "note": "video title: 'situé à la nouvelle ville… la nouvelle ville UV05'"
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4c"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -22185,7 +22632,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Desserts, Coffee house. Rating text shown on list page — Restaurant Guru: 3.5 (98). [wave 3]"
+   "notes": "Cuisine/type on list page: Desserts, Coffee house. Rating text shown on list page — Restaurant Guru: 3.5 (98). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/FrenchyDz/",
+    "instagram": "https://www.instagram.com/frenchy_dz/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Chain's own post says the first Constantine Frenchy is at Nouvelle Ville UV05 (Ali Mendjeli, administratively El Khroub commune) — corrects 'El Khroub' neighbourhood.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-resto-el-khayem-plus",
@@ -22260,7 +22719,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.4 (10). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.4 (10). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Resto El Khayem Plus' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mtam-alarby",
@@ -22338,7 +22805,15 @@
    "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.3 (40). [wave 3]",
    "name_alt": {
     "ar": "مطعم العربي"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'مطعم العربي' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-oscar-space",
@@ -22373,6 +22848,20 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/oscar__space/",
+     "title": "OSCAR SPACE 🇩🇿 (@oscar__space) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/61569339477584",
+     "title": "OSCAR SPACE (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -22401,10 +22890,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -22413,7 +22910,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.3 (89). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.3 (89). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/oscar__space/",
+    "facebook": "https://www.facebook.com/61569339477584"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Algerian account; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-le-clos-vert",
@@ -22483,7 +22992,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.3 (19). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.3 (19). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Restaurant Le Clos Vert' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-el-boustene-espace-familial-albstan",
@@ -22518,15 +23035,21 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/espace.familialee/",
+     "title": "البستان El bosténe (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -22546,11 +23069,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -22561,7 +23090,18 @@
    "notes": "Cuisine/type on list page: Restaurant, family space. Rating text shown on list page — Restaurant Guru: 3.2 (25). [wave 3]",
    "name_alt": {
     "ar": "البستان"
-   }
+   },
+   "links": {
+    "facebook": "https://www.facebook.com/espace.familialee/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Handle 'espace.familialee' matches the 'espace familial' descriptor.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-maison-la-tulipe",
@@ -22596,15 +23136,29 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/people/Maison-La-Tulipe/61568521532850/",
+     "title": "Maison La Tulipe (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/maison_la_tulipe.25/",
+     "title": "Maison la tulipe (@maison_la_tulipe.25) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -22624,11 +23178,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -22636,7 +23197,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.2 (85). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.2 (85). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/people/Maison-La-Tulipe/61568521532850/",
+    "instagram": "https://www.instagram.com/maison_la_tulipe.25/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "'.25' = Constantine wilaya code.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-delices-el-khroub",
@@ -22711,7 +23284,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: African. Rating text shown on list page — Restaurant Guru: 3 (440). [wave 3]"
+   "notes": "Cuisine/type on list page: African. Rating text shown on list page — Restaurant Guru: 3 (440). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Restaurant Délices El Khroub' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-ksra-zman-mhshya",
@@ -22791,7 +23372,15 @@
    "notes": "Cuisine/type on list page: traditional (kesra). Rating text shown on list page — Restaurant Guru: 2.9 (20). [wave 3]",
    "name_alt": {
     "ar": "كسرة زمان محشية"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'كسرة زمان محشية' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. A page 'قعدة زمان للمأكولات التقليدية' (khayma25) is a different name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mam-s-burger",
@@ -22828,15 +23417,29 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/mams_burger_khroub/",
+     "title": "Mam's burger (@mams_burger_khroub) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/zeburger25/",
+     "title": "Mam's Burger (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -22856,11 +23459,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -22868,7 +23478,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Fast food. Rating text shown on list page — Restaurant Guru: 2.3 (245). [wave 3]"
+   "notes": "Cuisine/type on list page: Fast food. Rating text shown on list page — Restaurant Guru: 2.3 (245). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/mams_burger_khroub/",
+    "facebook": "https://www.facebook.com/zeburger25/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Branch-specific Instagram (Khroub).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mtam-bwaba-alsham",
@@ -22948,7 +23570,15 @@
    "notes": "Cuisine/type on list page: Restaurant (syrian). Rating text shown on list page — Restaurant Guru: (34). [wave 3]",
    "name_alt": {
     "ar": "مطعم بوابة الشام"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'مطعم بوابة الشام' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Several 'مطعم بوابة الشام' pages, none with city.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-savannah-pizzeria-constantine",
@@ -23025,7 +23655,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (166). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: (166). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Savannah Pizzeria Constantine' + Ali Mendjeli/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page. Savannah Pizzeria is a national chain (pages for Chlef, Djelfa, Aïn Defla, Khemis Miliana; Oran branch Akid Lotfi on Wanderlog)",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-apex-food-hall",
@@ -23065,15 +23703,36 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/apexindz/",
+     "title": "Apex Restaurant & Café - Constantine (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/apexindz/videos/menu-apex-restaurant-caf%C3%A9-0540-94-97-65nouvelle-ville-uv07restaurant-apexconstan/890935664847357/",
+     "title": "Menu APEX Restaurant & Café 📞 0540 94 97 65 📍NOUVELLE VILLE UV07 (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4c",
+     "url": "https://www.instagram.com/apex.dz/",
+     "title": "APEX Restaurant & Café (@apex.dz) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -23093,11 +23752,24 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "official",
+     "source_ids": [
+      "w4b"
+     ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4c"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -23105,7 +23777,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: French, Italian, Spanish, Turkish, Grill. Rating text shown on list page — Restaurant Guru: 3 (333). [wave 3]"
+   "notes": "Cuisine/type on list page: French, Italian, Spanish, Turkish, Grill. Rating text shown on list page — Restaurant Guru: 3 (333). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/apexindz/",
+    "instagram": "https://www.instagram.com/apex.dz/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Official pages call it 'APEX Restaurant & Café' (grills, pide, pizza; phone 0540 94 97 65) at Nouvelle Ville UV07 — assumed same as Restaurant Guru's 'APEX Food Hall'; verify name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-khyma-alhdna-llmakwlat-altqlydya",
@@ -23142,15 +23826,21 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/p/%D8%AE%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%AD%D8%B6%D9%86%D8%A9-%D9%84%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D8%AF%D9%8A%D8%A9-%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9-100065565216655/",
+     "title": "خيمة الحضنة للمأكولات التقليدية قسنطينة (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -23170,11 +23860,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -23185,7 +23881,18 @@
    "notes": "Cuisine/type on list page: Traditional food. Rating text shown on list page — Restaurant Guru: 2.6 (54). [wave 3]",
    "name_alt": {
     "ar": "خيمة الحضنة للمأكولات التقليدية"
-   }
+   },
+   "links": {
+    "facebook": "https://www.facebook.com/p/%D8%AE%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%AD%D8%B6%D9%86%D8%A9-%D9%84%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D8%AF%D9%8A%D8%A9-%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9-100065565216655/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Khaimet El Hodna is a multi-city traditional-food brand; this is the Constantine page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mega-pizza-el-khroub",
@@ -23223,15 +23930,21 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/megapizzakhroub/",
+     "title": "La Mega Pizza Khroub (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -23251,11 +23964,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -23263,7 +23982,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza, Fast food. Rating text shown on list page — Restaurant Guru: 4.8 (1242). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza, Fast food. Rating text shown on list page — Restaurant Guru: 4.8 (1242). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/megapizzakhroub/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Branch-specific page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-merguez-special-mrqaz-wla-arwa",
@@ -23343,7 +24073,15 @@
    "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Restaurant Guru: (61). [wave 3]",
    "name_alt": {
     "ar": "مرقاز ولا أروع"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Merguez Spécial مرقاز ولا أروع' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-sinbad-sndbad",
@@ -23421,7 +24159,15 @@
    "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.7 (107). [wave 3]",
    "name_alt": {
     "ar": "سندباد"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Sinbad سندباد' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-911-choco",
@@ -23458,6 +24204,13 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/911choco/",
+     "title": "911 Choco (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -23480,10 +24233,17 @@
       "s1"
      ],
      "note": "area as given on the list page"
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -23493,7 +24253,18 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: desserts. Rating text shown on list page — Restaurant Guru: 3.2 (19). [wave 3]"
+   "notes": "Cuisine/type on list page: desserts. Rating text shown on list page — Restaurant Guru: 3.2 (19). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/911choco/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Unique name; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-grillades-chez-djalel",
@@ -23570,7 +24341,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Restaurant Guru: 2.9 (39). [wave 3]"
+   "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Restaurant Guru: 2.9 (39). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Grillades Chez Djalel' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mqhy-alshay-lzhr",
@@ -23650,7 +24429,15 @@
    "notes": "Cuisine/type on list page: tea house. Rating text shown on list page — Restaurant Guru: 2.7 (23). [wave 3]",
    "name_alt": {
     "ar": "مقهي الشاي لزهر"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'مقهي الشاي لزهر' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-suryana",
@@ -23685,6 +24472,13 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/Suryana.dz/",
+     "title": "Suryana food (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -23713,10 +24507,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -23725,7 +24526,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 2.6 (28). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 2.6 (28). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/Suryana.dz/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Algerian page; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-chapati-tunisienne-el-khroub",
@@ -23763,6 +24575,13 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/people/Chapati-Tunisien-constantine/100049460153534/",
+     "title": "Chapati Tunisien constantine (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -23791,10 +24610,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -23803,7 +24629,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: tunisian fast food. Rating text shown on list page — Restaurant Guru: (30). [wave 3]"
+   "notes": "Cuisine/type on list page: tunisian fast food. Rating text shown on list page — Restaurant Guru: (30). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/people/Chapati-Tunisien-constantine/100049460153534/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Constantine page; El Khroub branch not named.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-digga-pizza",
@@ -23840,6 +24677,13 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/p/Digga-Pizza-100064010142035/",
+     "title": "Digga Pizza (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -23868,10 +24712,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -23880,7 +24731,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (73). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (73). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/p/Digga-Pizza-100064010142035/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Unique name; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-numidie-coffee-nwmydya",
@@ -23915,15 +24777,21 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/p/Numidia-Elkhroub-100087581204375/",
+     "title": "Numidia Elkhroub (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -23943,11 +24811,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -23958,7 +24832,18 @@
    "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (12). [wave 3]",
    "name_alt": {
     "ar": "نوميديا"
-   }
+   },
+   "links": {
+    "facebook": "https://www.facebook.com/p/Numidia-Elkhroub-100087581204375/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Spelling Numidia/Numidie; El Khroub in page name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-burger-5-star",
@@ -23995,6 +24880,20 @@
      "title": "Restaurant Guru — Restaurantes en El Khroub (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/burger5star/",
+     "title": "Burger 5 Star (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/burger5star/",
+     "title": "Burger 5 Star (@burger5star) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -24023,10 +24922,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -24035,7 +24942,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: (33). [wave 3]"
+   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: (33). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/burger5star/",
+    "instagram": "https://www.instagram.com/burger5star/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "City not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-venisia-coffee",
@@ -24110,7 +25029,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (5). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (5). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Venisia Coffee' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-yanni",
@@ -24185,7 +25112,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: 2.5 (10). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: 2.5 (10). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Café Yanni' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-l-etoile",
@@ -24255,7 +25190,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (8). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (8). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Café L'Étoile' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-forza",
@@ -24325,7 +25268,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (8). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (8). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Café Forza' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-pizza-house-el-khroub",
@@ -24397,7 +25348,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.9 (33). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.9 (33). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Pizza House El Khroub' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-napoli-pizza",
@@ -24474,7 +25433,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.1 (25). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizza. Rating text shown on list page — Restaurant Guru: 2.1 (25). [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Napoli Pizza' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-qaadat-zman-lil-makoulat-wal-halawiyat-taqlidiya",
@@ -24853,7 +25820,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien, 4.0/5. [wave 3]"
+   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien, 4.0/5. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'La Boule de Neige' + Centre-ville/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-pizzeria-le-chapiteau",
@@ -24956,6 +25931,20 @@
      "title": "Winrouh — Restaurants pas cher à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/django.box/",
+     "title": "DJANGO ® (@django.box) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.facebook.com/p/Django-box-61554620360447/",
+     "title": "Django box (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -24984,10 +25973,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -24996,7 +25993,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Winrouh: Bien, 3.8/5 (5 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Winrouh: Bien, 3.8/5 (5 avis). [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/django.box/",
+    "facebook": "https://www.facebook.com/p/Django-box-61554620360447/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "City not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-drunch",
@@ -25144,7 +26153,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Mr Iskandarani' + El Khroub/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-la-suite-hookah",
@@ -25258,16 +26275,29 @@
      "title": "Winrouh — Restaurants à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/pointvirguleconstantine/",
+     "title": "Point Virgule (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/pointvirguleconstantine/",
+     "title": "Point Virgule (@pointvirguleconstantine) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1",
-      "s2"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -25289,11 +26319,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -25301,7 +26338,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: patisserie, bakery. Rating text shown on list page — Winrouh: Bien, 4.8/5 (5 avis); Winrouh: 4.8 (5 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: patisserie, bakery. Rating text shown on list page — Winrouh: Bien, 4.8/5 (5 avis); Winrouh: 4.8 (5 avis). [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/pointvirguleconstantine/",
+    "instagram": "https://www.instagram.com/pointvirguleconstantine/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-les-raffineuses",
@@ -25467,7 +26516,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Winrouh: Bien, 4.2/5; Winrouh: Bien 4.2/5. [wave 3]"
+   "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Winrouh: Bien, 4.2/5; Winrouh: Bien 4.2/5. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Magic Machawi Grillades' + Kantouli/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-le-grand-bleu-ali-mendjeli",
@@ -25504,6 +26561,13 @@
      "title": "Winrouh — Restaurants pas cher à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/restaurantlegrandbleudz/",
+     "title": "Restaurant le grand bleu (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -25532,10 +26596,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -25544,7 +26615,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Winrouh: Bien, 4.1/5. [wave 3]"
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Winrouh: Bien, 4.1/5. [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/restaurantlegrandbleudz/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "'dz' page; Ali Mendjeli not stated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-l-ange-de-cuisine",
@@ -25657,16 +26739,29 @@
      "title": "Winrouh — Restaurants familiaux à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/villafreres.restaurant/",
+     "title": "Villa Frères Restaurant (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/villafreres.restaurant/",
+     "title": "Villa Frères Restaurant (@villafreres.restaurant) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1",
-      "s2"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -25688,11 +26783,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -25700,7 +26802,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: traditional algerian. Rating text shown on list page — Winrouh: Bien, 3.7/5; Winrouh: Bien 3.7/5. [wave 3]"
+   "notes": "Cuisine/type on list page: traditional algerian. Rating text shown on list page — Winrouh: Bien, 3.7/5; Winrouh: Bien 3.7/5. [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/villafreres.restaurant/",
+    "instagram": "https://www.instagram.com/villafreres.restaurant/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Distinctive name; found with Aïn Smara query.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-pizzeria-la-mega",
@@ -26010,6 +27124,20 @@
      "title": "Winrouh — Restaurants pas cher à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/lacresta.food.drink/",
+     "title": "lacrestafood_drink (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/lacresta_fooddrink_/",
+     "title": "La cresta (@lacresta_fooddrink_) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -26038,10 +27166,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -26050,7 +27186,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/lacresta.food.drink/",
+    "instagram": "https://www.instagram.com/lacresta_fooddrink_/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Surfaced in El Khroub query; city not in title.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-2nice-foody",
@@ -26085,15 +27233,21 @@
      "title": "Winrouh — Restaurants pas cher à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/2nice_foody/",
+     "title": "2Nice foody Nouvelle Ville (@2nice_foody) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -26113,11 +27267,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -26125,7 +27285,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/2nice_foody/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Nouvelle Ville = Ali Mendjeli.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-oasis-food-s",
@@ -26200,7 +27371,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Searched 'Oasis Food's' + Ali Mendjeli/constantine (FR/AR) on Facebook/Instagram and Wanderlog; no matching official account, second directory or map page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-la-caleche-plus",
@@ -26237,15 +27416,21 @@
      "title": "Winrouh — Restaurants pas cher à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/lacalecheplus/",
+     "title": "La Caléche Plus (@lacalecheplus) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -26265,11 +27450,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -26277,7 +27468,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: café, desserts. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: café, desserts. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/lacalecheplus/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Found with Ali Mendjeli query.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-sel-et-poivre",
@@ -26315,15 +27517,29 @@
      "title": "Winrouh — Restaurants pas cher à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/61557482365675/",
+     "title": "sel & poivre restaurant (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/sel.et.poivre.restaurant/",
+     "title": "Sel et poivre restaurant (@sel.et.poivre.restaurant) (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a",
+      "w4b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -26343,11 +27559,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -26355,7 +27578,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: traditional algerian. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: traditional algerian. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/61557482365675/",
+    "instagram": "https://www.instagram.com/sel.et.poivre.restaurant/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Surfaced in El Khroub searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-aversa",
@@ -26390,15 +27625,21 @@
      "title": "Winrouh — Restaurants pas cher à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.instagram.com/aversa.restaurant/",
+     "title": "Aversa Restaurant - Constantine (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w4a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -26418,11 +27659,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -26430,7 +27677,18 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: international. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: international. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "links": {
+    "instagram": "https://www.instagram.com/aversa.restaurant/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-le-vieux-rocher",
@@ -26603,6 +27861,20 @@
      "title": "Winrouh — Restaurants familiaux à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/piscinerestaurantsalledesfete/",
+     "title": "Restaurant et Piscine Boulefkhad (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://www.instagram.com/rest_aurantetpiscineboulefkhad/",
+     "title": "RestaurantetPiscineBoulefkhad (search result title)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -26631,10 +27903,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a",
+      "w4b"
+     ],
+     "note": "account matched by name only; city/branch not stated in title"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -26643,7 +27923,19 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Winrouh: Bien 3.8/5. [wave 3]"
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Winrouh: Bien 3.8/5. [wave 3]",
+   "links": {
+    "facebook": "https://www.facebook.com/piscinerestaurantsalledesfete/",
+    "instagram": "https://www.instagram.com/rest_aurantetpiscineboulefkhad/"
+   },
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Page describes restaurant + pool + party hall — if same venue, a family/celebration destination worth verifying. A separate 'Boulefkhad-Skikda Hôtel' exists.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-amalfi-coffee-brunch",
@@ -27557,6 +28849,361 @@
     ]
    },
    "notes": "[wave 3]"
+  },
+  {
+   "id": "dz-constantine-speleo-club-constantine",
+   "name": "Spéléo Club Constantine (SCC)",
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "caving",
+    "hiking_club",
+    "night_hike"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Constantine caving and mountain club that posts its outings, including night hikes and traverses such as Djebel Cheikh Zouaoui, and was planning its 2026 season.",
+   "atmosphere": [
+    "adventurous",
+    "community"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "students",
+    "groups"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "links": {
+    "website": "https://scc25.com/",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://scc25.com/",
+     "title": "Spéléo Club Constantine – official site",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://scc25.com/premiers-pas-vers-la-saison-2026/",
+     "title": "SCC: Premiers pas vers la saison 2026",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://scc25.com/randonnee-nocturne/",
+     "title": "SCC: Randonnée nocturne",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "membership/joining terms",
+     "fees"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-constantine-club-aventure-tourisme-constantine",
+   "name": "Club Aventure Tourisme (CAV) Constantine",
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "hiking_club",
+    "excursions"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Constantine adventure-tourism club organising outings, with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/ClubAventureConstantine/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/ClubAventureConstantine/",
+     "title": "Club Aventure Tourisme CAV Constantine – Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "activities",
+     "whether active"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-constantine-restaurant-piscine-boulefkhad",
+   "name": "Restaurant-piscine Boulefkhad",
+   "name_alt": {
+    "fr": "Restaurant et Piscine Boulefkhad"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Aïn Smara (zone industrielle)",
+   "address": "Zone Industrielle Aïn Smara, Constantine 25000 (plus code 7GPC+M45)",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "celebration_venue",
+    "pool"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pool restaurant with a party hall in Aïn Smara that hosts family celebrations and gala nights, such as a 2027 New Year's dinner with singers, violin and DJ.",
+   "atmosphere": [
+    "festive",
+    "family celebrations"
+   ],
+   "music_entertainment": "Gala nights with singers, violin and DJ (New Year's Eve 2027)",
+   "suitable_for": [
+    "families",
+    "groups",
+    "birthdays",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": 8500,
+    "max_dzd": 10000,
+    "note": "New Year's Eve 2027 dinner: 8,500 DZD, VIP 10,000 DZD"
+   },
+   "hours": {
+    "text": "Sun–Thu 11:00–22:00; Sat 09:00–22:00; Fri 13:00–23:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": "Party hall and private-space rental (weddings, circumcisions, year-end events); phone 0560 12 12 27",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "live_music": true,
+    "dj": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://hotel-hocine.com/restaurant-boulefkhad/",
+     "title": "Restaurant Boulefkhad (Groupe Boulefkhad / Hôtel Hocine site)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://ticketster.net/events/reveillon-2027-une-soiree-dexception-a-constantine/",
+     "title": "New Year's Eve 2027 at Restaurant-piscine Boulfkad, Constantine (Ticketster)",
+     "type": "event_organiser",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.dzadvisor.com/listing/piscine-restaurant-boulefkhad-82504",
+     "title": "Piscine Restaurant Boulefkhad (DZAdvisor)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "event price only"
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "reservations": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "regular menu prices",
+     "pool season and fees",
+     "coordinates"
+    ]
+   },
+   "notes": "[wave 4, night stream] [wave 4]"
   }
  ],
  "waves": [
@@ -27573,6 +29220,11 @@
    "wave": 3,
    "generated": "2026-12-31",
    "added": 160
+  },
+  {
+   "wave": 4,
+   "generated": "2026-12-31",
+   "added": 3
   }
  ]
 }

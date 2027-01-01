@@ -1,0 +1,333 @@
+{
+ "city": "boumerdes",
+ "city_name": "Boumerdès",
+ "wilaya": "Boumerdès",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "researcher_notes": "Wave 4 night stream: new evening and celebration venues (lounges, clubs, rooftops, beach clubs, live music, late cafés) found via French/Arabic/English web search, directories and publications. Instagram/Facebook pages could not be opened (robots), so accounts are cited from search listings only.",
+ "records": [
+  {
+   "id": "dz-boumerdes-place-el-madour",
+   "name": "Place El Madour",
+   "record_type": "district",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Centre-ville",
+   "address": "Place El Madour, Boumerdès",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "cafe",
+    "tea_room",
+    "restaurant"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Boumerdès' central square of cafés, restaurants, ice-cream and tea salons, busiest from about 21:00 in summer with food served until 02:00.",
+   "atmosphere": [
+    "lively",
+    "family",
+    "summer nights"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Busiest from about 21:00; food until about 02:00 in summer (press report, July 2025)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "late_food": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.horizons.dz/2025/07/horizons-dz-sciete-boumerdes-by-night-quand-la-ville-sillumine-sous-les-etoiles/",
+     "title": "Boumerdès by night, quand la ville s'illumine sous les étoiles (Horizons, 11 July 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "names of the best cafés on the square"
+    ]
+   },
+   "notes": " [wave 4, night stream]"
+  },
+  {
+   "id": "dz-boumerdes-jardin-de-la-victoire",
+   "name": "Jardin de la Victoire",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Cité des 800 Logements (Boumerdès–Corso border)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Ten-hectare sea-view garden on the Boumerdès–Corso border where families stay late into summer nights.",
+   "atmosphere": [
+    "family",
+    "sea view",
+    "open-air"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "couples"
+   ],
+   "time_of_day": [
+    "sunset",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "view": true,
+    "sea": true,
+    "kids": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.horizons.dz/2025/07/horizons-dz-sciete-boumerdes-by-night-quand-la-ville-sillumine-sous-les-etoiles/",
+     "title": "Boumerdès by night (Horizons, 11 July 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": " [wave 4, night stream]"
+  },
+  {
+   "id": "dz-boumerdes-jardin-de-l-independance",
+   "name": "Jardin de l'Indépendance",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Seafront, next to the Maison de la Culture Rachid Mimouni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Seafront garden beside the Maison de la Culture, opened in summer 2024 with children's play areas and busy with families every evening.",
+   "atmosphere": [
+    "family",
+    "sea-facing"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "sea": true,
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.horizons.dz/2025/07/horizons-dz-sciete-boumerdes-by-night-quand-la-ville-sillumine-sous-les-etoiles/",
+     "title": "Boumerdès by night (Horizons, 11 July 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": " [wave 4, night stream]"
+  }
+ ]
+}

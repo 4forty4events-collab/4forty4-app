@@ -25,8 +25,6 @@
    "start_time": "08:00",
    "best_days": null,
    "season": [
-    "spring",
-    "autumn",
     "summer"
    ],
    "duration_minutes": 480,
@@ -93,8 +91,14 @@
     "travel minutes are researcher estimates"
    ],
    "memorable_because": "Barbary macaques on the trail and a lighthouse 220 m above the sea",
-   "weather_note": "In summer start at dawn; carry water and good shoes (Algérie360).",
-   "alternatives_note": "Skip the fort climb for families and start at Pic des Singes."
+   "weather_note": "In summer start at dawn; carry water and good shoes (Algérie360). Limited to summer because Les Aiguades cove operates in summer only.",
+   "alternatives_note": "Skip the fort climb for families and start at Pic des Singes.",
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-bejaia-old-town-heritage-walk",
@@ -187,7 +191,15 @@
     "casbah access",
     "travel minutes are researcher estimates"
    ],
-   "memorable_because": "From a 12th-century citadel to the 'balcony of Béjaïa' at sunset"
+   "memorable_because": "From a 12th-century citadel to the 'balcony of Béjaïa' at sunset",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Bordj Moussa Museum: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-gueydon-sunset-seafront",
@@ -253,7 +265,18 @@
     "named restaurants on the promenade",
     "walking route and time",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 2 Promenade Léonardo Fibonacci: low confidence"
+    ],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 2 Promenade Léonardo Fibonacci: no position"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-east-coast-paragliding-beach",
@@ -276,9 +299,7 @@
    "start_time": "09:00",
    "best_days": null,
    "season": [
-    "summer",
-    "spring",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 540,
    "stops": [
@@ -344,7 +365,16 @@
     "drive times",
     "travel minutes are researcher estimates"
    ],
-   "weather_note": "Paragliding depends on wind; the Cap d'Aokas walk is the fallback."
+   "weather_note": "Paragliding depends on wind; the Cap d'Aokas walk is the fallback. Limited to summer because Cap d'Aokas (paragliding take-off and lookout), Aokas seafront (la Croisette), Tichy beaches, Hotel Les Hammadites operates in summer only.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Cap d'Aokas (paragliding take-off and lookout): hours not published",
+     "stop 4 Hotel Les Hammadites: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-kefrida-kherrata-road-trip",
@@ -366,7 +396,6 @@
    "start_time": "09:30",
    "best_days": null,
    "season": [
-    "spring",
     "summer"
    ],
    "duration_minutes": 360,
@@ -408,7 +437,15 @@
     "safe stopping points in the gorge",
     "travel minutes are researcher estimates"
    ],
-   "weather_note": "Falls are strongest after the rainy season (Routard)."
+   "weather_note": "Falls are strongest after the rainy season (Routard). Limited to summer because Kefrida waterfalls operates in summer only.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Kherrata gorges: no position"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-cap-carbon-sunset-phare-dinner",
@@ -493,7 +530,15 @@
     "Le Phare prices",
     "road access to Cap Carbon after dark"
    ],
-   "weather_note": "Skip on windy or misty evenings when the cape is clouded."
+   "weather_note": "Skip on windy or misty evenings when the cape is clouded.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-old-town-gueydon-traditional-dinner",
@@ -575,7 +620,16 @@
    "needs_verification": [
     "La Citadelle opening hours and prices",
     "walking times (researcher estimates)"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 3 Restaurant La Citadelle: no position"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-birthday-fun-park-burgers-desserts",
@@ -658,7 +712,15 @@
     "amusement park hours and ride prices",
     "House Of Burgers group booking"
    ],
-   "alternatives_note": "On Friday start after 17:00 because House Of Burgers opens late."
+   "alternatives_note": "On Friday start after 17:00 because House Of Burgers opens late.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Parc de Loisirs (amusement park): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-tichy-beach-seafood-aokas-evening",
@@ -740,7 +802,13 @@
    "needs_verification": [
     "summer traffic times",
     "Aokas promenade evening activity"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-bejaia-old-town-heritage-kabyle-lunch",
@@ -845,7 +913,18 @@
     "Bordj Moussa opening hours and fee",
     "Sidi Soufi visiting rules",
     "Atbaq hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Sidi Soufi Mosque: no position",
+     "stop 2 Bordj Moussa Museum: hours not published",
+     "stop 3 Restaurant Atbaq: no position",
+     "stop 3 Restaurant Atbaq: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-west-coast-kayak-boulimat-tighremt",
@@ -925,7 +1004,18 @@
     "whether boat price is per boat or per person",
     "Tighremt access road"
    ],
-   "weather_note": "Cancel water activities in onshore wind or swell."
+   "weather_note": "Cancel water activities in onshore wind or swell.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Tala Ilef port: boat trips, kayak and jet-ski: no position",
+     "stop 1 Tala Ilef port: boat trips, kayak and jet-ski: hours not published",
+     "stop 2 Boulimat beach: no position",
+     "stop 3 Tighremt beach: no position"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-family-hammadites-fish-lunch-aokas-lookout",
@@ -1005,7 +1095,17 @@
    "needs_verification": [
     "Sirène Bleu hours and hygiene",
     "paragliding activity days at Cap d'Aokas"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Hotel Les Hammadites: hours not published",
+     "stop 2 Restaurant Sirène Bleu: hours not published",
+     "stop 3 Cap d'Aokas (paragliding take-off and lookout): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-soummam-valley-heritage-day",
@@ -1029,8 +1129,6 @@
    "start_time": "08:30",
    "best_days": null,
    "season": [
-    "spring",
-    "autumn",
     "summer"
    ],
    "duration_minutes": 365,
@@ -1095,7 +1193,16 @@
     "Ifri museum hours",
     "Tiklat site access",
     "coordinates for Toudja, Tiklat and Ifri are estimates"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 4 Ifri Ouzellaguen – Soummam Congress museum and memorial: hours not published"
+    ]
+   },
+   "weather_note": "Limited to summer because Toudja springs and Roman aqueduct operates in summer only."
   }
  ]
 }

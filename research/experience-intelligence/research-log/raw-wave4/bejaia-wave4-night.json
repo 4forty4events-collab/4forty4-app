@@ -1,0 +1,138 @@
+{
+ "city": "bejaia",
+ "city_name": "Béjaïa",
+ "wilaya": "Béjaïa",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "researcher_notes": "Wave 4 night stream: new evening and celebration venues (lounges, clubs, rooftops, beach clubs, live music, late cafés) found via French/Arabic/English web search, directories and publications. Instagram/Facebook pages could not be opened (robots), so accounts are cited from search listings only.",
+ "records": [
+  {
+   "id": "dz-bejaia-beau-rivage-night-club",
+   "name": "Beau-Rivage Night Club",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa (Hôtel Beau Rivage)",
+   "address": "Hôtel Beau Rivage, Béjaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "hotel"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Béjaïa's hotel nightclub at the Beau Rivage, with its own official Facebook pages and a steady stream of club-night clips on TikTok.",
+   "atmosphere": [
+    "club"
+   ],
+   "music_entertainment": "DJ club nights (social posts)",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Beau-Rivage-Night-Club-B%C3%A9ja%C3%AFa-Officiel-100063464336991/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Beau-Rivage-Night-Club-B%C3%A9ja%C3%AFa-Officiel-100063464336991/",
+     "title": "Beau-Rivage Night Club Béjaïa Officiel (Facebook, seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/massidjm06/",
+     "title": "Beau-Rivage Night-Club Béjaïa (second Facebook page, seen in search results)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://casbahtrips.com/en/hotels/hotel-beau-rivage-bejaia",
+     "title": "Hotel Beau Rivage in Béjaïa (Casbah Trips)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.tiktok.com/discover/night-club-bejaia-beau-rivage",
+     "title": "Night Club Béjaïa Beau Rivage (TikTok topic page)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "music_entertainment": {
+     "status": "inference",
+     "source_ids": [
+      "s4"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hotel street address",
+     "nights and hours",
+     "entry price",
+     "alcohol",
+     "dress code",
+     "coordinates"
+    ]
+   },
+   "notes": "Two official-looking Facebook pages; content not readable. Hotel existence from a travel directory. [wave 4, night stream]"
+  }
+ ]
+}

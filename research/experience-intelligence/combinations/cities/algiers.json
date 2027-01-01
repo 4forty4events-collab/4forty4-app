@@ -84,7 +84,15 @@
     "cable car operating hours",
     "basilica esplanade access at sunset",
     "OLYA opening hours and prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-algiers-friends-night-bois-des-arcades",
@@ -166,7 +174,17 @@
     "Pacha Club current operation",
     "Cosmopolitain party nights",
     "PianoPiano Lounge floor reopening"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 1 PianoPiano.dz: arrives 20:00 before opening"
+    ],
+    "unknown": [
+     "stop 2 Cosmopolitain: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-birthday-le-101",
@@ -241,7 +259,13 @@
    "needs_verification": [
     "cake/birthday arrangements",
     "prices"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-algiers-first-day-casbah-bab-el-oued",
@@ -354,7 +378,15 @@
    "needs_verification": [
     "Bastion 23 and Dar Mustapha Pacha hours and fees",
     "Ketchaoua visiting times for non-worshippers"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Dar Mustapha Pacha (Museum of Miniature, Illumination and Calligraphy): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-family-hamma-memorial-sablettes",
@@ -447,7 +479,13 @@
    "needs_verification": [
     "Jardin d'Essai hours and fee",
     "cable car service"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-algiers-rainy-date-hamma",
@@ -526,7 +564,16 @@
    "needs_verification": [
     "museum hours",
     "El Mordjane dinner hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Musée National des Beaux-Arts d'Alger: hours not published",
+     "stop 3 El Mordjane (Sofitel Algiers Hamma Garden): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-luxury-evening-club-des-pins",
@@ -601,7 +648,13 @@
    "needs_verification": [
     "access for non-guests",
     "prices"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-algiers-budget-evening-centre",
@@ -679,7 +732,15 @@
    "confidence": "medium",
    "needs_verification": [
     "Le Audin hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-algiers-sunset-memorial-boustane-arcades",
@@ -764,7 +825,15 @@
     "Les Arcades Sixteen 16 opening nights",
     "Al Boustane prices",
     "memorial esplanade access after dark"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-algiers-romantic-villa-abdeltif-hamma-ciel-kouba",
@@ -846,7 +915,15 @@
     "Villa Abd-el-Tif opening hours",
     "garden closing time",
     "Le Ciel d’Alger prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Villa Abd-el-Tif: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-birthday-teri-park-taj-mahal-tmv",
@@ -931,7 +1008,17 @@
     "Teri Park hours and card prices",
     "TMV screening times",
     "restaurant booking for groups"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Teri Park: hours not published",
+     "stop 2 Taj Mahal Chéraga: hours not published",
+     "stop 3 TMV Cinemas Garden City: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-friends-arabesque-lamiral",
@@ -1002,7 +1089,16 @@
    "needs_verification": [
     "L’Amiral opening nights, entry fee and dress code",
     "Arabesque hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Arabesque (مطعم ارابيسك): hours not published",
+     "stop 2 L'Amiral Night Club (Hilton Alger): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-casbah-museum-sapori-bounetta",
@@ -1093,7 +1189,15 @@
    "needs_verification": [
     "museum opening days",
     "Sapori prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 National Museum of Arts and Popular Traditions: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-west-coast-madrague-cercle-frenchy",
@@ -1176,7 +1280,15 @@
     "Cercle Nautique hours",
     "Frenchy closing time",
     "parking at the port"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-algiers-family-djamaa-wheel-sablettes",
@@ -1263,7 +1375,16 @@
    "needs_verification": [
     "Grande Roue opening hours and ticket price",
     "Djamaa El Djazaïr visiting hours for non-worshippers"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 La Grande Roue d'Alger: hours not published",
+     "stop 4 Gofrino: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-hydra-specialty-coffee-crawl",
@@ -1345,7 +1466,17 @@
    "needs_verification": [
     "opening hours of all three",
     "exact distance between El Hyl and Qahwa"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 El Hyl Coffee: hours not published",
+     "stop 2 QAHWA: hours not published",
+     "stop 3 Tomo Coffee, Brunch & Bakery: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-centre-mama-milkbar-tantonville",
@@ -1430,7 +1561,17 @@
    "needs_verification": [
     "MAMA opening hours and current exhibition",
     "café hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Museum of Modern Art of Algiers (MAMA): hours not published",
+     "stop 2 Milk Bar: hours not published",
+     "stop 3 Tantonville's Café: hours not published"
+    ]
+   }
   }
  ]
 }

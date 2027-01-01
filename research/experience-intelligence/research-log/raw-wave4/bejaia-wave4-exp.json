@@ -1,0 +1,276 @@
+{
+ "city": "bejaia",
+ "city_name": "Béjaïa",
+ "wilaya": "Béjaïa",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "stream": "exp",
+ "researcher_notes": "Wave 4 experience-led stream: operators and experience places not in the city file at time of writing. Sources are mostly official sites/social pages or directory listings found by French/Arabic/English web search; prices only where published.",
+ "records": [
+  {
+   "id": "dz-bejaia-jet7-sensation",
+   "name": "JET7 Sensation",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Boulimat",
+   "address": "Plage de Boulimat, Piste 1, Béjaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "jet_ski",
+    "flyboard",
+    "boat_trip"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Boulimat beach water-sports base: jet-ski with or without licence, flyboard, towed rings and boat trips to Cap Carbon, Les Aiguades and the sea caves.",
+   "atmosphere": [
+    "adrenaline",
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "teenagers",
+    "groups"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": 2000,
+    "max_dzd": 25000,
+    "note": "Jet-ski from 20,000 DA; boat trip 25,000 DA; flyboard from 15,000 DA; kids e-jet-ski 2,000 DA; towed ring 2,000 DA/person (official site)."
+   },
+   "hours": {
+    "text": "June–September, daily 09:00–19:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": null
+   },
+   "reservations": "Phone/WhatsApp +213 781 22 26 68.",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "view": true
+   },
+   "links": {
+    "website": "https://jet7sensation.com/",
+    "instagram": "https://www.instagram.com/jet7sensation/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://jet7sensation.com/",
+     "title": "JET7 Sensation – official site",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://jet7sensation.com/contact/",
+     "title": "JET7 Sensation – Contact & Réservation",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "address": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "second independent source"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp)."
+  },
+  {
+   "id": "dz-bejaia-hemla-parapente-melbou",
+   "name": "Hèmla.dz – Parapente Algérie (Melbou)",
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Melbou beach",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "paragliding"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Tandem paragliding flights landing on Melbou beach, east of Béjaïa, booked by phone or WhatsApp.",
+   "atmosphere": [
+    "adrenaline",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": 6000,
+    "max_dzd": null,
+    "note": "6,000 DA per flight (Miqat Mag, Jun 2025)."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Phone/WhatsApp 0549 10 49 57.",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "view": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/hemladz/",
+    "facebook": null,
+    "tiktok": "https://www.tiktok.com/@hemla.dz",
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://miqatmag.com/ete-algerie-bonsplans-samuser/",
+     "title": "Miqat Mag: Respirer l'Algérie, les activités pour un été qui bouge (30 Jun 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/hemladz/",
+     "title": "Hèmla.Dz – Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.tiktok.com/@hemla.dz/video/7396087719698402566",
+     "title": "Hèmla.dz TikTok: parapente Melbou plage Béjaïa, booking 0549 10 49 57",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://tahwissa.app/en/activity/bejaia/parapente-algerie-t10172",
+     "title": "Tahwissa: Parapente Algerie in Béjaïa",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "reservations": {
+     "status": "official",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "take-off site name",
+     "season dates"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp)."
+  }
+ ]
+}

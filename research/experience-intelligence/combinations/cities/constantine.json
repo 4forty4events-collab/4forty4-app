@@ -114,7 +114,13 @@
    "needs_verification": [
     "palace opening hours",
     "Mellah Slimane lift operation"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-constantine-sunset-dinner-lounge",
@@ -200,7 +206,15 @@
    "confidence": "high",
    "needs_verification": [
     "reservation at Jannah"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-constantine-museum-lunch-mosque",
@@ -286,7 +300,17 @@
    "needs_verification": [
     "museum hours",
     "mosque visitor hours"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 2 Qasar Restaurant: slot runs past closing"
+    ],
+    "unknown": [
+     "stop 1 Cirta National Museum: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-constantine-old-town-flavours",
@@ -381,7 +405,16 @@
    "needs_verification": [
     "Igherssan lunch hours",
     "Djawziyat address"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Djawziyat Constantine: hours not published",
+     "stop 4 Restaurant Igherssan: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-constantine-tiddis-half-day",
@@ -447,7 +480,13 @@
    "needs_verification": [
     "site opening hours",
     "cable car hours and fare"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-constantine-centre-evening-novotel",
@@ -527,7 +566,16 @@
    "needs_verification": [
     "Massinissa dinner hours",
     "bar closing time"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Massinissa Restaurant (Novotel Constantine): hours not published",
+     "stop 3 Le Gourmet Bar (Novotel Constantine): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-sunset-karaoke-nightcap",
@@ -616,7 +664,15 @@
     "which nights TakeOff runs karaoke or live music",
     "TakeOff Friday opening"
    ],
-   "weather_note": "The monument is exposed to wind; in winter sunset is around 17:30."
+   "weather_note": "The monument is exposed to wind; in winter sunset is around 17:30.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-kantara-bridges-dinner",
@@ -703,7 +759,15 @@
     "walking route between garden and bridge",
     "booking at Siniet El Bey"
    ],
-   "weather_note": "Bridge is windy; skip in heavy rain or strong wind."
+   "weather_note": "Bridge is windy; skip in heavy rain or strong wind.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-birthday-snober-tinbox",
@@ -795,7 +859,15 @@
     "La Calèche address",
     "Snober Land winter hours",
     "ride prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 La Calèche café restaurant pâtisserie: no position"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-friends-magic-house-touareg",
@@ -858,7 +930,15 @@
    "confidence": "medium",
    "needs_verification": [
     "Magic House evening hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Magic House: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-museum-mosque-medina-lunch",
@@ -961,7 +1041,16 @@
    "needs_verification": [
     "museum opening hours",
     "visitor access at Sidi Lakhdar Mosque"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Cirta National Museum: hours not published",
+     "stop 3 Restaurant Igherssan: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-family-waterpark-mall",
@@ -1039,7 +1128,16 @@
    "needs_verification": [
     "Amira Land season dates and ticket prices",
     "Delices lunch hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Restaurant Delices: hours not published",
+     "stop 3 Ritaj Mall: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-mila-day-trip",
@@ -1120,7 +1218,16 @@
     "public viewpoint at Beni Haroun",
     "Nabeul dinner hours"
    ],
-   "alternatives_note": "Tiddis ruins (dz-constantine-tiddis) make a shorter half-day alternative."
+   "alternatives_note": "Tiddis ruins (dz-constantine-tiddis) make a shorter half-day alternative.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Beni Haroun Dam and Lake: no position",
+     "stop 3 Restaurant Nabeul Tunisien: hours not published"
+    ]
+   }
   }
  ]
 }

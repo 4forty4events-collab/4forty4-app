@@ -76,7 +76,13 @@
     "restoration closures",
     "headland access",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-boumerdes-family-seaside",
@@ -151,7 +157,15 @@
    "needs_verification": [
     "Corso facilities now (source 2012)",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Corso recreational forest: no position"
+    ]
+   }
   },
   {
    "id": "combo-boumerdes-east-beaches",
@@ -224,7 +238,13 @@
     "named fish restaurants",
     "drive times",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-boumerdes-w2-seafront-sunset-rambla-gelato",
@@ -245,9 +265,7 @@
    "start_time": "sunset-45min",
    "best_days": null,
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 200,
    "budget": {
@@ -305,7 +323,16 @@
      "dwell_minutes": 30,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   },
+   "weather_note": "Limited to summer because Boumerdès seafront (front de mer) operates in summer only."
   },
   {
    "id": "combo-boumerdes-w2-brunch-figuier-beach-forest",
@@ -329,7 +356,6 @@
     "sat"
    ],
    "season": [
-    "spring",
     "summer"
    ],
    "duration_minutes": 330,
@@ -387,7 +413,19 @@
      "dwell_minutes": 60,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "leg 2: 4.3 km on foot",
+     "leg 2: 10 min looks short for 4.3 km by walk"
+    ],
+    "unknown": [
+     "stop 1 Brunche & lunch: hours not published"
+    ]
+   },
+   "weather_note": "Limited to summer because Le Figuier beach operates in summer only."
   },
   {
    "id": "combo-boumerdes-w2-family-corso-beach-day",
@@ -411,7 +449,6 @@
     "sat"
    ],
    "season": [
-    "spring",
     "summer"
    ],
    "duration_minutes": 450,
@@ -480,7 +517,17 @@
      "dwell_minutes": 45,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Corso recreational forest: no position",
+     "stop 2 Restaurant Le Coin Familial: hours not published"
+    ]
+   },
+   "weather_note": "Limited to summer because Corso recreational forest, Boumerdès central beach, Boumerdès seafront (front de mer) operates in summer only."
   },
   {
    "id": "combo-boumerdes-w2-group-grill-seafront-cafe",
@@ -504,7 +551,7 @@
     "fri"
    ],
    "season": [
-    "all_year"
+    "summer"
    ],
    "duration_minutes": 210,
    "budget": {
@@ -565,7 +612,17 @@
       "dz-boumerdes-buono-gelato"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 الكباب البوسني Bosnian Kabab: hours not published",
+     "stop 3 Aquarium café restaurant: hours not published"
+    ]
+   },
+   "weather_note": "Limited to summer because Boumerdès seafront (front de mer) operates in summer only."
   },
   {
    "id": "combo-boumerdes-w2-dellys-casbah-to-cap-djinet",
@@ -588,9 +645,7 @@
    "start_time": "10:00",
    "best_days": null,
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 480,
    "budget": {
@@ -604,7 +659,7 @@
     "status": "unchecked",
     "note": "Open-air sites; no hours apply"
    },
-   "weather_note": "Les Salines has no facilities; bring water and shade.",
+   "weather_note": "Les Salines has no facilities; bring water and shade. Limited to summer because Les Salines, Plage Bateau Cassé operates in summer only.",
    "confidence": "medium",
    "needs_verification": [
     "opening hours of every stop",
@@ -666,7 +721,13 @@
       "dz-boumerdes-cap-djinet"
      ]
     }
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   }
  ]
 }

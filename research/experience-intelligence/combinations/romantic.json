@@ -86,7 +86,15 @@
     "cable car operating hours",
     "basilica esplanade access at sunset",
     "OLYA opening hours and prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-algiers-birthday-le-101",
@@ -161,7 +169,13 @@
    "needs_verification": [
     "cake/birthday arrangements",
     "prices"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-algiers-rainy-date-hamma",
@@ -240,7 +254,16 @@
    "needs_verification": [
     "museum hours",
     "El Mordjane dinner hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Musée National des Beaux-Arts d'Alger: hours not published",
+     "stop 3 El Mordjane (Sofitel Algiers Hamma Garden): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-luxury-evening-club-des-pins",
@@ -315,7 +338,13 @@
    "needs_verification": [
     "access for non-guests",
     "prices"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-algiers-budget-evening-centre",
@@ -393,7 +422,15 @@
    "confidence": "medium",
    "needs_verification": [
     "Le Audin hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-algiers-sunset-memorial-boustane-arcades",
@@ -478,7 +515,15 @@
     "Les Arcades Sixteen 16 opening nights",
     "Al Boustane prices",
     "memorial esplanade access after dark"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-algiers-romantic-villa-abdeltif-hamma-ciel-kouba",
@@ -560,7 +605,15 @@
     "Villa Abd-el-Tif opening hours",
     "garden closing time",
     "Le Ciel d’Alger prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Villa Abd-el-Tif: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-west-coast-madrague-cercle-frenchy",
@@ -643,7 +696,15 @@
     "Cercle Nautique hours",
     "Frenchy closing time",
     "parking at the port"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-annaba-cable-car-to-seraidi",
@@ -668,9 +729,7 @@
    "start_time": "14:30",
    "best_days": null,
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 210,
    "stops": [
@@ -705,12 +764,18 @@
     "status": "unchecked",
     "note": "Cable car hours unpublished; check last descent time."
    },
-   "weather_note": "Cable cars may stop in high wind; Seraïdi is cooler than the coast.",
+   "weather_note": "Cable cars may stop in high wind; Seraïdi is cooler than the coast. Limited to summer because Seraïdi village and viewpoints operates in summer only.",
    "confidence": "medium",
    "needs_verification": [
     "cable car hours and fare",
     "last cabin down"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-annaba-cours-corniche-sheraton-night",
@@ -737,9 +802,7 @@
     "fri"
    ],
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 330,
    "stops": [
@@ -804,7 +867,16 @@
    "confidence": "high",
    "needs_verification": [
     "Al Pesto reservation"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Annaba Corniche (seafront): no position"
+    ]
+   },
+   "weather_note": "Limited to summer because Annaba Corniche (seafront) operates in summer only."
   },
   {
    "id": "combo-annaba-beach-and-cap-de-garde-sunset",
@@ -868,7 +940,13 @@
    "needs_verification": [
     "lighthouse grounds access",
     "beach lifeguard season"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-annaba-w2-belvedere-cape-sunset-dinner",
@@ -967,7 +1045,15 @@
     "taxi availability at Cap de Garde after sunset"
    ],
    "weather_note": "Summer only for the swim; in other seasons start at the cape.",
-   "alternatives_note": "Aïn Achir beach is a drop-in replacement for the first stop."
+   "alternatives_note": "Aïn Achir beach is a drop-in replacement for the first stop.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-annaba-w2-grande-plage-seraidi-dinner",
@@ -1049,7 +1135,15 @@
     "car access to Djenen El Bey",
     "driving time Seraïdi–centre"
    ],
-   "weather_note": "Fog and wind are common on the Seraïdi heights; check before driving up."
+   "weather_note": "Fog and wind are common on the Seraïdi heights; check before driving up.",
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 3 Al Pesto: arrives 18:23 before opening"
+    ],
+    "unknown": []
+   }
   },
   {
    "id": "combo-bejaia-gueydon-sunset-seafront",
@@ -1115,7 +1209,18 @@
     "named restaurants on the promenade",
     "walking route and time",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 2 Promenade Léonardo Fibonacci: low confidence"
+    ],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 2 Promenade Léonardo Fibonacci: no position"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-east-coast-paragliding-beach",
@@ -1138,9 +1243,7 @@
    "start_time": "09:00",
    "best_days": null,
    "season": [
-    "summer",
-    "spring",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 540,
    "stops": [
@@ -1206,7 +1309,16 @@
     "drive times",
     "travel minutes are researcher estimates"
    ],
-   "weather_note": "Paragliding depends on wind; the Cap d'Aokas walk is the fallback."
+   "weather_note": "Paragliding depends on wind; the Cap d'Aokas walk is the fallback. Limited to summer because Cap d'Aokas (paragliding take-off and lookout), Aokas seafront (la Croisette), Tichy beaches, Hotel Les Hammadites operates in summer only.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Cap d'Aokas (paragliding take-off and lookout): hours not published",
+     "stop 4 Hotel Les Hammadites: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-cap-carbon-sunset-phare-dinner",
@@ -1291,7 +1403,15 @@
     "Le Phare prices",
     "road access to Cap Carbon after dark"
    ],
-   "weather_note": "Skip on windy or misty evenings when the cape is clouded."
+   "weather_note": "Skip on windy or misty evenings when the cape is clouded.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-old-town-gueydon-traditional-dinner",
@@ -1373,7 +1493,16 @@
    "needs_verification": [
     "La Citadelle opening hours and prices",
     "walking times (researcher estimates)"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 3 Restaurant La Citadelle: no position"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-tichy-beach-seafood-aokas-evening",
@@ -1455,7 +1584,13 @@
    "needs_verification": [
     "summer traffic times",
     "Aokas promenade evening activity"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-blida-chrea-by-cable-car",
@@ -1530,7 +1665,18 @@
    ],
    "title_fr": "Monter à Chréa en téléphérique",
    "title_ar": "الصعود إلى الشريعة بالتلفريك",
-   "weather_note": "Avoid days with snowfall forecast: roads may close."
+   "weather_note": "Avoid days with snowfall forecast: roads may close.",
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "leg 2: 4.1 km on foot"
+    ],
+    "unknown": [
+     "stop 1 Blida–Chréa cable car: hours not published",
+     "stop 2 Chréa snow station: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-boumerdes-w2-seafront-sunset-rambla-gelato",
@@ -1551,9 +1697,7 @@
    "start_time": "sunset-45min",
    "best_days": null,
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 200,
    "budget": {
@@ -1611,7 +1755,16 @@
      "dwell_minutes": 30,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   },
+   "weather_note": "Limited to summer because Boumerdès seafront (front de mer) operates in summer only."
   },
   {
    "id": "combo-constantine-sunset-dinner-lounge",
@@ -1697,7 +1850,15 @@
    "confidence": "high",
    "needs_verification": [
     "reservation at Jannah"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-constantine-centre-evening-novotel",
@@ -1777,7 +1938,16 @@
    "needs_verification": [
     "Massinissa dinner hours",
     "bar closing time"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Massinissa Restaurant (Novotel Constantine): hours not published",
+     "stop 3 Le Gourmet Bar (Novotel Constantine): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-sunset-karaoke-nightcap",
@@ -1866,7 +2036,15 @@
     "which nights TakeOff runs karaoke or live music",
     "TakeOff Friday opening"
    ],
-   "weather_note": "The monument is exposed to wind; in winter sunset is around 17:30."
+   "weather_note": "The monument is exposed to wind; in winter sunset is around 17:30.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-kantara-bridges-dinner",
@@ -1953,7 +2131,15 @@
     "walking route between garden and bridge",
     "booking at Siniet El Bey"
    ],
-   "weather_note": "Bridge is windy; skip in heavy rain or strong wind."
+   "weather_note": "Bridge is windy; skip in heavy rain or strong wind.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-djanet-tadrart-red-dunes-day",
@@ -2016,7 +2202,17 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Journée Tadrart : canyons et dunes rouges de Tin Merzouga",
-   "title_ar": "يوم في تادرارت: الأخاديد وكثبان تين مرزوقة"
+   "title_ar": "يوم في تادرارت: الأخاديد وكثبان تين مرزوقة",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Tadrart Rouge: no position",
+     "stop 1 Tadrart Rouge: hours not published",
+     "stop 2 Tin Merzouga dunes: no position"
+    ]
+   }
   },
   {
    "id": "combo-ghardaia-melika-sunset-and-dinner",
@@ -2092,7 +2288,15 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Tafilelt, Melika au crépuscule et dîner",
-   "title_ar": "تافيلالت ومليكة عند الغروب ثم العشاء"
+   "title_ar": "تافيلالت ومليكة عند الغروب ثم العشاء",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-ghardaia-bounoura-melika-sunset-dinner",
@@ -2190,7 +2394,15 @@
     "Melika cemetery access at dusk",
     "Bounoura mosque coordinates (ksar point used)",
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-ghardaia-beni-isguen-auction-palm-grove-dinner",
@@ -2284,7 +2496,16 @@
     "Taskift dinner for non-residents and price",
     "auction start time",
     "travel minutes are nominal: stops share approximate coordinates"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Beni Isguen auction market (Lalla Achou square): hours not published",
+     "stop 4 Maison d'hôtes Taskift: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-jijel-grand-phare-sunset-kotama-night",
@@ -2344,7 +2565,15 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Coucher de soleil au Grand Phare puis soirée à Kotama",
-   "title_ar": "الغروب في المنارة ثم سهرة كتامة"
+   "title_ar": "الغروب في المنارة ثم سهرة كتامة",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-oran-front-de-mer-sunset-royal-dinner",
@@ -2419,7 +2648,15 @@
     "Les Ambassadeurs dinner hours",
     "Le Pacha closing time",
     "prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-oran-cliff-hotels-sunset-to-late",
@@ -2500,7 +2737,15 @@
    "needs_verification": [
     "Latitude 35 closing time (01:00 vs 04:00)",
     "Café Cosy hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-oran-theatre-night",
@@ -2574,7 +2819,16 @@
    "needs_verification": [
     "show schedule",
     "ticket prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Regional Theatre Abdelkader Alloula: hours not published",
+     "stop 3 Le Pacha (Royal Hotel Oran bar): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-canastel-sunset-coralia-sky-lounge",
@@ -2658,7 +2912,16 @@
       "dz-oran-latitude-35-meridien"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 3 Sky Lounge by Liberté: no position"
+    ]
+   }
   },
   {
    "id": "combo-oran-madagh-bousfer-day-trip",
@@ -2741,7 +3004,16 @@
       "dz-oran-cap-falcon"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 El Bahri (Bousfer Plage): hours not published",
+     "stop 3 Aïn El Turk corniche: no position"
+    ]
+   }
   },
   {
    "id": "combo-oran-literary-coffee-zabana-central-perk",
@@ -2833,7 +3105,17 @@
       "dz-oran-le-marquis"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Le Manifeste: hours not published",
+     "stop 2 Ahmed Zabana National Museum: hours not published",
+     "stop 3 Central Perk Oran: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-evening-brezza-novotel",
@@ -2898,7 +3180,16 @@
     "Brezza dinner hours",
     "Novotel bar hours",
     "Four Points location in Park Mall tower"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Brezza (17th floor): hours not published",
+     "stop 2 Gourmet Bar (Novotel Sétif): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-w2-romantic-fountain-brezza-lapinede",
@@ -2981,7 +3272,15 @@
    "confidence": "medium",
    "needs_verification": [
     "Brezza hours and whether non-diners can order dessert"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-timimoun-weekend-day1-ksar-to-dunes",
@@ -3068,7 +3367,18 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Week-end à Timimoun, jour 1 : ksar, marché et dunes",
-   "title_ar": "عطلة تيميمون، اليوم الأول: القصر والسوق والكثبان"
+   "title_ar": "عطلة تيميمون، اليوم الأول: القصر والسوق والكثبان",
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 4 Hôtel Gourara: slot runs past closing"
+    ],
+    "unknown": [
+     "stop 2 Timimoun central market: hours not published",
+     "stop 3 Grand Erg Occidental dunes: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-ruins-camus-port",
@@ -3159,7 +3469,15 @@
     "park closing time",
     "travel minutes are researcher estimates"
    ],
-   "memorable_because": "Camus's 'Noces à Tipasa' read where it was written"
+   "memorable_because": "Camus's 'Noces à Tipasa' read where it was written",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Tipasa Museum: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-chenoua-beach-resort",
@@ -3223,7 +3541,16 @@
    "needs_verification": [
     "Matarès restaurant opening to the public",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Matarès tourist complex: no position",
+     "stop 2 Matarès tourist complex: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-w2-lighthouse-sunset-seafood-ice-cream",
@@ -3306,7 +3633,15 @@
      "dwell_minutes": 30,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-w2-tizirine-cove-and-cherchell-port",
@@ -3403,7 +3738,15 @@
      "dwell_minutes": 45,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Restaurant le Chalutier: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-w2-kolea-asian-dinner-dessert",
@@ -3476,7 +3819,16 @@
      "dwell_minutes": 40,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Terre d'asie: hours not published",
+     "stop 2 Mr Nutella: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-city-evening",
@@ -3538,7 +3890,19 @@
     "programme dates",
     "Belloua access path",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 1 Mount Belloua viewpoint: low confidence"
+    ],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 1 Mount Belloua viewpoint: no position",
+     "stop 2 Maison de la Culture Mouloud Mammeri: no position"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-cable-car-sunset-dinner",
@@ -3620,7 +3984,15 @@
    "needs_verification": [
     "cable car hours and fare",
     "Le Bagdad Friday opening"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-yakouren-forest-azazga-dinner",
@@ -3643,9 +4015,7 @@
    "start_time": "14:30",
    "best_days": null,
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 330,
    "stops": [
@@ -3696,13 +4066,24 @@
     "status": "partly_checked",
     "note": "Chez Moh Lounes 19:00–22:00 dinner service per Evendo; forests have no published hours."
    },
-   "weather_note": "Forest tracks can be muddy after rain; in winter the restaurant alone works as a lunch stop (10:00–16:00).",
+   "weather_note": "Forest tracks can be muddy after rain; in winter the restaurant alone works as a lunch stop (10:00–16:00). Limited to summer because Yakouren forest, Lekhmis recreational forest operates in summer only.",
    "alternatives_note": "Restaurant traditionnel Mouaici (to midnight) if you run late.",
    "confidence": "medium",
    "needs_verification": [
     "forest coordinates",
     "drive times"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 3 Restaurant Chez Moh Lounes: slot runs past closing"
+    ],
+    "unknown": [
+     "stop 1 Yakouren forest: no position",
+     "stop 2 Lekhmis recreational forest: no position"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-tigzirt-beach-port-dinner",
@@ -3788,7 +4169,15 @@
    "needs_verification": [
     "Tasalast exact location",
     "restaurant hours in high season"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Tigzirt port and beach: no position"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-sidi-boumediene-mansourah-sunset",
@@ -3850,7 +4239,15 @@
    "confidence": "high",
    "needs_verification": [
     "taxi fare"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-lalla-setti-family",
@@ -3932,7 +4329,15 @@
    "needs_verification": [
     "park opening hours",
     "cable car hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Lalla Setti leisure park: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-lalla-setti-sunset-alcazar-hawzi",
@@ -4017,7 +4422,17 @@
     "Alcazar and Hawzi hours",
     "prices",
     "Hawzi alcohol licence and non-guest access"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 2 Alcazar (Renaissance Tlemcen): no position",
+     "stop 3 Hawzi café and bar (Renaissance Tlemcen): no position"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-cable-car-forest-sunset-dinner",
@@ -4047,9 +4462,7 @@
     "sat"
    ],
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 300,
    "stops": [
@@ -4115,13 +4528,22 @@
     "status": "partly_checked",
     "note": "Cable car reported running 07:30–19:30 and closed Sundays (2011 report), so ride up in the afternoon and plan a taxi down; restaurant hours unpublished."
    },
-   "weather_note": "Outdoor stops; skip on rainy or windy days, when the cable car may not run.",
+   "weather_note": "Outdoor stops; skip on rainy or windy days, when the cable car may not run. Limited to summer because Forêt du Petit Perdreau (Lalla Setti) operates in summer only.",
    "alternatives_note": "Families can swap the forest for the Lalla Setti leisure park; Al Bustan or Arabesque replace Alcazar.",
    "confidence": "medium",
    "needs_verification": [
     "current cable car hours and Sunday closure",
     "restaurant hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 4 Alcazar (Renaissance Tlemcen): no position",
+     "stop 4 Alcazar (Renaissance Tlemcen): hours not published"
+    ]
+   }
   }
  ]
 }

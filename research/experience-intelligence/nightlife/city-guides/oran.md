@@ -2,7 +2,7 @@
 
 Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-events.json. Confidence is per record; 'low' means check before recommending.
 
-28 venues (1 high, 14 medium, 13 low confidence).
+33 venues (1 high, 22 medium, 10 low confidence).
 
 ## Venues
 
@@ -10,7 +10,11 @@ Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-event
 |---|---|---|---|---|---|---|
 | Café Cosy (Four Points by Sheraton Oran) | bar | Route des Falaises |  | Lunch and dinner (exact times not published) | high | operating |
 | Aïn El Turk corniche | district | Aïn El Turk – Bousfer – El Ançor |  | unknown | medium | seasonal |
+| Café Del Mar (Oran) | lounge |  | Karaoke evenings | unknown | medium | operating |
+| Havana Club (Hôtel Liberté) | nightclub | USTO / Zone des sièges | Music and dancing (Evendo summary) | Daily 12:00–24:00 (Evendo) | medium | unknown |
+| Hotel Oran Bay nightclub (listed as Arena Club; earlier reported as Atmosphère) | nightclub | Route des Falaises | DJ nights; directory mentions live performances | Nightly 22:30–05:00 (directory) | medium | operating |
 | Institut Français d'Oran | live_music |  |  | unknown | medium | operating |
+| Kaïa Pool Club | beach_club | Route des Andalouses | Resident Franco-Algerian DJ during the day | 10:00–20:00 (summer season; per Algérie Nomades, July 2026) | medium | seasonal |
 | Latitude 35 (Le Méridien Oran) | lounge | Les Genêts / Bir El Djir |  | Daily 17:00–04:00 per official page (another listing on the same page says 17:00–01:00) | medium | operating |
 | Le Cardinal | live_music | Centre-ville | Live classic raï (singer Redouane, late sets) | Listed roughly 11:00–01:00; Friday listing inconsistent | medium | operating |
 | Le Modjo Lounge | lounge |  |  | Daily 14:00–03:00 (Google listing via Evendo) | medium | operating |
@@ -20,22 +24,23 @@ Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-event
 | Le QG Lounge | lounge | Bir El Djir |  | unknown | medium | operating |
 | Lotus Lounge (Four Points by Sheraton Oran) | lounge | Hai Seddikia |  | unknown | medium | operating |
 | Neptune Club (Aïn El Turk) | nightclub | Aïn El Turk | DJs mixing local and international music (directory) | unknown | medium | unknown |
+| Penelope Lounge | lounge |  |  | unknown | medium | operating |
+| Rooftop Santa Cruz (Lounis Hôtel by Atlantis) | rooftop | Centre-ville |  | unknown | medium | operating |
 | Rooftop de l'Hôtel Mélissa | rooftop | Centre-ville | Regular musical evenings announced on its Facebook page | Open daily (times not published) | medium | operating |
+| Salle Maghreb (ex-Régent) | live_music |  |  | unknown | medium | operating |
 | Sky Lounge by Liberté | rooftop | USTO / Zone des sièges | Background music; check for live nights | Daily 19:00–02:30 (Google listing via Evendo) | medium | operating |
+| Solazur Club (Aïn El Turk) | nightclub | Aïn El Turk |  | unknown | medium | unknown |
 | Sun Club House (Aïn El Turk) | nightclub | Aïn El Turk, route de Cap Falcon | Dance and electronic nights (directory) | Until about 04:00 (2026 guide) | medium | unknown |
-| Café Del Mar (Oran) | lounge |  |  | unknown | low | operating |
+| Cabaret El Djawhara (rue Frih Mohammed) | cabaret | Oran | Live raï | unknown | low | unknown |
+| Cabaret Manara | cabaret | Aïn El Turk | Live raï performers | unknown | low | unknown |
+| Cabaret Mezghena | cabaret | Cap Falcon, Aïn El Turk | Raï concerts | Every evening from midnight (Petit Futé) | low | unknown |
 | Djawhara (Aïn El Turk) | nightclub | Aïn El Turk |  | unknown | low | unknown |
-| Havana Club (Hôtel Liberté) | nightclub | USTO / Zone des sièges | Music and dancing (Evendo summary) | Daily 12:00–24:00 (Evendo) | low | unknown |
-| Hotel Oran Bay nightclub (listed as Arena Club; earlier reported as Atmosphère) | nightclub | Route des Falaises | DJ nights; directory mentions live performances | unknown | low | unknown |
-| Kaïa Pool Club | beach_club | Route des Andalouses |  | unknown | low | seasonal |
-| King Discothèque (Hôtel Phénix) | nightclub |  |  | unknown | low | possibly_closed |
-| Le Murdjadjo (Corniche club) | nightclub | Corniche ouest |  | unknown | low | possibly_closed |
+| King Discothèque (Hôtel Phénix) | nightclub | Es Sénia (airport roundabout) |  | unknown | low | unknown |
+| Le Murdjadjo (Corniche club) | nightclub | Corniche ouest |  | unknown | low | unknown |
 | Le Titanic | bar |  |  | 18:00–24:00, closed Friday (undated listing) | low | unknown |
 | Les Pins d'Or (Aïn El Turk) | nightclub | Aïn El Turk |  | unknown | low | unknown |
-| Penelope Lounge | lounge |  |  | unknown | low | operating |
+| Mazaj Lounge (Aïn El Turk) | lounge | Aïn El Turk |  | unknown | low | unknown |
 | Q Lounge Coffee | lounge |  |  | unknown | low | unknown |
-| Salle Maghreb (ex-Régent) | live_music |  |  | unknown | low | unknown |
-| Solazur Club (Aïn El Turk) | nightclub | Aïn El Turk |  | unknown | low | unknown |
 
 ## Recurring nights and seasonal programmes
 
@@ -47,11 +52,11 @@ Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-event
 
 ## What still needs checking
 
-- prices (11 venues)
-- hours (8 venues)
-- coordinates (8 venues)
-- alcohol (7 venues)
-- music (5 venues)
+- prices (12 venues)
+- hours (10 venues)
+- alcohol (9 venues)
+- coordinates (9 venues)
+- music (6 venues)
 - opening hours (4 venues)
 - season (4 venues)
-- entry (3 venues)
+- address (3 venues)

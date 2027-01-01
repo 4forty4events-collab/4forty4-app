@@ -20,9 +20,7 @@
    "start_time": "09:00",
    "best_days": null,
    "season": [
-    "summer",
-    "spring",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 305,
    "stops": [
@@ -88,7 +86,15 @@
    ],
    "title_fr": "Journée corniche : phare, parc animalier et grottes",
    "title_ar": "يوم الكورنيش: المنارة وحديقة الحيوانات والكهوف",
-   "weather_note": "On hot days the caves (about 18°C) are a refuge."
+   "weather_note": "On hot days the caves (about 18°C) are a refuge. Limited to summer because El Aouana beach operates in summer only.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Kissir animal park: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-jijel-grand-phare-sunset-kotama-night",
@@ -148,7 +154,15 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Coucher de soleil au Grand Phare puis soirée à Kotama",
-   "title_ar": "الغروب في المنارة ثم سهرة كتامة"
+   "title_ar": "الغروب في المنارة ثم سهرة كتامة",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-jijel-east-coast-beach-day",
@@ -206,7 +220,15 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Plages de l'est : de Bazoul à Sidi Abdelaziz",
-   "title_ar": "شواطئ الشرق: من بازول إلى سيدي عبد العزيز"
+   "title_ar": "شواطئ الشرق: من بازول إلى سيدي عبد العزيز",
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 2 Sidi Abdelaziz beach: low confidence"
+    ],
+    "unknown": []
+   }
   }
  ]
 }

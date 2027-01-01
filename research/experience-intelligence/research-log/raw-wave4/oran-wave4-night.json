@@ -1,0 +1,566 @@
+{
+ "city": "oran",
+ "city_name": "Oran",
+ "wilaya": "Oran",
+ "generated": "2026-12-31",
+ "wave": 4,
+ "researcher_notes": "Wave 4 night stream: new evening and celebration venues (lounges, clubs, rooftops, beach clubs, live music, late cafés) found via French/Arabic/English web search, directories and publications. Instagram/Facebook pages could not be opened (robots), so accounts are cited from search listings only.",
+ "records": [
+  {
+   "id": "dz-oran-mazaj-lounge-ain-el-turk",
+   "name": "Mazaj Lounge (Aïn El Turk)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": "Plus code Q629+WQ6, Aïn El Turk",
+   "location": {
+    "lat": 35.7522789,
+    "lng": -0.7806243,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lounge in the Aïn El Turk resort strip, listed among Oran's nightlife spots; busiest in July–August.",
+   "atmosphere": [
+    "lounge",
+    "seaside resort"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/activite/mazaj-lounge-ain-el-turk",
+     "title": "Mazaj Lounge à Aïn El Turk (Winrouh)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "hours",
+     "music",
+     "shisha",
+     "alcohol",
+     "second source"
+    ]
+   },
+   "notes": "Single directory, rating 3.3 (3). [wave 4, night stream]"
+  },
+  {
+   "id": "dz-oran-azure-beach-hotel-restaurant-miramar",
+   "name": "Azure Beach Hotel (restaurant Miramar)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": "Aïn El Turk, Oran corniche",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant",
+    "celebration_venue"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Seaside hotel in Aïn El Turk whose Miramar restaurant hosts gala dinners with singers and a DJ, for example New Year's Eve 2027 at 13,900–21,000 DZD.",
+   "atmosphere": [
+    "seaside",
+    "gala"
+   ],
+   "music_entertainment": "Gala evenings with singers and DJ (New Year's Eve 2027)",
+   "suitable_for": [
+    "families",
+    "couples",
+    "groups"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": 13900,
+    "max_dzd": 21000,
+    "note": "New Year's Eve 2027 dinner per person by formula"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "dj": true,
+    "live_music": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://ticketster.net/blog/oran-nightlife-guide/",
+     "title": "Oran nightlife guide (Ticketster, 17 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://ticketster.net/fr/events/lolivier-dazure-reveillon-2027/",
+     "title": "Réveillon 2027 at Azure Beach Hotel, restaurant Miramar (Ticketster event page)",
+     "type": "event_organiser",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "event price only"
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "official site",
+     "regular restaurant hours",
+     "coordinates"
+    ]
+   },
+   "notes": "Only event listings found; possible overlap with the existing 'Restaurant Miramar' record in Oran (dz-oran-restaurant-miramar). [wave 4, night stream]"
+  },
+  {
+   "id": "dz-oran-cabaret-mezghena",
+   "name": "Cabaret Mezghena",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Cap Falcon, Aïn El Turk",
+   "address": "Cap Falcon, Aïn El Turk",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cabaret",
+   "secondary_categories": [
+    "live_music"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "One of the region's well-known raï cabarets at Cap Falcon, open every night from midnight; no entry fee but a purchase is required.",
+   "atmosphere": [
+    "festive",
+    "raï cabaret",
+    "late-night"
+   ],
+   "music_entertainment": "Raï concerts",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Every evening from midnight (Petit Futé)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": "No entrance fee; purchase (consumption) required",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true,
+    "dancing": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v74021-ain-el-turk/c1169-s-amuser-sortir/c1048-spectacles/1631875-cabaret-mezghena.html",
+     "title": "Cabaret Mezghena – Aïn El Turk (Petit Futé)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "date of information",
+     "operating status",
+     "alcohol",
+     "coordinates"
+    ]
+   },
+   "notes": "Raï cabarets are adult venues; photography usually not welcome (per blog on Oran nightlife). [wave 4, night stream]"
+  },
+  {
+   "id": "dz-oran-cabaret-manara",
+   "name": "Cabaret Manara",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": "Aïn El Turk",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cabaret",
+   "secondary_categories": [
+    "live_music"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Raï cabaret in Aïn El Turk named in a first-hand account of Oran nightlife, with live raï performers.",
+   "atmosphere": [
+    "raï cabaret",
+    "loud",
+    "late-night"
+   ],
+   "music_entertainment": "Live raï performers",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.theconfusedarab.com/oranohnight",
+     "title": "Oran-OhNight (The Confused Arab blog, undated)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "date of information",
+     "address",
+     "operating status",
+     "second source"
+    ]
+   },
+   "notes": "Blog gives phone +213 550 40 94 51. Undated single source. [wave 4, night stream]"
+  },
+  {
+   "id": "dz-oran-cabaret-el-djawhara-rue-frih-mohammed",
+   "name": "Cabaret El Djawhara (rue Frih Mohammed)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Oran",
+   "address": "Rue Frih Mohammed, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cabaret",
+   "secondary_categories": [
+    "live_music"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Raï cabaret in Oran named in a first-hand account of the city's cabaret scene, with live raï singers.",
+   "atmosphere": [
+    "raï cabaret",
+    "late-night"
+   ],
+   "music_entertainment": "Live raï",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.theconfusedarab.com/oranohnight",
+     "title": "Oran-OhNight (The Confused Arab blog, undated)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "date of information",
+     "whether it is the same business as Djawhara in Aïn El Turk (dz-oran-djawhara-ain-el-turk)",
+     "operating status"
+    ]
+   },
+   "notes": "Blog gives phone +213 796 59 99 94. May be the same name family as the Aïn El Turk 'Djawhara' club; kept separate because the addresses differ. [wave 4, night stream]"
+  }
+ ]
+}

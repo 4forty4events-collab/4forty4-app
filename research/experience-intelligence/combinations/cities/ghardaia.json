@@ -90,7 +90,16 @@
    "title_fr": "Béni Isguen guidé et vente à la criée",
    "title_ar": "جولة بني يزقن ومزاد الدلالة",
    "memorable_because": "Watching licensed criers auction wool and dates in a square unchanged for centuries.",
-   "weather_note": "Avoid midsummer afternoons; best October–April."
+   "weather_note": "Avoid midsummer afternoons; best October–April.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Beni Isguen museum (old town hall): hours not published",
+     "stop 4 Beni Isguen auction market (Lalla Achou square): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-ghardaia-valley-morning-ksour",
@@ -178,7 +187,15 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Matinée dans les plus anciens ksour",
-   "title_ar": "صباح في أقدم القصور"
+   "title_ar": "صباح في أقدم القصور",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 4 Ghardaïa market square (Souk / Place Rahba): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-ghardaia-melika-sunset-and-dinner",
@@ -254,7 +271,15 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Tafilelt, Melika au crépuscule et dîner",
-   "title_ar": "تافيلالت ومليكة عند الغروب ثم العشاء"
+   "title_ar": "تافيلالت ومليكة عند الغروب ثم العشاء",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-ghardaia-dunes-day-out",
@@ -317,7 +342,15 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Ksar de Metlili et dunes de Sebseb",
-   "title_ar": "قصر متليلي وكثبان سبسب"
+   "title_ar": "قصر متليلي وكثبان سبسب",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Sebseb dunes: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-ghardaia-ksar-market-and-local-lunch",
@@ -422,7 +455,16 @@
     "visitor centre location and hours",
     "market activity on the day",
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Association d'orientation touristique de Ghardaïa: hours not published",
+     "stop 3 Ghardaïa market square (Souk / Place Rahba): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-ghardaia-bounoura-melika-sunset-dinner",
@@ -520,7 +562,15 @@
     "Melika cemetery access at dusk",
     "Bounoura mosque coordinates (ksar point used)",
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-ghardaia-beni-isguen-auction-palm-grove-dinner",
@@ -614,7 +664,16 @@
     "Taskift dinner for non-residents and price",
     "auction start time",
     "travel minutes are nominal: stops share approximate coordinates"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Beni Isguen auction market (Lalla Achou square): hours not published",
+     "stop 4 Maison d'hôtes Taskift: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-ghardaia-el-atteuf-guerrara-desert",
@@ -693,7 +752,13 @@
    "needs_verification": [
     "agency safari price and start time",
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-ghardaia-family-tafilelt-lunch-sweets",
@@ -777,7 +842,13 @@
     "Tafilelt visit arrangements",
     "Al Nawras exact location",
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-ghardaia-berriane-morning-trip",
@@ -852,7 +923,15 @@
    "needs_verification": [
     "named sites and carpet workshops in Berriane",
     "whether a guide is needed"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "leg 1: 45 min looks short for 52.2 km by taxi"
+    ],
+    "unknown": []
+   }
   }
  ]
 }

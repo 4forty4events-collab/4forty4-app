@@ -91,7 +91,15 @@
     "park closing time",
     "travel minutes are researcher estimates"
    ],
-   "memorable_because": "Camus's 'Noces à Tipasa' read where it was written"
+   "memorable_because": "Camus's 'Noces à Tipasa' read where it was written",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Tipasa Museum: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-mausoleum-and-ruins",
@@ -113,9 +121,7 @@
    "start_time": "09:30",
    "best_days": null,
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 420,
    "stops": [
@@ -166,7 +172,17 @@
    "needs_verification": [
     "site hours",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "leg 2: 5.0 km on foot",
+     "leg 2: 15 min looks short for 5.0 km by walk"
+    ],
+    "unknown": []
+   },
+   "weather_note": "Limited to summer because Chenoua beach operates in summer only."
   },
   {
    "id": "combo-tipaza-chenoua-beach-resort",
@@ -230,7 +246,16 @@
    "needs_verification": [
     "Matarès restaurant opening to the public",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Matarès tourist complex: no position",
+     "stop 2 Matarès tourist complex: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-cherchell-caesarea",
@@ -317,7 +342,15 @@
     "museum hours",
     "theatre access",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Cherchell archaeological museum: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-w2-lighthouse-sunset-seafood-ice-cream",
@@ -400,7 +433,15 @@
      "dwell_minutes": 30,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-w2-cherchell-caesarea-and-chalutier",
@@ -495,7 +536,16 @@
      "dwell_minutes": 90,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Cherchell archaeological museum: hours not published",
+     "stop 4 Restaurant le Chalutier: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-w2-family-tipazia-parc-beach",
@@ -521,7 +571,6 @@
     "sat"
    ],
    "season": [
-    "spring",
     "summer"
    ],
    "duration_minutes": 390,
@@ -536,7 +585,7 @@
     "status": "unchecked",
     "note": "Tipazia Parc days and hours not published; RCDB phone +213 24 37 11 54"
    },
-   "weather_note": "Beach stop suits May–September; in cooler months swap it for the Tipaza port promenade.",
+   "weather_note": "Beach stop suits May–September; in cooler months swap it for the Tipaza port promenade. Limited to summer because Chenoua beach operates in summer only.",
    "alternatives_note": "Pizzeria la parisienne instead of Aloha vibes.",
    "confidence": "medium",
    "needs_verification": [
@@ -593,7 +642,17 @@
      "dwell_minutes": 30,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Tipazia Parc: hours not published",
+     "stop 2 Aloha vibes: hours not published",
+     "stop 4 So-frisc'o Glace shop tipaza: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-w2-tizirine-cove-and-cherchell-port",
@@ -690,7 +749,15 @@
      "dwell_minutes": 45,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Restaurant le Chalutier: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-w2-kolea-asian-dinner-dessert",
@@ -763,7 +830,16 @@
      "dwell_minutes": 40,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Terre d'asie: hours not published",
+     "stop 2 Mr Nutella: hours not published"
+    ]
+   }
   }
  ]
 }

@@ -57,7 +57,7 @@ def m(r, k): return bool((r.get("moments") or {}).get(k))
 def sf(r, *ks): return any(k in (r.get("suitable_for") or []) for k in ks)
 def atm(r, *ks): return any(any(k in a for k in ks) for a in (r.get("atmosphere") or []))
 NIGHTCATS = {"nightclub", "bar", "lounge", "cabaret", "beach_club", "live_music", "rooftop"}
-def ok(r): return r["verification"]["confidence"] in ("high", "medium") and r["verification"].get("operating_status") != "possibly_closed"
+def ok(r): return r["verification"]["confidence"] in ("high", "medium") and r["verification"].get("operating_status") != "possibly_closed" and not r.get("duplicate_of")
 
 COLLECTIONS = [
  # id, title, criteria text, eligibility, fit function, scope (None=national or city), max

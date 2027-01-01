@@ -3,63 +3,293 @@
   "$id": "purday/combination.schema.json",
   "title": "Purday curated experience combination",
   "type": "object",
-  "required": ["id", "title", "city", "template_ids", "suitable_for", "stops", "start_time", "duration_minutes", "budget", "transport", "hours_compatibility", "why_it_works", "confidence"],
+  "required": [
+    "id",
+    "title",
+    "city",
+    "template_ids",
+    "suitable_for",
+    "stops",
+    "start_time",
+    "duration_minutes",
+    "budget",
+    "transport",
+    "hours_compatibility",
+    "why_it_works",
+    "confidence"
+  ],
   "additionalProperties": false,
   "properties": {
-    "id": {"type": "string", "pattern": "^combo-[a-z0-9-]+$"},
-    "title": {"type": "string", "maxLength": 70},
-    "title_fr": {"type": "string"},
-    "title_ar": {"type": "string"},
-    "city": {"type": "string"},
-    "template_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}, "description": "Ids from templates/occasions.json"},
-    "suitable_for": {"type": "array", "items": {"type": "string"}},
-    "memorable_because": {"type": "string"},
-    "why_it_works": {"type": "string", "description": "Why the stops complement each other"},
-    "start_time": {"type": "string", "description": "Local time HH:MM or a rule such as 'sunset-60min'"},
-    "best_days": {"type": ["array", "null"], "items": {"enum": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]}},
-    "season": {"type": "array", "items": {"enum": ["all_year", "spring", "summer", "autumn", "winter"]}},
-    "duration_minutes": {"type": "integer", "minimum": 30, "maximum": 1440},
+    "id": {
+      "type": "string",
+      "pattern": "^combo-[a-z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 70
+    },
+    "title_fr": {
+      "type": "string"
+    },
+    "title_ar": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "template_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      },
+      "description": "Ids from templates/occasions.json"
+    },
+    "suitable_for": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "memorable_because": {
+      "type": "string"
+    },
+    "why_it_works": {
+      "type": "string",
+      "description": "Why the stops complement each other"
+    },
+    "start_time": {
+      "type": "string",
+      "description": "Local time HH:MM or a rule such as 'sunset-60min'"
+    },
+    "best_days": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "enum": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ]
+      }
+    },
+    "season": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "all_year",
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      }
+    },
+    "duration_minutes": {
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 1440
+    },
     "stops": {
-      "type": "array", "minItems": 2, "maxItems": 5,
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 5,
       "items": {
         "type": "object",
-        "required": ["order", "place_id", "role", "dwell_minutes"],
+        "required": [
+          "order",
+          "place_id",
+          "role",
+          "dwell_minutes"
+        ],
         "additionalProperties": false,
         "properties": {
-          "order": {"type": "integer", "minimum": 1},
-          "place_id": {"type": "string", "description": "id of a record in places/algeria/*.json"},
-          "role": {"enum": ["opener", "main", "meal", "dessert", "sunset", "nightcap", "nightlife", "activity", "walk", "culture", "rest"]},
-          "dwell_minutes": {"type": "integer", "minimum": 10},
+          "order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "place_id": {
+            "type": "string",
+            "description": "id of a record in places/algeria/*.json"
+          },
+          "role": {
+            "enum": [
+              "opener",
+              "main",
+              "meal",
+              "dessert",
+              "sunset",
+              "nightcap",
+              "nightlife",
+              "activity",
+              "walk",
+              "culture",
+              "rest"
+            ]
+          },
+          "dwell_minutes": {
+            "type": "integer",
+            "minimum": 10
+          },
           "travel_to_next": {
-            "type": ["object", "null"],
+            "type": [
+              "object",
+              "null"
+            ],
             "additionalProperties": false,
             "properties": {
-              "mode": {"enum": ["walk", "taxi", "car", "tram", "metro", "cable_car", "ferry", "train"]},
-              "minutes": {"type": ["integer", "null"]},
-              "km": {"type": ["number", "null"]},
-              "basis": {"enum": ["computed_haversine", "map_estimate", "sourced", "inference"]}
+              "mode": {
+                "enum": [
+                  "walk",
+                  "taxi",
+                  "car",
+                  "tram",
+                  "metro",
+                  "cable_car",
+                  "ferry",
+                  "train"
+                ]
+              },
+              "minutes": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "km": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "basis": {
+                "enum": [
+                  "computed_haversine",
+                  "map_estimate",
+                  "sourced",
+                  "inference"
+                ]
+              }
             }
           },
-          "alternatives": {"type": "array", "items": {"type": "string"}, "description": "place ids that can substitute this stop"}
+          "alternatives": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "place ids that can substitute this stop"
+          }
         }
       }
     },
     "budget": {
       "type": "object",
-      "required": ["per_person_min_dzd", "per_person_max_dzd", "basis"],
+      "required": [
+        "per_person_min_dzd",
+        "per_person_max_dzd",
+        "basis"
+      ],
       "additionalProperties": false,
       "properties": {
-        "per_person_min_dzd": {"type": ["number", "null"]},
-        "per_person_max_dzd": {"type": ["number", "null"]},
-        "basis": {"enum": ["sourced", "sourced_estimate", "inference", "unknown"]},
-        "note": {"type": "string"}
+        "per_person_min_dzd": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "per_person_max_dzd": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "sourced",
+            "sourced_estimate",
+            "inference",
+            "unknown"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
       }
     },
-    "transport": {"type": "string"},
-    "hours_compatibility": {"type": "object", "additionalProperties": false, "required": ["status"], "properties": {"status": {"enum": ["checked_against_published_hours", "partly_checked", "unchecked"]}, "note": {"type": "string"}}},
-    "weather_note": {"type": "string"},
-    "alternatives_note": {"type": "string"},
-    "confidence": {"enum": ["high", "medium", "low"]},
-    "needs_verification": {"type": "array", "items": {"type": "string"}}
+    "transport": {
+      "type": "string"
+    },
+    "hours_compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "checked_against_published_hours",
+            "partly_checked",
+            "unchecked"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "weather_note": {
+      "type": "string"
+    },
+    "alternatives_note": {
+      "type": "string"
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "needs_verification": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "operational_status": {
+      "enum": [
+        "verified",
+        "partially_verified",
+        "unverified"
+      ]
+    },
+    "verification_checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "checked_on": {
+          "type": "string"
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unknown": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
   }
 }

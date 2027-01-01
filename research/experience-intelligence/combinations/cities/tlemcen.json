@@ -96,7 +96,13 @@
    "needs_verification": [
     "current cable car hours",
     "mosque visiting times"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-tlemcen-sidi-boumediene-mansourah-sunset",
@@ -158,7 +164,15 @@
    "confidence": "high",
    "needs_verification": [
     "taxi fare"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-ourit-beni-add",
@@ -231,7 +245,13 @@
     "Beni Add hours",
     "current fee"
    ],
-   "weather_note": "Falls are fullest after rain; the cave works in any weather."
+   "weather_note": "Falls are fullest after rain; the cave works in any weather.",
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-tlemcen-lalla-setti-family",
@@ -313,7 +333,15 @@
    "needs_verification": [
     "park opening hours",
     "cable car hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Lalla Setti leisure park: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-lalla-setti-sunset-alcazar-hawzi",
@@ -398,7 +426,17 @@
     "Alcazar and Hawzi hours",
     "prices",
     "Hawzi alcohol licence and non-guest access"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 2 Alcazar (Renaissance Tlemcen): no position",
+     "stop 3 Hawzi café and bar (Renaissance Tlemcen): no position"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-cable-car-forest-sunset-dinner",
@@ -428,9 +466,7 @@
     "sat"
    ],
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 300,
    "stops": [
@@ -496,13 +532,22 @@
     "status": "partly_checked",
     "note": "Cable car reported running 07:30–19:30 and closed Sundays (2011 report), so ride up in the afternoon and plan a taxi down; restaurant hours unpublished."
    },
-   "weather_note": "Outdoor stops; skip on rainy or windy days, when the cable car may not run.",
+   "weather_note": "Outdoor stops; skip on rainy or windy days, when the cable car may not run. Limited to summer because Forêt du Petit Perdreau (Lalla Setti) operates in summer only.",
    "alternatives_note": "Families can swap the forest for the Lalla Setti leisure park; Al Bustan or Arabesque replace Alcazar.",
    "confidence": "medium",
    "needs_verification": [
     "current cable car hours and Sunday closure",
     "restaurant hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 4 Alcazar (Renaissance Tlemcen): no position",
+     "stop 4 Alcazar (Renaissance Tlemcen): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-aqua-center-sebs-garden-gelato",
@@ -588,7 +633,20 @@
     "Aqua Center address, hours and season",
     "Seb's Garden booking",
     "Quindi Gelato address"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Aqua Center: no position",
+     "stop 1 Aqua Center: hours not published",
+     "stop 2 Seb's Garden: no position",
+     "stop 2 Seb's Garden: hours not published",
+     "stop 3 Quindi Gelato: no position",
+     "stop 3 Quindi Gelato: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-grill-then-renaissance-club",
@@ -658,7 +716,18 @@
    "needs_verification": [
     "club opening nights, entry policy and prices",
     "Bsahtek address and closing time"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Bsahtek le Bon Chwa: no position",
+     "stop 1 Bsahtek le Bon Chwa: hours not published",
+     "stop 2 Renaissance Tlemcen nightclub: no position",
+     "stop 2 Renaissance Tlemcen nightclub: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-agadir-to-mansourah-heritage-walk",
@@ -777,7 +846,15 @@
    "needs_verification": [
     "non-Muslim access to Sidi El Haloui and Sidi Brahim",
     "Le Géant exact location"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 4 Le Géant Tlemcen: no position"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-moscarda-to-marsa-promenade",
@@ -841,7 +918,15 @@
    "needs_verification": [
     "walking route between Moscarda and the main beach",
     "seafront restaurants"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Moscarda 1 & 2: no position"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-honaine-beaches-family-day",
@@ -920,7 +1005,16 @@
    "needs_verification": [
     "beach coordinates",
     "food options in Honaine"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Plage Tafsout: no position",
+     "stop 3 Plage Agla: no position"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-nedroma-mosque-medina-sea",
@@ -1007,7 +1101,15 @@
    "needs_verification": [
     "drive time Nedroma to Sidna Youchaa",
     "non-Muslim access to the mosque"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Plage Sidna Youchaa: no position"
+    ]
+   }
   }
  ]
 }

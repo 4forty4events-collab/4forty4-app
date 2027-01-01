@@ -6357,7 +6357,7 @@
    "links": {
     "website": null,
     "instagram": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/richAndtacos",
     "tiktok": null,
     "maps": null,
     "booking": null
@@ -6377,15 +6377,22 @@
      "title": "Rich&tacos pose café chicha, Tizi Ouzou Travel Guide (Evendo) (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.facebook.com/richAndtacos",
+     "title": "Rich&Tacos (Facebook page, seen in search results; location not readable)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
-     ]
+      "w4a"
+     ],
+     "note": "page not readable; match by name only"
     },
     "location": {
      "status": "secondary",
@@ -6408,16 +6415,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "confirm shisha service",
      "prices",
      "rating"
     ]
    },
-   "notes": "Evendo labels it a nightclub; name indicates a café with shisha. No reviews shown. [wave 2]"
+   "notes": "Evendo labels it a nightclub; name indicates a café with shisha. No reviews shown. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "A Facebook page of the same name exists but could not be read to confirm the Tizi Ouzou address; it is a tacos-café with shisha, not a nightclub.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-hotel-ittourar",
@@ -17776,6 +17791,189 @@
     ]
    },
    "notes": "[wave 3]"
+  },
+  {
+   "id": "dz-tizi-ouzou-kayak-tizi-ouzou",
+   "name": "Kayak Tizi Ouzou",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "kayak"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Kayaking group/operator in Tizi Ouzou wilaya with its own Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/kayaktiziouzou/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/kayaktiziouzou/",
+     "title": "Kayak tizi ouzou – Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "where they paddle",
+     "prices",
+     "whether active"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-tizi-ouzou-jumus-lounge",
+   "name": "Jumus Lounge",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "cafe",
+    "restaurant"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Lounge café in Tizi Ouzou listed on Tripadvisor, one of the few lounge-style evening spots in the city.",
+   "atmosphere": [
+    "lounge"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g2602621-d15572261-Reviews-Jumus_lounge-Tizi_Ouzou_Tizi_Ouzou_Province.html",
+     "title": "Jumus Lounge, Tizi Ouzou (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "hours",
+     "shisha",
+     "operating status",
+     "second source"
+    ]
+   },
+   "notes": "[wave 4, night stream] [wave 4]"
   }
  ],
  "waves": [
@@ -17792,6 +17990,11 @@
    "wave": 3,
    "generated": "2026-12-31",
    "added": 67
+  },
+  {
+   "wave": 4,
+   "generated": "2026-12-31",
+   "added": 2
   }
  ]
 }

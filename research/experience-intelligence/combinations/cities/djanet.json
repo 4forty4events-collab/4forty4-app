@@ -75,7 +75,17 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Journée à Djanet : oasis, Erg Admer et Vache qui pleure",
-   "title_ar": "يوم في جانت: الواحة وعرق أدمر والبقرة الباكية"
+   "title_ar": "يوم في جانت: الواحة وعرق أدمر والبقرة الباكية",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 La vache qui pleure (Crying Cows engravings): no position",
+     "stop 3 Erg Admer: no position",
+     "stop 3 Erg Admer: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-djanet-tadrart-red-dunes-day",
@@ -138,7 +148,17 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Journée Tadrart : canyons et dunes rouges de Tin Merzouga",
-   "title_ar": "يوم في تادرارت: الأخاديد وكثبان تين مرزوقة"
+   "title_ar": "يوم في تادرارت: الأخاديد وكثبان تين مرزوقة",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Tadrart Rouge: no position",
+     "stop 1 Tadrart Rouge: hours not published",
+     "stop 2 Tin Merzouga dunes: no position"
+    ]
+   }
   }
  ]
 }

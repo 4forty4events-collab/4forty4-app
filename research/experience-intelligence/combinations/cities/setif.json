@@ -79,7 +79,15 @@
    "needs_verification": [
     "site hours",
     "ticket price"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Djémila Museum: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-family-park-and-mall",
@@ -159,7 +167,13 @@
    "needs_verification": [
     "prices",
     "rink session times"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-setif-centre-heritage-lunch",
@@ -240,7 +254,16 @@
    "needs_verification": [
     "museum hours",
     "Bab El Hara lunch service"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 National Archaeology Museum of Sétif: hours not published",
+     "stop 3 Restaurant Bab El Hara: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-evening-brezza-novotel",
@@ -305,7 +328,16 @@
     "Brezza dinner hours",
     "Novotel bar hours",
     "Four Points location in Park Mall tower"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Brezza (17th floor): hours not published",
+     "stop 2 Gourmet Bar (Novotel Sétif): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-w2-museum-lunch-fountain",
@@ -405,7 +437,15 @@
    "needs_verification": [
     "museum hours",
     "Lemet Zmene menu"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 National Archaeology Museum of Sétif: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-w2-family-park-mall-day",
@@ -505,7 +545,13 @@
    "confidence": "medium",
    "needs_verification": [
     "ride and rink prices"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-setif-w2-birthday-laser-dinner-gelato",
@@ -592,7 +638,15 @@
    "needs_verification": [
     "laser game hours and price",
     "Marina group booking"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Laser game arena (Dream Games, Park Mall): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-w2-romantic-fountain-brezza-lapinede",
@@ -675,7 +729,15 @@
    "confidence": "medium",
    "needs_verification": [
     "Brezza hours and whether non-diners can order dessert"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-setif-w2-friends-steaks-lounge-late",
@@ -759,7 +821,15 @@
    "needs_verification": [
     "lounge hours",
     "alcohol policy"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Four Points lobby lounge bar: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-w2-brunch-mall-bowling",
@@ -860,7 +930,15 @@
    "confidence": "medium",
    "needs_verification": [
     "bowling price"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Park Mall Sétif: hours not published"
+    ]
+   }
   }
  ]
 }

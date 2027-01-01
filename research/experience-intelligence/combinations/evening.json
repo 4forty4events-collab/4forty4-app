@@ -87,7 +87,15 @@
     "cable car operating hours",
     "basilica esplanade access at sunset",
     "OLYA opening hours and prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-algiers-friends-night-bois-des-arcades",
@@ -169,7 +177,17 @@
     "Pacha Club current operation",
     "Cosmopolitain party nights",
     "PianoPiano Lounge floor reopening"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 1 PianoPiano.dz: arrives 20:00 before opening"
+    ],
+    "unknown": [
+     "stop 2 Cosmopolitain: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-birthday-le-101",
@@ -244,7 +262,13 @@
    "needs_verification": [
     "cake/birthday arrangements",
     "prices"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-algiers-luxury-evening-club-des-pins",
@@ -319,7 +343,13 @@
    "needs_verification": [
     "access for non-guests",
     "prices"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-algiers-budget-evening-centre",
@@ -397,7 +427,15 @@
    "confidence": "medium",
    "needs_verification": [
     "Le Audin hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-algiers-sunset-memorial-boustane-arcades",
@@ -482,7 +520,15 @@
     "Les Arcades Sixteen 16 opening nights",
     "Al Boustane prices",
     "memorial esplanade access after dark"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-algiers-friends-arabesque-lamiral",
@@ -553,7 +599,16 @@
    "needs_verification": [
     "L’Amiral opening nights, entry fee and dress code",
     "Arabesque hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Arabesque (مطعم ارابيسك): hours not published",
+     "stop 2 L'Amiral Night Club (Hilton Alger): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-algiers-centre-mama-milkbar-tantonville",
@@ -638,7 +693,17 @@
    "needs_verification": [
     "MAMA opening hours and current exhibition",
     "café hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Museum of Modern Art of Algiers (MAMA): hours not published",
+     "stop 2 Milk Bar: hours not published",
+     "stop 3 Tantonville's Café: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-annaba-cours-corniche-sheraton-night",
@@ -665,9 +730,7 @@
     "fri"
    ],
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 330,
    "stops": [
@@ -732,7 +795,16 @@
    "confidence": "high",
    "needs_verification": [
     "Al Pesto reservation"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Annaba Corniche (seafront): no position"
+    ]
+   },
+   "weather_note": "Limited to summer because Annaba Corniche (seafront) operates in summer only."
   },
   {
    "id": "combo-annaba-friends-sheraton-evening",
@@ -799,7 +871,13 @@
    "confidence": "high",
    "needs_verification": [
     "DJ schedule"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-annaba-w2-belvedere-cape-sunset-dinner",
@@ -898,7 +976,15 @@
     "taxi availability at Cap de Garde after sunset"
    ],
    "weather_note": "Summer only for the swim; in other seasons start at the cape.",
-   "alternatives_note": "Aïn Achir beach is a drop-in replacement for the first stop."
+   "alternatives_note": "Aïn Achir beach is a drop-in replacement for the first stop.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-annaba-w2-farouk-land-birthday",
@@ -981,7 +1067,15 @@
    "needs_verification": [
     "Farouk Land evening closing time",
     "Hugo Lounge age/entry policy"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Farouk Land Park: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-annaba-w2-aquaparc-friends-day",
@@ -1060,7 +1154,18 @@
     "Aquaparc opening hours and season",
     "Aquaparc ticket price",
     "taxi time Sidi Amar–centre"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 3 Hugo Lounge Bar: arrives 17:03 before opening"
+    ],
+    "unknown": [
+     "stop 1 Aquaparc Sidi Amar: no position",
+     "stop 1 Aquaparc Sidi Amar: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-bejaia-east-coast-paragliding-beach",
@@ -1083,9 +1188,7 @@
    "start_time": "09:00",
    "best_days": null,
    "season": [
-    "summer",
-    "spring",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 540,
    "stops": [
@@ -1151,7 +1254,16 @@
     "drive times",
     "travel minutes are researcher estimates"
    ],
-   "weather_note": "Paragliding depends on wind; the Cap d'Aokas walk is the fallback."
+   "weather_note": "Paragliding depends on wind; the Cap d'Aokas walk is the fallback. Limited to summer because Cap d'Aokas (paragliding take-off and lookout), Aokas seafront (la Croisette), Tichy beaches, Hotel Les Hammadites operates in summer only.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Cap d'Aokas (paragliding take-off and lookout): hours not published",
+     "stop 4 Hotel Les Hammadites: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-boumerdes-east-beaches",
@@ -1224,7 +1336,13 @@
     "named fish restaurants",
     "drive times",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   },
   {
    "id": "combo-boumerdes-w2-group-grill-seafront-cafe",
@@ -1248,7 +1366,7 @@
     "fri"
    ],
    "season": [
-    "all_year"
+    "summer"
    ],
    "duration_minutes": 210,
    "budget": {
@@ -1309,7 +1427,17 @@
       "dz-boumerdes-buono-gelato"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 الكباب البوسني Bosnian Kabab: hours not published",
+     "stop 3 Aquarium café restaurant: hours not published"
+    ]
+   },
+   "weather_note": "Limited to summer because Boumerdès seafront (front de mer) operates in summer only."
   },
   {
    "id": "combo-constantine-sunset-dinner-lounge",
@@ -1395,7 +1523,15 @@
    "confidence": "high",
    "needs_verification": [
     "reservation at Jannah"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-constantine-centre-evening-novotel",
@@ -1475,7 +1611,16 @@
    "needs_verification": [
     "Massinissa dinner hours",
     "bar closing time"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Massinissa Restaurant (Novotel Constantine): hours not published",
+     "stop 3 Le Gourmet Bar (Novotel Constantine): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-sunset-karaoke-nightcap",
@@ -1564,7 +1709,15 @@
     "which nights TakeOff runs karaoke or live music",
     "TakeOff Friday opening"
    ],
-   "weather_note": "The monument is exposed to wind; in winter sunset is around 17:30."
+   "weather_note": "The monument is exposed to wind; in winter sunset is around 17:30.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-constantine-w2-friends-magic-house-touareg",
@@ -1627,7 +1780,15 @@
    "confidence": "medium",
    "needs_verification": [
     "Magic House evening hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Magic House: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-jijel-grand-phare-sunset-kotama-night",
@@ -1687,7 +1848,15 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Coucher de soleil au Grand Phare puis soirée à Kotama",
-   "title_ar": "الغروب في المنارة ثم سهرة كتامة"
+   "title_ar": "الغروب في المنارة ثم سهرة كتامة",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-oran-front-de-mer-sunset-royal-dinner",
@@ -1762,7 +1931,15 @@
     "Les Ambassadeurs dinner hours",
     "Le Pacha closing time",
     "prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-oran-cliff-hotels-sunset-to-late",
@@ -1843,7 +2020,15 @@
    "needs_verification": [
     "Latitude 35 closing time (01:00 vs 04:00)",
     "Café Cosy hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-oran-late-dinner-and-rai",
@@ -1907,7 +2092,15 @@
    "needs_verification": [
     "Le Cardinal raï nights and closing time",
     "alcohol and smoking at Le Cardinal ground floor"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 1 Las Palmas: slot runs past closing"
+    ],
+    "unknown": []
+   }
   },
   {
    "id": "combo-oran-ain-el-turk-beach-to-club",
@@ -1991,7 +2184,15 @@
     "entry policy",
     "safe late taxis"
    ],
-   "alternatives_note": "Swap the club for the Corniche terraces if nightlife is not wanted."
+   "alternatives_note": "Swap the club for the Corniche terraces if nightlife is not wanted.",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 3 Neptune Club (Aïn El Turk): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-theatre-night",
@@ -2065,7 +2266,16 @@
    "needs_verification": [
     "show schedule",
     "ticket prices"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Regional Theatre Abdelkader Alloula: hours not published",
+     "stop 3 Le Pacha (Royal Hotel Oran bar): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-canastel-sunset-coralia-sky-lounge",
@@ -2149,7 +2359,16 @@
       "dz-oran-latitude-35-meridien"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 3 Sky Lounge by Liberté: no position"
+    ]
+   }
   },
   {
    "id": "combo-oran-bollywood-then-modjo-lounge",
@@ -2223,7 +2442,16 @@
       "dz-oran-latitude-35-meridien"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Bollywood Restaurant (مطعم بوليوود): hours not published",
+     "stop 2 Le Modjo Lounge: no position"
+    ]
+   }
   },
   {
    "id": "combo-oran-ain-el-turk-beach-fish-club",
@@ -2311,7 +2539,16 @@
       "dz-oran-sun-club-house"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 El Bahri (Bousfer Plage): hours not published",
+     "stop 3 Neptune Club (Aïn El Turk): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-oran-teen-cinema-dinner-juice",
@@ -2395,7 +2632,18 @@
       "dz-oran-vanille-fraise"
      ]
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 AZ Grand Ciné: hours not published",
+     "stop 2 The Mexican - Mexican Food: no position",
+     "stop 2 The Mexican - Mexican Food: hours not published",
+     "stop 3 Fruitella: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-evening-brezza-novotel",
@@ -2460,7 +2708,16 @@
     "Brezza dinner hours",
     "Novotel bar hours",
     "Four Points location in Park Mall tower"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Brezza (17th floor): hours not published",
+     "stop 2 Gourmet Bar (Novotel Sétif): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-w2-birthday-laser-dinner-gelato",
@@ -2547,7 +2804,15 @@
    "needs_verification": [
     "laser game hours and price",
     "Marina group booking"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Laser game arena (Dream Games, Park Mall): hours not published"
+    ]
+   }
   },
   {
    "id": "combo-setif-w2-friends-steaks-lounge-late",
@@ -2631,7 +2896,15 @@
    "needs_verification": [
     "lounge hours",
     "alcohol policy"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Four Points lobby lounge bar: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tipaza-w2-kolea-asian-dinner-dessert",
@@ -2704,7 +2977,16 @@
      "dwell_minutes": 40,
      "travel_to_next": null
     }
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Terre d'asie: hours not published",
+     "stop 2 Mr Nutella: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-cable-car-sunset-dinner",
@@ -2786,7 +3068,15 @@
    "needs_verification": [
     "cable car hours and fare",
     "Le Bagdad Friday opening"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-birthday-games-sadoudi",
@@ -2870,7 +3160,15 @@
    "needs_verification": [
     "Flash Games hours",
     "exact addresses of Flash Games and Maison Sadoudi"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Flash Games: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-friends-burgers-billiards",
@@ -2949,7 +3247,16 @@
    "confidence": "medium",
    "needs_verification": [
     "House of Burgers and Flash Games hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 House of Burgers Tizi-Ouzou: hours not published",
+     "stop 2 Flash Games: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-lalla-setti-sunset-alcazar-hawzi",
@@ -3034,7 +3341,17 @@
     "Alcazar and Hawzi hours",
     "prices",
     "Hawzi alcohol licence and non-guest access"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 2 Alcazar (Renaissance Tlemcen): no position",
+     "stop 3 Hawzi café and bar (Renaissance Tlemcen): no position"
+    ]
+   }
   },
   {
    "id": "combo-tlemcen-grill-then-renaissance-club",
@@ -3104,7 +3421,18 @@
    "needs_verification": [
     "club opening nights, entry policy and prices",
     "Bsahtek address and closing time"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Bsahtek le Bon Chwa: no position",
+     "stop 1 Bsahtek le Bon Chwa: hours not published",
+     "stop 2 Renaissance Tlemcen nightclub: no position",
+     "stop 2 Renaissance Tlemcen nightclub: hours not published"
+    ]
+   }
   }
  ]
 }

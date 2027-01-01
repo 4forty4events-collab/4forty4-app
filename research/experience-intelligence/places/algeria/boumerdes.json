@@ -61,9 +61,9 @@
     "note": "Free promenade; beach services paid"
    },
    "hours": {
-    "text": null,
+    "text": "Very busy after dark in summer (stalls, kids' rides, crafts exhibition; July 2025)",
     "opening_days": null,
-    "late_close": null
+    "late_close": true
    },
    "reservations": null,
    "entry_requirements": null,
@@ -115,6 +115,13 @@
      "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.horizons.dz/2025/07/horizons-dz-sciete-boumerdes-by-night-quand-la-ville-sillumine-sous-les-etoiles/",
+     "title": "Boumerdès by night (Horizons, 11 July 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -138,17 +145,31 @@
       "hor"
      ],
      "note": "Lively evenings; tourist train 'Zahi' runs along the seafront (2024)"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "medium",
-    "operating_status": "operating",
+    "operating_status": "seasonal",
     "needs_verification": [
      "named cafés and restaurants"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Evening life described in 2025 press: crowded after dark with family attractions and a tourist train.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-central-beach",
@@ -199,9 +220,9 @@
     "note": "Free sand access; paid beach entrance areas"
    },
    "hours": {
-    "text": null,
+    "text": "Water games open day and night in summer; the only beach lit and guarded for night swimming (July 2025)",
     "opening_days": null,
-    "late_close": null
+    "late_close": true
    },
    "reservations": null,
    "entry_requirements": null,
@@ -251,6 +272,13 @@
      "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://www.horizons.dz/2025/07/horizons-dz-sciete-boumerdes-by-night-quand-la-ville-sillumine-sous-les-etoiles/",
+     "title": "Boumerdès by night (Horizons, 11 July 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -272,17 +300,31 @@
      "source_ids": [
       "bsb"
      ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "medium",
-    "operating_status": "operating",
+    "operating_status": "seasonal",
     "needs_verification": [
      "cleanliness"
     ]
    },
-   "notes": "Purday row 'Grand Bleu beach' (be96e20b-c557-56dc-ab3c-1a97026ed9ef) sits ~0.1 km away and may be the same or adjacent beach; not linked because names differ."
+   "notes": "Purday row 'Grand Bleu beach' (be96e20b-c557-56dc-ab3c-1a97026ed9ef) sits ~0.1 km away and may be the same or adjacent beach; not linked because names differ.",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Night use added: free water games day and night, lighting and security for night swimming (2025 season).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-plage-delphine-water-park",
@@ -1083,6 +1125,13 @@
      "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://sandee.com/list/best-party-beaches-in-algeria",
+     "title": "Best Party Beaches in Algeria (Sandee)",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -1121,7 +1170,15 @@
      "official social account"
     ]
    },
-   "notes": "Unrelated to the Ibiza venue of the same name."
+   "notes": "Unrelated to the Ibiza venue of the same name.",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Only Sandee (same platform as the existing source) mentions a live on-site DJ; no official account or recent press.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-corso-forest",
@@ -2987,11 +3044,12 @@
    "city": "boumerdes",
    "wilaya": "Boumerdès",
    "neighbourhood": "Boumerdès centre",
-   "address": null,
+   "address": "34 Bd du Front de Mer, Boumerdès",
    "location": {
-    "lat": 36.76,
-    "lng": 3.475,
-    "precision": "city_centre"
+    "lat": 36.7662059,
+    "lng": 3.4707116,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -3000,7 +3058,10 @@
    "purday_category": "restaurant",
    "existing_venue_id": null,
    "short_reason": "Upper-priced Boumerdès restaurant with a broad French, Spanish, Arab and Algerian menu, 4.3 from 68 votes on Restaurant Guru.",
-   "atmosphere": [],
+   "atmosphere": [
+    "calm",
+    "sea_view"
+   ],
    "music_entertainment": null,
    "suitable_for": [
     "couples",
@@ -3016,20 +3077,30 @@
    "indoor_outdoor": "unknown",
    "price": {
     "level": 3,
-    "min_dzd": null,
-    "max_dzd": null,
+    "min_dzd": 2000,
+    "max_dzd": 7000,
     "note": "Restaurant Guru price marker $$$; no DZD figures published"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Sun–Thu, Sat 11:00–15:00 and 18:00–00:00; Fri closed (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
    },
-   "reservations": null,
+   "reservations": "Booking listed as a feature (Restaurant Guru)",
    "entry_requirements": null,
    "dress_code": null,
    "alcohol": "unknown",
-   "moments": {},
+   "moments": {
+    "view": true,
+    "sea": true
+   },
    "aesthetic": {
     "basis": "No photos or publication descriptions assessed; not scored"
    },
@@ -3049,6 +3120,13 @@
      "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Miscipssa-Boumerdes",
+     "title": "Restaurant Guru: Miscipssa detail page",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -3059,8 +3137,11 @@
      ]
     },
     "location": {
-     "status": "inference",
-     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
     },
     "category": {
      "status": "secondary",
@@ -3071,13 +3152,48 @@
     "price": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "Directory price marker only"
+      "w4a"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "reservations": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "moments": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "alcohol": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -3086,7 +3202,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: Eastern European, French, Spanish, Arabic, Algerian; rating 4.3 (68 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: Eastern European, French, Spanish, Arabic, Algerian; rating 4.3 (68 votes). Live 'open until' badges were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "EXCEPTIONAL CANDIDATE: seafront (Bd du Front de Mer) upper-priced restaurant with fish, drinks and a Mediterranean view. A reviewer calls it calm and uncrowded, and the listing mentions wine. Still one platform only (not on Winrouh), so confidence stays low. Phone +213 24 79 53 46; the Facebook link",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-rahoui",
@@ -3194,7 +3318,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: steakhouse; rating 4.8 (83 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: steakhouse; rating 4.8 (83 votes). Live 'open until' badges were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Still listed on Restaurant Guru Boumerdès pp.1–2 (seen 2026-12-31). Not on the Winrouh Boumerdès lists; searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-la-terrasse",
@@ -3315,9 +3447,10 @@
    "neighbourhood": "Boumerdès centre",
    "address": null,
    "location": {
-    "lat": 36.76,
-    "lng": 3.475,
-    "precision": "city_centre"
+    "lat": 36.759462,
+    "lng": 3.463047,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -3376,18 +3509,30 @@
      "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurants/boumerdes/occasion/familial",
+     "title": "Winrouh Boumerdès familial list page with addresses/plus codes",
+     "type": "directory",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "location": {
-     "status": "inference",
-     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "Decoded from plus code QF57+Q6M (reference Boumerdès)"
     },
     "category": {
      "status": "secondary",
@@ -3404,8 +3549,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -3413,7 +3558,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: barbecue; rating 3.7 (91 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: barbecue; rating 3.7 (91 votes). Live 'open until' badges were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh lists the same grill as \"Chouai Albaz\" (3.7 from 68), matching Restaurant Guru 3.7 from 91. Duplicate record dz-boumerdes-chouai-albaz.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-brunche-and-lunch",
@@ -3632,7 +3785,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: Ukrainian; rating 3.5 (63 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: Ukrainian; rating 3.5 (63 votes). Live 'open until' badges were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Still listed on Restaurant Guru Boumerdès pp.1–2 (seen 2026-12-31). Not on the Winrouh Boumerdès lists; searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-restaurant-syrien",
@@ -4285,7 +4446,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: café; rating 3.2 (25 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: café; rating 3.2 (25 votes). Live 'open until' badges were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Still listed on Restaurant Guru Boumerdès pp.1–2 (seen 2026-12-31). Not on the Winrouh Boumerdès lists; searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-bagna",
@@ -4387,7 +4556,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: Algerian; rating 4.1 (27 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: Algerian; rating 4.1 (27 votes). Live 'open until' badges were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Still listed on Restaurant Guru Boumerdès pp.1–2 (seen 2026-12-31). Not on the Winrouh Boumerdès lists; searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-patisserie-berdioui",
@@ -4486,7 +4663,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: pastry shop; rating no score shown (42 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: pastry shop; rating no score shown (42 votes). Live 'open until' badges were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Still listed on Restaurant Guru Boumerdès pp.1–2 (seen 2026-12-31). Not on the Winrouh Boumerdès lists; searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-maison-declairs",
@@ -4592,7 +4777,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: pastry (éclairs, by name); rating no score shown (21 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: pastry (éclairs, by name); rating no score shown (21 votes). Live 'open until' badges were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Still listed on Restaurant Guru Boumerdès pp.1–2 (seen 2026-12-31). Not on the Winrouh Boumerdès lists; searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-woodpecker",
@@ -4799,7 +4992,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: grill; rating 5 (54 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: grill; rating 5 (54 votes). Live 'open until' badges were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Web searches (FR/EN) found no second source. Winrouh has no Zemmouri, Bordj Menaïel or Thénia entry under this name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-restaut-grilladed",
@@ -4907,7 +5108,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: grill; rating 5 (68 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: grill; rating 5 (68 votes). Live 'open until' badges were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Web searches (FR/EN) found no second source. Winrouh has no Zemmouri, Bordj Menaïel or Thénia entry under this name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-vaga-restaurant",
@@ -5005,7 +5214,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 5 (15 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 5 (15 votes). Live 'open until' badges were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Web searches (FR/EN) found no second source. Winrouh has no Zemmouri, Bordj Menaïel or Thénia entry under this name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-courbet-marine",
@@ -5116,7 +5333,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating no score shown (43 votes). Live 'open until' badges were not recorded as hours. Courbet Marine is the colonial name of Zemmouri El Bahri; seafront position not confirmed. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating no score shown (43 votes). Live 'open until' badges were not recorded as hours. Courbet Marine is the colonial name of Zemmouri El Bahri; seafront position not confirmed. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Web searches (FR/EN) found no second source. Winrouh has no Zemmouri, Bordj Menaïel or Thénia entry under this name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-restaurant-foret-zemmouri",
@@ -5213,7 +5438,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (17 votes). Live 'open until' badges were not recorded as hours. Forest setting implied by the name only. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (17 votes). Live 'open until' badges were not recorded as hours. Forest setting implied by the name only. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Web searches (FR/EN) found no second source. Winrouh has no Zemmouri, Bordj Menaïel or Thénia entry under this name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-bouya-restaurant",
@@ -5528,7 +5761,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (145 votes). Live 'open until' badges were not recorded as hours. Purday's Algiers index has a 'Dz Forest' in Algiers; no link established. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (145 votes). Live 'open until' badges were not recorded as hours. Purday's Algiers index has a 'Dz Forest' in Algiers; no link established. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Web searches (FR/EN) found no second source. Winrouh has no Zemmouri, Bordj Menaïel or Thénia entry under this name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-la-ostra-bordj-menaiel",
@@ -5635,7 +5876,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating 2.9 (72 votes). Live 'open until' badges were not recorded as hours. Low score (2.9); included as the only seafood option found inland. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating 2.9 (72 votes). Live 'open until' badges were not recorded as hours. Low score (2.9); included as the only seafood option found inland. [wave 2]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Web searches (FR/EN) found no second source. Winrouh has no Zemmouri, Bordj Menaïel or Thénia entry under this name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-coast-hotel",
@@ -9401,6 +9650,13 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
@@ -9432,7 +9688,7 @@
    },
    "verification": {
     "last_verified": "2026-12-31",
-    "confidence": "low",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -9441,7 +9697,16 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent 3.7/5 (68) [Winrouh]. Listed type/cuisine: Viandes & Grillades. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent 3.7/5 (68) [Winrouh]. Listed type/cuisine: Viandes & Grillades. Wave 3 dining-b list-page harvest. [wave 3]",
+   "duplicate_of": "dz-boumerdes-chouay-el-baz",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "duplicate_of:dz-boumerdes-chouay-el-baz",
+     "note": "Same venue as شواي الباز on Restaurant Guru (Barbecue, 3.7). Keep dz-boumerdes-chouay-el-baz.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-red-oven",
@@ -9452,9 +9717,10 @@
    "neighbourhood": "Boumerdès",
    "address": "Rue Hammouch Rabah, Boumerdès",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.7618586,
+    "lng": 3.4617594,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -9493,7 +9759,7 @@
    "links": {
     "website": null,
     "instagram": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61552012785217",
     "tiktok": null,
     "maps": null,
     "booking": null
@@ -9504,6 +9770,13 @@
      "id": "s1",
      "url": "https://winrouh.com/restaurants/boumerdes/occasion/familial",
      "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/red-oven",
+     "title": "Winrouh detail page: Red Oven",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -9531,12 +9804,26 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "Social link as listed by the directory; account not opened"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -9546,7 +9833,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent 4.6/5 (7) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent 4.6/5 (7) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Pizzeria; reviewers mention panuozzi and a clean, cosy room. Facebook link is from Winrouh, not opened. Not on Restaurant Guru pp.1–2. Phone +213 665 59 34 22.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-aqua-lunch-restaurant",
@@ -9557,9 +9852,10 @@
    "neighbourhood": "Boumerdès",
    "address": "L'Albatros, Boumerdès",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.7599477,
+    "lng": 3.4643165,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -9570,7 +9866,10 @@
    "short_reason": "Restaurant (pizzeria) in Boumerdès, listed on Winrouh list pages.",
    "atmosphere": [],
    "music_entertainment": null,
-   "suitable_for": [],
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
    "time_of_day": [],
    "season": [
     "all_year"
@@ -9578,14 +9877,22 @@
    "indoor_outdoor": "unknown",
    "price": {
     "level": 1,
-    "min_dzd": null,
-    "max_dzd": null,
+    "min_dzd": 700,
+    "max_dzd": 1400,
     "note": "List-page price band: €"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Mon 11:30–23:30; Tue–Thu, Sat–Sun 11:00–23:30; Fri 15:30–23:30 (Winrouh listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
    },
    "reservations": null,
    "entry_requirements": null,
@@ -9597,7 +9904,7 @@
    },
    "links": {
     "website": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/aqua_lunch_restaurant",
     "facebook": null,
     "tiktok": null,
     "maps": null,
@@ -9611,14 +9918,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/aqua-lunch-restaurant",
+     "title": "Winrouh detail page: Aqua Lunch Restaurant",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -9627,22 +9951,47 @@
      ]
     },
     "price": {
-     "status": "secondary",
+     "status": "estimate",
      "source_ids": [
-      "s1"
-     ],
-     "note": "Directory price-band symbol only"
+      "w4a"
+     ]
     },
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "Social link as listed by the directory; account not opened"
+    },
+    "suitable_for": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -9651,7 +10000,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent 3.0/5 (213) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent 3.0/5 (213) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh calls it \"Aquarium Aqua Lunch Restaurant\"; Restaurant Guru lists \"Aquarium café restaurant\" (3.3 from 309 votes). American pizza, fast food and café; large car park. Phone +213 770 27 00 95.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-big-mama-boumerdes",
@@ -9662,9 +10019,10 @@
    "neighbourhood": "Boumerdès",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.757712,
+    "lng": 3.456078,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -9742,11 +10100,12 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code QF54+3CP (reference Boumerdès)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -9756,7 +10115,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent 3.0/5 (6) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent 3.0/5 (6) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Not on Restaurant Guru pp.1–2.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-wonder-food-s-boumerdes",
@@ -9821,14 +10188,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -9848,11 +10224,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -9861,7 +10243,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent 3.2/5 (6) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent 3.2/5 (6) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: 122 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-one-meal",
@@ -9872,9 +10262,10 @@
    "neighbourhood": "Boumerdès",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.758262,
+    "lng": 3.457172,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -9926,14 +10317,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -9952,12 +10352,13 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code QF54+8V3 (reference Boumerdès)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -9966,7 +10367,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 3.0/5 (7) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 3.0/5 (7) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: 2.8 from 285 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-khaby-burger-boumerdes",
@@ -9977,9 +10386,10 @@
    "neighbourhood": "Boumerdès",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.762237,
+    "lng": 3.458828,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -10031,14 +10441,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -10057,12 +10476,13 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code QF65+VGW (reference Boumerdès)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -10071,7 +10491,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.4/5 (5) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.4/5 (5) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: fast food, 3.6 from 36 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-salah-amour-patissier-chocolatier",
@@ -10082,9 +10510,10 @@
    "neighbourhood": "Boumerdès",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.763913,
+    "lng": 3.470922,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "patisserie",
    "secondary_categories": [],
@@ -10160,11 +10589,12 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code QF7C+H97 (reference Boumerdès)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -10174,7 +10604,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.4/5 (8) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.4/5 (8) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Not on Restaurant Guru pp.1–2.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-golden-fried-chicken-boumerdes",
@@ -10239,14 +10677,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -10266,11 +10713,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -10279,7 +10732,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: 4.7 from 199 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-le-carre",
@@ -10290,18 +10751,26 @@
    "neighbourhood": "Boumerdès",
    "address": "61 Bd du Front de Mer, Boumerdès",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.7653113,
+    "lng": 3.470679,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
    "purday_category": "restaurant",
    "existing_venue_id": null,
    "short_reason": "Restaurant in Boumerdès, listed on Winrouh list pages.",
-   "atmosphere": [],
+   "atmosphere": [
+    "sea_view",
+    "terrace",
+    "cosy"
+   ],
    "music_entertainment": null,
-   "suitable_for": [],
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
    "time_of_day": [],
    "season": [
     "all_year"
@@ -10314,21 +10783,33 @@
     "note": "List-page price band: €€"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Mon–Thu, Sat–Sun 09:00–00:00; Fri 15:00–00:00 (Winrouh listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
    },
    "reservations": null,
    "entry_requirements": null,
    "dress_code": null,
    "alcohol": "unknown",
-   "moments": {},
+   "moments": {
+    "view": true,
+    "sea": true,
+    "terrace": true
+   },
    "aesthetic": {
     "basis": "not assessed (list-page mention only)"
    },
    "links": {
     "website": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/lecarre35.rw",
     "facebook": null,
     "tiktok": null,
     "maps": null,
@@ -10340,6 +10821,13 @@
      "id": "s1",
      "url": "https://winrouh.com/restaurants/boumerdes/occasion/familial",
      "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/le-carre",
+     "title": "Winrouh detail page: Le Carré",
      "type": "directory",
      "accessed": "2026-12-31"
     }
@@ -10367,12 +10855,50 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "Social link as listed by the directory; account not opened"
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "moments": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "suitable_for": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -10382,7 +10908,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.4/5 (5) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.4/5 (5) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "EXCEPTIONAL CANDIDATE: seafront café-restaurant with a sea-view terrace and corners suited to couples, open to midnight. Instagram handle is from Winrouh; the account was not opened and searches did not surface it, so confidence stays low. Phone +213 770 35 70 64.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-pizzeria-feu-de-bois-boumerdes",
@@ -10393,9 +10927,10 @@
    "neighbourhood": "Boumerdès",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.753637,
+    "lng": 3.471578,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -10447,14 +10982,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -10473,12 +11017,13 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code QF3C+FJ4 (reference Boumerdès)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -10487,7 +11032,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.0/5 (5) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.0/5 (5) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: \"Pizzeria feu de bois\", 54 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-restaurant-mariscos",
@@ -10498,9 +11051,10 @@
    "neighbourhood": "Boumerdès",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.767787,
+    "lng": 3.476859,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -10576,11 +11130,12 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code QF9G+4P9 (reference Boumerdès)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -10590,7 +11145,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.9/5 (5) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.9/5 (5) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Not on Restaurant Guru pp.1–2.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-patisserie-mezghenna-boumerdes",
@@ -10601,9 +11164,10 @@
    "neighbourhood": "Boumerdès",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.758362,
+    "lng": 3.457609,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "patisserie",
    "secondary_categories": [],
@@ -10653,14 +11217,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://tasteatlas.com/patisserie-mezghenna",
+     "title": "TasteAtlas: Pâtisserie Mezghenna (Boumerdès)",
+     "type": "publication",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -10679,12 +11252,13 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code QF55+82X (reference Boumerdès)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -10693,7 +11267,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.2/5 (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.2/5 (6) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "TasteAtlas lists Pâtisserie Mezghenna in Boumerdès as a recommended authentic restaurant (phone +213 24 813 546). Its map pin (36.7584, 3.4575) matches the Winrouh plus code.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-brunshe",
@@ -10704,9 +11286,10 @@
    "neighbourhood": "Boumerdès",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.765738,
+    "lng": 3.471109,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "cafe",
    "secondary_categories": [
@@ -10786,11 +11369,12 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code QF8C+7CX (reference Boumerdès)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -10800,7 +11384,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Café & Desserts / brunch. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Café & Desserts / brunch. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Distinct from \"Brunche & lunch\" (Bd du Stade), which Winrouh lists separately.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-restaurant-bent-zman",
@@ -10811,9 +11403,10 @@
    "neighbourhood": "Boumerdès",
    "address": "Résidence Dekkiche, Boumerdès",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.7479091,
+    "lng": 3.4610042,
+    "precision": "exact",
+    "source_id": "w4a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -10822,7 +11415,10 @@
    "short_reason": "Restaurant in Boumerdès, listed on Winrouh list pages.",
    "atmosphere": [],
    "music_entertainment": null,
-   "suitable_for": [],
+   "suitable_for": [
+    "families",
+    "groups"
+   ],
    "time_of_day": [],
    "season": [
     "all_year"
@@ -10835,9 +11431,17 @@
     "note": "List-page price band: €€"
    },
    "hours": {
-    "text": null,
-    "opening_days": null,
-    "late_close": null
+    "text": "Mon–Tue, Sun 10:30–23:30; Wed 10:30–00:00; Thu 11:00–23:00; Fri 18:00–23:30; Sat 11:00–23:30 (Winrouh listing)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
    },
    "reservations": null,
    "entry_requirements": null,
@@ -10850,7 +11454,7 @@
    "links": {
     "website": null,
     "instagram": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=100071031935165",
     "tiktok": null,
     "maps": null,
     "booking": null
@@ -10863,14 +11467,31 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://winrouh.com/restaurant/restaurant-bent-zman",
+     "title": "Winrouh detail page: Restaurant Bent zman",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4b",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a",
+      "w4b"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -10888,13 +11509,39 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w4a"
+     ],
+     "note": "Coordinates stated on the page"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
+     ],
+     "note": "Social link as listed by the directory; account not opened"
+    },
+    "suitable_for": {
+     "status": "secondary",
+     "source_ids": [
+      "w4a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -10903,7 +11550,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: مطعم بنت زمان, 4.8 from 273 votes, one of the highest-rated in Boumerdès. Traditional Algerian dishes (chorba frik praised); one review describes a birthday-type group of about 20. Phone +213 552 59 74 92.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-crepes-store",
@@ -10993,10 +11648,16 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -11006,7 +11667,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-jumanji-food",
@@ -11017,9 +11686,10 @@
    "neighbourhood": "Boumerdès",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.754937,
+    "lng": 3.458047,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -11069,14 +11739,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -11095,12 +11774,13 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code QF35+X6F (reference Boumerdès)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -11109,7 +11789,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: vegetarian/pizza/fast food, 168 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-tiktakos",
@@ -11172,14 +11860,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -11199,11 +11896,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -11212,7 +11915,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru: تيك تاكوس, 3.2 from 102 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-tarek-food",
@@ -11277,14 +11988,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.1)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -11307,8 +12027,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -11317,7 +12037,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru: pizza, 17 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-restaurant-damasco-boumerdes",
@@ -11328,9 +12056,10 @@
    "neighbourhood": "Boumerdès",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.753762,
+    "lng": 3.473797,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -11406,11 +12135,12 @@
      "status": "secondary",
      "source_ids": [
       "s1"
-     ]
+     ],
+     "note": "Decoded from plus code QF3F+GG3 (reference Boumerdès)"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -11420,7 +12150,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Not matched on Restaurant Guru; \"مطعم السيران الدمشقي\" there may be related but is not merged.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-restaurant-eldjazeera",
@@ -11431,9 +12169,10 @@
    "neighbourhood": "Corso",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.755862,
+    "lng": 3.445047,
+    "precision": "exact",
+    "source_id": "s1"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -11509,11 +12248,18 @@
      "status": "secondary",
      "source_ids": [
       "s1"
+     ],
+     "note": "Decoded from plus code QC4W+82V (reference Corso)"
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "confidence": "low",
     "operating_status": "unknown",
     "needs_verification": [
@@ -11523,7 +12269,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Winrouh plus code places it in Corso commune.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-restaurant-delice-boumerdes",
@@ -11586,14 +12340,23 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w4a",
+     "url": "https://restaurantguru.com/Boumerdes/2",
+     "title": "Restaurant Guru: restaurants in Boumerdès (list p.2)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
-     ]
+      "s1",
+      "w4a"
+     ],
+     "note": "Listed on two independent directories (Winrouh and Restaurant Guru, or TasteAtlas)"
     },
     "category": {
      "status": "secondary",
@@ -11613,11 +12376,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -11626,7 +12395,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "enriched",
+     "note": "Restaurant Guru p.2: \"Restaurant délice\", 2.7 from 85 votes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-cafe-el-masdjid-thenia",
@@ -11729,7 +12506,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (10) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (10) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Re-seen on the Winrouh Thénia page (2026-12-31). No Restaurant Guru or other second source found. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-light-s-food",
@@ -11834,7 +12619,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (2) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Re-seen on the Winrouh Thénia page (2026-12-31). No Restaurant Guru or other second source found. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-kimos-crepes-sweets",
@@ -11937,7 +12730,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Re-seen on the Winrouh Thénia page (2026-12-31). No Restaurant Guru or other second source found. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-cafe-doulach",
@@ -12040,7 +12841,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Re-seen on the Winrouh Thénia page (2026-12-31). No Restaurant Guru or other second source found. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-tea-room-thenia",
@@ -12145,7 +12954,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts / salon de thé. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Excellent (1) [Winrouh]. Listed type/cuisine: Café & Desserts / salon de thé. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Re-seen on the Winrouh Thénia page (2026-12-31). No Restaurant Guru or other second source found. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-abou-alarqm",
@@ -12250,7 +13067,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien (3) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien (3) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 4,
+     "verdict": "not_found",
+     "note": "Re-seen on the Winrouh Thénia page (2026-12-31). No Restaurant Guru or other second source found. Detail page not fetched (budget).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-king-of-pizza-dz",
@@ -15053,6 +15878,431 @@
     ]
    },
    "notes": "Purday catalogue has 'Grand Bleu beach' (Boumerdès). [wave 3]"
+  },
+  {
+   "id": "dz-boumerdes-crossdeluxedz",
+   "name": "Crossdeluxedz",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Souanine (Sidi Daoud), N24",
+   "address": "N24, Sidi Daoud",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "motocross",
+    "quad",
+    "buggy",
+    "jet_ski"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Boumerdès-coast outfit offering motocross, quad and buggy rides and jet-ski sessions.",
+   "atmosphere": [
+    "adrenaline"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/crossdeluxedz",
+    "facebook": null,
+    "tiktok": "https://www.tiktok.com/@crossdeluxedz",
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://destination-algeria.com/en/guide-ultime/crossdeluxedz-motocross-quad-buggy-jet-ski/",
+     "title": "Destination Algeria guide: Crossdeluxedz (updated Dec 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/crossdeluxedz",
+     "title": "crossdeluxedz – Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "season for jet-ski",
+     "exact base"
+    ]
+   },
+   "notes": "Wave 4 experience stream (exp). [wave 4]"
+  },
+  {
+   "id": "dz-boumerdes-place-el-madour",
+   "name": "Place El Madour",
+   "record_type": "district",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Centre-ville",
+   "address": "Place El Madour, Boumerdès",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "cafe",
+    "tea_room",
+    "restaurant"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Boumerdès' central square of cafés, restaurants, ice-cream and tea salons, busiest from about 21:00 in summer with food served until 02:00.",
+   "atmosphere": [
+    "lively",
+    "family",
+    "summer nights"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Busiest from about 21:00; food until about 02:00 in summer (press report, July 2025)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "late_food": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.horizons.dz/2025/07/horizons-dz-sciete-boumerdes-by-night-quand-la-ville-sillumine-sous-les-etoiles/",
+     "title": "Boumerdès by night, quand la ville s'illumine sous les étoiles (Horizons, 11 July 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "names of the best cafés on the square"
+    ]
+   },
+   "notes": "[wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-boumerdes-jardin-de-la-victoire",
+   "name": "Jardin de la Victoire",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Cité des 800 Logements (Boumerdès–Corso border)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Ten-hectare sea-view garden on the Boumerdès–Corso border where families stay late into summer nights.",
+   "atmosphere": [
+    "family",
+    "sea view",
+    "open-air"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "couples"
+   ],
+   "time_of_day": [
+    "sunset",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "view": true,
+    "sea": true,
+    "kids": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.horizons.dz/2025/07/horizons-dz-sciete-boumerdes-by-night-quand-la-ville-sillumine-sous-les-etoiles/",
+     "title": "Boumerdès by night (Horizons, 11 July 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-boumerdes-jardin-de-l-independance",
+   "name": "Jardin de l'Indépendance",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Seafront, next to the Maison de la Culture Rachid Mimouni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Seafront garden beside the Maison de la Culture, opened in summer 2024 with children's play areas and busy with families every evening.",
+   "atmosphere": [
+    "family",
+    "sea-facing"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "sea": true,
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.horizons.dz/2025/07/horizons-dz-sciete-boumerdes-by-night-quand-la-ville-sillumine-sous-les-etoiles/",
+     "title": "Boumerdès by night (Horizons, 11 July 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 4, night stream] [wave 4]"
   }
  ],
  "waves": [
@@ -15069,6 +16319,11 @@
    "wave": 3,
    "generated": "2026-12-31",
    "added": 63
+  },
+  {
+   "wave": 4,
+   "generated": "2026-12-31",
+   "added": 4
   }
  ]
 }

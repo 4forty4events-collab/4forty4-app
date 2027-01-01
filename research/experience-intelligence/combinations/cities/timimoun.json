@@ -87,7 +87,18 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Week-end à Timimoun, jour 1 : ksar, marché et dunes",
-   "title_ar": "عطلة تيميمون، اليوم الأول: القصر والسوق والكثبان"
+   "title_ar": "عطلة تيميمون، اليوم الأول: القصر والسوق والكثبان",
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 4 Hôtel Gourara: slot runs past closing"
+    ],
+    "unknown": [
+     "stop 2 Timimoun central market: hours not published",
+     "stop 3 Grand Erg Occidental dunes: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-timimoun-weekend-day2-water-and-salt",
@@ -174,7 +185,15 @@
     "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
    ],
    "title_fr": "Week-end à Timimoun, jour 2 : foggaras, palmeraie et sebkha",
-   "title_ar": "عطلة تيميمون، اليوم الثاني: الفقارات والنخيل والسبخة"
+   "title_ar": "عطلة تيميمون، اليوم الثاني: الفقارات والنخيل والسبخة",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 4 Akham N'Timimoun guesthouse: hours not published"
+    ]
+   }
   }
  ]
 }

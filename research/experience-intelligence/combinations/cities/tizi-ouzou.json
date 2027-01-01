@@ -21,8 +21,7 @@
    "start_time": "05:30",
    "best_days": null,
    "season": [
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 780,
    "stops": [
@@ -63,7 +62,15 @@
     "exact trailhead",
     "travel minutes are researcher estimates"
    ],
-   "weather_note": "Snow can linger into late spring; check conditions."
+   "weather_note": "Snow can linger into late spring; check conditions. Limited to summer because Tikjda mountain resort, Lalla Khedidja summit hike operates in summer only.",
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "leg 1: 11.5 km on foot"
+    ],
+    "unknown": []
+   }
   },
   {
    "id": "combo-tizi-ouzou-tigzirt-azeffoun-coast",
@@ -86,9 +93,7 @@
    "start_time": "10:00",
    "best_days": null,
    "season": [
-    "summer",
-    "spring",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 420,
    "stops": [
@@ -155,7 +160,18 @@
     "museum hours",
     "drive time",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Tigzirt archaeological museum: no position",
+     "stop 2 Tigzirt archaeological museum: hours not published",
+     "stop 3 Tigzirt port and beach: no position"
+    ]
+   },
+   "weather_note": "Limited to summer because Tigzirt port and beach operates in summer only."
   },
   {
    "id": "combo-tizi-ouzou-ath-yenni-villages",
@@ -220,7 +236,17 @@
     "drive time between villages",
     "travel minutes are researcher estimates"
    ],
-   "alternatives_note": "Time it for the Fête du bijou (30 Jul–8 Aug in 2026)."
+   "alternatives_note": "Time it for the Fête du bijou (30 Jul–8 Aug in 2026).",
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Beni Yenni silver jewellery workshops: no position",
+     "stop 1 Beni Yenni silver jewellery workshops: hours not published",
+     "stop 2 Taourirt Mimoun village: no position"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-yakouren-family-forest",
@@ -241,9 +267,7 @@
    "start_time": "10:00",
    "best_days": null,
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 300,
    "stops": [
@@ -282,7 +306,17 @@
    "needs_verification": [
     "Lekhmis restaurant names and hours",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Yakouren forest: no position",
+     "stop 2 Lekhmis recreational forest: no position"
+    ]
+   },
+   "weather_note": "Limited to summer because Yakouren forest, Lekhmis recreational forest operates in summer only."
   },
   {
    "id": "combo-tizi-ouzou-city-evening",
@@ -344,7 +378,19 @@
     "programme dates",
     "Belloua access path",
     "travel minutes are researcher estimates"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 1 Mount Belloua viewpoint: low confidence"
+    ],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time",
+     "stop 1 Mount Belloua viewpoint: no position",
+     "stop 2 Maison de la Culture Mouloud Mammeri: no position"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-cable-car-sunset-dinner",
@@ -426,7 +472,15 @@
    "needs_verification": [
     "cable car hours and fare",
     "Le Bagdad Friday opening"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "start time is a rule (e.g. sunset), not a clock time"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-yakouren-forest-azazga-dinner",
@@ -449,9 +503,7 @@
    "start_time": "14:30",
    "best_days": null,
    "season": [
-    "spring",
-    "summer",
-    "autumn"
+    "summer"
    ],
    "duration_minutes": 330,
    "stops": [
@@ -502,13 +554,24 @@
     "status": "partly_checked",
     "note": "Chez Moh Lounes 19:00–22:00 dinner service per Evendo; forests have no published hours."
    },
-   "weather_note": "Forest tracks can be muddy after rain; in winter the restaurant alone works as a lunch stop (10:00–16:00).",
+   "weather_note": "Forest tracks can be muddy after rain; in winter the restaurant alone works as a lunch stop (10:00–16:00). Limited to summer because Yakouren forest, Lekhmis recreational forest operates in summer only.",
    "alternatives_note": "Restaurant traditionnel Mouaici (to midnight) if you run late.",
    "confidence": "medium",
    "needs_verification": [
     "forest coordinates",
     "drive times"
-   ]
+   ],
+   "operational_status": "unverified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [
+     "stop 3 Restaurant Chez Moh Lounes: slot runs past closing"
+    ],
+    "unknown": [
+     "stop 1 Yakouren forest: no position",
+     "stop 2 Lekhmis recreational forest: no position"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-birthday-games-sadoudi",
@@ -592,7 +655,15 @@
    "needs_verification": [
     "Flash Games hours",
     "exact addresses of Flash Games and Maison Sadoudi"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Flash Games: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-friends-burgers-billiards",
@@ -671,7 +742,16 @@
    "confidence": "medium",
    "needs_verification": [
     "House of Burgers and Flash Games hours"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 House of Burgers Tizi-Ouzou: hours not published",
+     "stop 2 Flash Games: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-culture-chachnaq-gondola",
@@ -760,7 +840,16 @@
    "needs_verification": [
     "Maison de la Culture exhibition hours",
     "cable car fare"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 1 Maison de la Culture Mouloud Mammeri: no position",
+     "stop 1 Maison de la Culture Mouloud Mammeri: hours not published"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-tigzirt-beach-port-dinner",
@@ -846,7 +935,15 @@
    "needs_verification": [
     "Tasalast exact location",
     "restaurant hours in high season"
-   ]
+   ],
+   "operational_status": "partially_verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": [
+     "stop 2 Tigzirt port and beach: no position"
+    ]
+   }
   },
   {
    "id": "combo-tizi-ouzou-w2-family-octopus-day",
@@ -938,7 +1035,13 @@
    "needs_verification": [
     "Octopus 2026 prices and season",
     "L'Algeria Friday closure"
-   ]
+   ],
+   "operational_status": "verified",
+   "verification_checks": {
+    "checked_on": "2027-01-01",
+    "issues": [],
+    "unknown": []
+   }
   }
  ]
 }
