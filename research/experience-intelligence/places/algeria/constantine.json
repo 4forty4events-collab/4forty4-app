@@ -4405,13 +4405,28 @@
      "title": "Petit Futé - restaurants à Constantine",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurants-g734459-Constantine_Constantine_Province.html",
+     "title": "Restaurants in Constantine (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://nz.trip.com/restaurant/algeria/constantine/detail/Tiddis-19853399",
+     "title": "Tiddis, Constantine (Trip.com)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "music_entertainment": {
@@ -4422,8 +4437,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "still operating",
@@ -4431,7 +4446,15 @@
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Tripadvisor's Constantine restaurant list and a Trip.com restaurant page both list the restaurant Tiddis, independent of Petit Futé. Not to be confused with the Tiddis Roman ruins record.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-dar-es-soltane",
@@ -4536,7 +4559,15 @@
      "hours"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-kaadat-zmen",
@@ -4640,7 +4671,16 @@
      "hours"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "duplicate_of": "dz-constantine-qaadat-zman-lil-makoulat-wal-halawiyat-taqlidiya",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-constantine-qaadat-zman-lil-makoulat-wal-halawiyat-taqlidiya",
+     "note": "Same address in both records (9 rue des Frères Neghigroud) and the same name in another spelling (Kaadat Zmen = Qaadat Zman / قعدة زمان); Winrouh's traditional Algerian page lists it. Merge the Petit Futé source into that record.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-nedjma",
@@ -4743,7 +4783,15 @@
      "coordinates"
     ]
    },
-   "notes": "[also listed by dz-constantine-cafe-nedjma-mqha-alnjma]"
+   "notes": "[also listed by dz-constantine-cafe-nedjma-mqha-alnjma]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Petit Futé found for the historic Café Nedjma on rue Nationale. The record's second source (Restaurant Guru El Khroub) is 'Café nedjma el gofela مقهى النجمة القفلة' in El Khroub, which looks like a different café; that merged source should be checked and probably removed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-ritaj-mall",
@@ -5243,7 +5291,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-seven-eleven-lounge",
@@ -8305,7 +8361,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-burger-and-broast",
@@ -8402,7 +8466,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-la-banquise",
@@ -8473,13 +8545,28 @@
      "title": "Verified Places in Constantine - Tripbase",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/LA-BANQUISE-Constantine-2",
+     "title": "LA BANQUISE, Constantine (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://winrouh.com/restaurants/constantine/pizzeria",
+     "title": "Pizzerias à Constantine (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "price": {
@@ -8490,8 +8577,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -8499,7 +8586,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru (pizza) and Winrouh's Constantine pizzeria page both list La Banquise, independent of Tripbase.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-pizza-sankouchi",
@@ -8598,7 +8693,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-toto-pizza",
@@ -8668,13 +8771,20 @@
      "title": "Verified Places in Constantine - Tripbase",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/constantine/pizzeria",
+     "title": "Pizzerias à Constantine (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "price": {
@@ -8685,8 +8795,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -8694,7 +8804,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh's Constantine pizzeria page lists TOTO Pizza, independent of Tripbase.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-omyam-lounge",
@@ -8792,7 +8910,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-casamia",
@@ -8883,7 +9009,16 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "duplicate_of": "dz-constantine-casa-mia",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-constantine-casa-mia",
+     "note": "Tripadvisor's 'Casamia' (Italian) is the same name as Casa Mia (pizza, 11 Rue Barkat Lakhdar) in the same city file; Restaurant Guru's Constantine list shows only one 'Casa mia' (pizza, 267 votes). Merge the Tripadvisor source into dz-constantine-casa-mia.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-pizzeria-la-stresa",
@@ -8973,7 +9108,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-mediterraneen",
@@ -9066,7 +9209,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-pizzeria-venezia",
@@ -9157,7 +9308,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-pasha-restauration",
@@ -9246,7 +9405,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mister-h",
@@ -9254,7 +9421,7 @@
    "record_type": "permanent_venue",
    "city": "constantine",
    "wilaya": "Constantine",
-   "neighbourhood": null,
+   "neighbourhood": "El Khroub",
    "address": null,
    "location": {
     "precision": "unknown",
@@ -9317,19 +9484,32 @@
      "title": "THE 10 BEST Restaurants in Constantine (Updated November 2026) - Tripadvisor",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/MISTER-H-El-Khroub",
+     "title": "MISTER H, El Khroub (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -9338,7 +9518,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected neighbourhood: None -> 'El Khroub'. Restaurant Guru lists MISTER H under El Khroub (American, pizza, fusion; 134 votes), independent of Tripadvisor. Neighbourhood set to El Khroub from that listing; El Khroub commune includes Ali Mendjeli.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-djnen-el-bey",
@@ -9443,7 +9631,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-la-queen-food",
@@ -9521,14 +9717,20 @@
      "title": "La Queen Food - Trip.com (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/Pizzeria-La-Queen-Constantine",
+     "title": "Pizzeria La Queen, Constantine (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "price": {
@@ -9539,8 +9741,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -9548,7 +9750,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru lists 'Pizzeria La Queen' in Constantine (pizza, 4 votes). It matches the record's pizza-and-café description, but the name differs slightly, so the match is probable, not certain.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-snack-oxygene",
@@ -9646,7 +9856,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-bouzelouf-ben-djamaa",
@@ -9813,19 +10031,34 @@
      "title": "L'Asiatico, Constantine Travel Guide (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/LAsiatico-Constantine",
+     "title": "L'Asiatico, Constantine (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://winrouh.com/restaurants/constantine",
+     "title": "Restaurants à Constantine (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -9834,7 +10067,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru (Thai, 158 votes) and Winrouh's Constantine list (Asian) both list L'Asiatico, independent of Evendo.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-tortilla-constantine",
@@ -9926,7 +10167,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-freds-food-fusion",
@@ -9997,19 +10246,26 @@
      "title": "Fred's Food & Fusion Travel Guide (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/Freds-Food-and-Fusion-Constantine",
+     "title": "Fred's Food & Fusion, Constantine (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -10018,7 +10274,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru lists Fred's Food & Fusion in Constantine (fast food, 14 votes), independent of Evendo.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-le-grand-bleu",
@@ -10108,7 +10372,16 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "duplicate_of": "dz-constantine-le-grand-bleu-ali-mendjeli",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-constantine-le-grand-bleu-ali-mendjeli",
+     "note": "The record's own Evendo page gives the address 13 Lots Ain El Bey 2eme Tranche, La Nouvelle Ville Ali Mendjeli, the same as dz-constantine-le-grand-bleu-ali-mendjeli (13 Lots Ain El Bey, Ali Mendjeli), which already has a Winrouh listing and a Facebook page. Merge the Evendo source there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-le-cypres",
@@ -10198,7 +10471,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-chez-kamal",
@@ -10288,7 +10569,15 @@
      "coordinates"
     ]
    },
-   "notes": "Evendo slug places it in Sidi M'Cid; not verified. [wave 2]"
+   "notes": "Evendo slug places it in Sidi M'Cid; not verified. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-sidi-mabrouk",
@@ -10378,7 +10667,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found. Its Evendo page gives only plus code 9J4J+C9F (central Constantine) and calls it an American-food restaurant; Winrouh's café & desserts page has a 'Sidi Mbrouk' (café & desserts), which may or may not be the same place.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-dadi-doukh",
@@ -10471,7 +10768,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-meradji",
@@ -10561,7 +10866,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-karoum",
@@ -10651,7 +10964,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-el-fessia-food",
@@ -10741,7 +11062,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-brugge-food",
@@ -10812,19 +11141,26 @@
      "title": "Culinary Delights at Brugge Food (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/constantine/pizzeria",
+     "title": "Pizzerias à Constantine (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -10833,7 +11169,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh's Constantine pizzeria page lists Brugge food, independent of Evendo; Winrouh files it as a pizzeria.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mc-reki",
@@ -10925,7 +11269,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-el-bey-restaurant",
@@ -11035,7 +11387,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "The Evendo source only says 'El Bey' for local flavours in generic text, with no address. It may refer to Siniet El Bey or Dar El Bey (both separate records), but that cannot be shown. No independent listing found; do not show until identified.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-dar-el-djeld",
@@ -11137,7 +11497,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Named only in passing on Evendo pages; no listing or address found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-la-renaissance",
@@ -11226,7 +11594,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "The only source is a passing line on Evendo's Club Night Pool page naming 'La Renaissance' for fine dining, with no listing, address or type. Nothing else found; this looks like generic filler text and should not be shown until a real listing is found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-la-caleche",
@@ -11846,7 +12222,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-djouzia-el-rimel",
@@ -11949,7 +12333,15 @@
      "coordinates"
     ]
    },
-   "notes": "Phone (Tripbase): 0770 55 28 34. [wave 2]"
+   "notes": "Phone (Tripbase): 0770 55 28 34. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-kalb-ellouz-amira",
@@ -12046,7 +12438,15 @@
      "coordinates"
     ]
    },
-   "notes": "Phone (Tripbase): 0699 27 21 25. [wave 2]"
+   "notes": "Phone (Tripbase): 0699 27 21 25. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-ben-djelloul",
@@ -12137,7 +12537,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-omyam-dz",
@@ -12211,19 +12619,34 @@
      "title": "Verified Places in Constantine - Tripbase",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/OMYAM-Coffee-Constantine",
+     "title": "O'MYAM Constantine (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://winrouh.com/restaurants/constantine/cafe-desserts",
+     "title": "Café & Desserts à Constantine (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -12231,7 +12654,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru lists O'MYAM Constantine (O'MYAM Coffee) and Winrouh's Constantine café & desserts page lists O'MYAM and O'MYAM Coffee; both are independent of Tripbase.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-2b-brunch-and-bun",
@@ -12304,13 +12735,20 @@
      "title": "Verified Places in Constantine - Tripbase",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/2B-Brunch-and-Bun-Constantine",
+     "title": "2B Brunch & Bun, Constantine (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "price": {
@@ -12321,8 +12759,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -12330,7 +12768,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Constantine list (independent of Tripbase) has 2B Brunch & Bun with its own listing page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-beyrouth",
@@ -12427,7 +12873,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-el-djoudi",
@@ -12523,7 +12977,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cosy-coffice",
@@ -12615,7 +13077,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-el-kantara-garden",
@@ -16802,15 +17272,29 @@
      "title": "Restaurant Guru — Restaurantes en Constantine (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripbase.com/destinations/constantine-algeria/venues/",
+     "title": "Constantine venues (Tripbase)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.tripadvisor.com/Restaurants-g734459-Constantine_Constantine_Province.html",
+     "title": "Restaurants in Constantine (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a",
+      "w7b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -16826,8 +17310,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -16835,7 +17319,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: traditional algerian. Rating text shown on list page — Restaurant Guru: 4.9 (503 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: traditional algerian. Rating text shown on list page — Restaurant Guru: 4.9 (503 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Tripbase (traditional restaurant, 9.5) and Tripadvisor ('Kaadet Zman Traditional Restaurant') both list it, independent of Restaurant Guru. Probably the same place as dz-constantine-qaadat-zman-lil-makoulat-wal-halawiyat-taqlidiya (9 rue des Frères Neghigroud); no address was found to prove it, so it is kept separate for a human check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-legend-of-tandoor",
@@ -16906,7 +17398,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: indian, thai. Rating text shown on list page — Restaurant Guru: 4.8 (89 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: indian, thai. Rating text shown on list page — Restaurant Guru: 4.8 (89 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-frenchy",
@@ -16976,7 +17476,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant, coffee house. Rating text shown on list page — Restaurant Guru: 4.8 (80 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant, coffee house. Rating text shown on list page — Restaurant Guru: 4.8 (80 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found for this Restaurant Guru 'Frenchy' listing (Constantine, 80 votes). It may be the same as dz-constantine-frenchy-constantine (El Khroub, with Facebook FrenchyDz), but the two Restaurant Guru listings have different ratings, so they are kept apart for a human check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-chef-chinois",
@@ -17042,7 +17550,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: chinese, seafood. Rating text shown on list page — Restaurant Guru: 3.6 (20 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: chinese, seafood. Rating text shown on list page — Restaurant Guru: 3.6 (20 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-qada-zman-llmakwlat-altqlydya",
@@ -17116,7 +17632,15 @@
    "notes": "Cuisine/type on list page: traditional algerian. Rating text shown on list page — Restaurant Guru: 3.6 (42 votes). [wave 3]",
    "name_alt": {
     "ar": "قعدة زمان للمأكولات التقليدية"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found. Its Restaurant Guru page gives Hay El Wafa (حي الوفاء تحت الدائرة الجديدة) with a map point near 36.257, 6.711, in the El Khroub area, so it is NOT the same place as the old-town Kaadat Zmen / Qaadat Zman at 9 rue des Frères Neghigroud; keep both. Location not set because the only source is the same site as the existing one.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-paradise-food-constantine",
@@ -17184,7 +17708,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant, pizzeria. Rating text shown on list page — Restaurant Guru: 3.4 (11 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant, pizzeria. Rating text shown on list page — Restaurant Guru: 3.4 (11 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-el-amel",
@@ -17247,7 +17779,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.4 (16 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.4 (16 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-panozzo-eden-25",
@@ -17315,7 +17855,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant, pizzeria. Rating text shown on list page — Restaurant Guru: 3.3 (16 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant, pizzeria. Rating text shown on list page — Restaurant Guru: 3.3 (16 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-tunisian-chapati-restaurant",
@@ -17380,7 +17928,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: tunisian. Rating text shown on list page — Restaurant Guru: 3.3 (27 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: tunisian. Rating text shown on list page — Restaurant Guru: 3.3 (27 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found. Its Restaurant Guru page places it at 9J43+Q6X, Rue Ghemri Kamel, central Constantine, so it is a different place from dz-constantine-chapati-tunisienne-el-khroub.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-pizzeria-adel",
@@ -17445,7 +18001,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.2 (22 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.2 (22 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-25-coffee-latino",
@@ -17515,7 +18079,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: coffee house, restaurant. Rating text shown on list page — Restaurant Guru: 3.2 (17 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: coffee house, restaurant. Rating text shown on list page — Restaurant Guru: 3.2 (17 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-grillades-hamza-chwa-top-brachma",
@@ -17665,7 +18237,15 @@
    "notes": "Cuisine/type on list page: restaurant (levantine). Rating text shown on list page — Restaurant Guru: 2.6 (32 votes). [wave 3]",
    "name_alt": {
     "ar": "مطعم كرم الشام"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-fast-food-le-coq-d-or",
@@ -17817,7 +18397,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: italian. Rating text shown on list page — Restaurant Guru: 3.0 (3 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: italian. Rating text shown on list page — Restaurant Guru: 3.0 (3 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-twenty-five",
@@ -17966,7 +18554,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (46 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (46 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-la-casa-bakery",
@@ -18031,7 +18627,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: bakery. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: bakery. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-tchicos",
@@ -18186,7 +18790,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: desserts. Rating text shown on list page — Restaurant Guru: (33 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: desserts. Rating text shown on list page — Restaurant Guru: (33 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-casa-mia",
@@ -18336,7 +18948,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 2.5 (105 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 2.5 (105 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found. Possibly related to dz-constantine-master-chef-el-khroub, but the two Restaurant Guru listings differ (105 vs 20 votes), so no duplicate is claimed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-dar-el-baida",
@@ -18371,15 +18991,21 @@
      "title": "Restaurant Guru — Restaurantes en Constantine (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripbase.com/destinations/constantine-algeria/venues/",
+     "title": "Constantine venues (Tripbase)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -18389,8 +19015,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -18399,7 +19025,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: (25 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: (25 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Tripbase's Constantine venues page (independent of Restaurant Guru) lists DAR EL BAIDA as a restaurant (7.3).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-lokkie",
@@ -18467,7 +19101,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: (68 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: (68 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mshawy-iqbal-and-blal",
@@ -18535,7 +19177,15 @@
    "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Restaurant Guru: 4.0 (4 votes). [wave 3]",
    "name_alt": {
     "ar": "مشاوي إقبال عند بلال"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-patisserie-slim",
@@ -18603,7 +19253,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: patisserie. Rating text shown on list page — Restaurant Guru: 3.8 (46 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: patisserie. Rating text shown on list page — Restaurant Guru: 3.8 (46 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-afif-mqha-afyf",
@@ -18669,7 +19327,15 @@
    "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (3 votes). [wave 3]",
    "name_alt": {
     "ar": "مقهى عفيف"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mshawy-slwma-sallouma-grillades",
@@ -18742,7 +19408,15 @@
    "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Restaurant Guru: 3.0 (24 votes). [wave 3]",
    "name_alt": {
     "ar": "مشاوي سلومة"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-sabri-belbey",
@@ -18889,7 +19563,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (101 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (101 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-pablo",
@@ -18957,7 +19639,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: (10 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: (10 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-magical-fried-chicken",
@@ -19027,7 +19717,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 2.2 (95 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 2.2 (95 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-genova",
@@ -19090,7 +19788,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (1 vote). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (1 vote). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mqha-alryady",
@@ -19156,7 +19862,15 @@
    "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (3 votes). [wave 3]",
    "name_alt": {
     "ar": "مقهى الرياضي"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-cafe-club-chicha-the-king",
@@ -19221,7 +19935,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: café, shisha. Rating text shown on list page — Restaurant Guru: (2 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: café, shisha. Rating text shown on list page — Restaurant Guru: (2 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-beinsport",
@@ -19284,7 +20006,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (3 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (3 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mqha-alanwar",
@@ -19350,7 +20080,15 @@
    "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (3 votes). [wave 3]",
    "name_alt": {
     "ar": "مقهى الأنوار"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-terminal-cafe",
@@ -19413,7 +20151,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (4 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (4 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-la-fontaine",
@@ -19476,7 +20222,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-coffee",
@@ -19539,7 +20293,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: 2.9 (20 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: 2.9 (20 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mo-ka-coffee-food",
@@ -19710,7 +20472,15 @@
    "notes": "Cuisine/type on list page: desserts. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]",
    "name_alt": {
     "ar": "مملكة مليك"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-qlb-allwz-albtha",
@@ -19861,7 +20631,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: juice/café. Rating text shown on list page — Restaurant Guru: (5 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: juice/café. Rating text shown on list page — Restaurant Guru: (5 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mastella-food",
@@ -19926,7 +20704,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (13 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (13 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-kasdal-pizza",
@@ -19991,7 +20777,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.1 (11 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.1 (11 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-la-diligenza-food",
@@ -20028,15 +20822,21 @@
      "title": "Restaurant Guru — Restaurantes en Constantine (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripbase.com/destinations/constantine-algeria/venues/",
+     "title": "Constantine venues (Tripbase)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -20052,8 +20852,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -20061,7 +20861,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 2.6 (50 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 2.6 (50 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Tripbase's Constantine venues page (independent of Restaurant Guru) lists La Diligenza Food (casual pizza eatery, 7.7).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mega-pizza-boussouf",
@@ -20219,7 +21027,15 @@
    "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (299 votes). [wave 3]",
    "name_alt": {
     "ar": "بيزيريا الأصدقاء"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mega-pizza-sidi-mabrouk",
@@ -20477,7 +21293,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (23 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (23 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-king-of-beans-mlk-allwbya",
@@ -20550,7 +21374,15 @@
    "notes": "Cuisine/type on list page: Restaurant (traditional, lobia). Rating text shown on list page — Restaurant Guru: 3.1 (18). [wave 3]",
    "name_alt": {
     "ar": "ملك اللوبيا"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-seven-lunch",
@@ -20613,7 +21445,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.1 (15). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.1 (15). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mtam-w-mshawy-albhja",
@@ -20686,7 +21526,15 @@
    "notes": "Cuisine/type on list page: Restaurant, grill. Rating text shown on list page — Restaurant Guru: 3 (36). [wave 3]",
    "name_alt": {
     "ar": "مطعم و مشاوي البهجة"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-rais",
@@ -20836,7 +21684,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant, grill. Rating text shown on list page — Restaurant Guru: 2.7 (28). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant, grill. Rating text shown on list page — Restaurant Guru: 2.7 (28). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-the-club-constantine",
@@ -20901,7 +21757,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Club, Restaurant, Coffee house. Rating text shown on list page — Restaurant Guru: 2.6 (19). [wave 3]"
+   "notes": "Cuisine/type on list page: Club, Restaurant, Coffee house. Rating text shown on list page — Restaurant Guru: 2.6 (19). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mtam-albyk-1",
@@ -20936,15 +21800,21 @@
      "title": "Restaurant Guru — Restaurantes en Constantine (list page 2)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://nz.trip.com/restaurant/algeria/constantine/detail/Al%20Baik-19853419",
+     "title": "Al Baik, Constantine (Trip.com)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -20954,8 +21824,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -20967,7 +21837,15 @@
    "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 2.5 (14). [wave 3]",
    "name_alt": {
     "ar": "مطعم البيك"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "A Trip.com restaurant page titled 'Al Baik' under Constantine (independent of Restaurant Guru) appeared in search; the page itself blocks fetching, so only its title and city were seen. Al Baik is the transliteration of البيك; the '1' suggests a branch, so the match is probable, not certain.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-yamal-alsham",
@@ -25911,7 +26789,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Winrouh: Très bien, 4.0/5 (95 avis); Winrouh: Très bien (95 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Winrouh: Très bien, 4.0/5 (95 avis); Winrouh: Très bien (95 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-capucine-constantine-patisserie-viennoiserie",
@@ -25979,7 +26865,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: patisserie. Rating text shown on list page — Winrouh: Bien, 4.3/5 (5 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: patisserie. Rating text shown on list page — Winrouh: Bien, 4.3/5 (5 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-la-boule-de-neige",
@@ -26465,7 +27359,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: café, shisha. Rating text shown on list page — Winrouh: Bien, 5.0/5 (1 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: café, shisha. Rating text shown on list page — Winrouh: Bien, 5.0/5 (1 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-point-virgule",
@@ -26663,7 +27565,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: patisserie, bakery. Rating text shown on list page — Winrouh: Bien, 4.6/5 (4 avis); Winrouh: 4.6 (4 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: patisserie, bakery. Rating text shown on list page — Winrouh: Bien, 4.6/5 (4 avis); Winrouh: 4.6 (4 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-magic-machawi-grillades",
@@ -26928,7 +27838,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: patisserie. Rating text shown on list page — Winrouh: Bien, 3.8/5 (5 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: patisserie. Rating text shown on list page — Winrouh: Bien, 3.8/5 (5 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-villa-freres",
@@ -27184,7 +28102,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-dar-el-bey",
@@ -27323,7 +28249,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: patisserie. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: patisserie. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-la-cresta",
@@ -27998,7 +28932,7 @@
    "record_type": "permanent_venue",
    "city": "constantine",
    "wilaya": "Constantine",
-   "neighbourhood": null,
+   "neighbourhood": "El Khroub",
    "address": null,
    "location": {
     "lat": null,
@@ -28025,15 +28959,21 @@
      "title": "Winrouh — Restaurants pas cher à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/Cafe-Maracana-El-Khroub",
+     "title": "Café Maracana, El Khroub (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -28046,11 +28986,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -28058,7 +29004,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Winrouh: Bien, 3.8/5 (5 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Winrouh: Bien, 3.8/5 (5 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected neighbourhood: None -> 'El Khroub'. Restaurant Guru lists Café Maracana under El Khroub (34 votes), independent of Winrouh. Neighbourhood set to El Khroub from that listing; Winrouh gives only the wilaya.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-boulefkhad",
@@ -28239,7 +29193,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: brunch, café. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: brunch, café. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-road-66-lounge",
@@ -29824,7 +30786,7 @@
    "record_type": "recurring_event",
    "city": "constantine",
    "wilaya": "Constantine",
-   "neighbourhood": "Constantine",
+   "neighbourhood": "Théâtre régional Mohamed Tahar-Fergani (city centre)",
    "address": null,
    "location": {
     "lat": 36.365,
@@ -29953,6 +30915,12 @@
      "wave": 7,
      "verdict": "enriched",
      "note": "Horizons says the 10th edition opened 1 April 2024 at the Théâtre régional Mohamed Tahar-Fergani de Constantine (1–5 April); AllAfrica reports the 11th edition opening in late June 2025. Independent of the Radio Algérie source. Dates vary by year.",
+     "on": "2027-01-01"
+    },
+    {
+     "wave": 7,
+     "verdict": "corrected",
+     "note": "corrected neighbourhood: 'Constantine' -> 'Théâtre régional Mohamed Tahar-Fergani (city centre)'. round-1 correction that the first apply skipped because the field was already filled",
      "on": "2027-01-01"
     }
    ]

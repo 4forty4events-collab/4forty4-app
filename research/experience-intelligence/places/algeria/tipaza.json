@@ -1909,13 +1909,20 @@
      "title": "Hotel Ben Aouda & Spa — Hoteles.com",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://uk.trip.com/hotels/tipasa-hotel-detail-112316460/hotel-ben-aouda-and-spa",
+     "title": "Hotel Ben Aouda & Spa, Tipasa (Trip.com listing, seen in search results)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "bena"
+      "w7a"
      ]
     },
     "facilities": {
@@ -1927,14 +1934,22 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "spa access for non-residents"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com (a separate booking group from the record's Hotels.com/Expedia listing) also lists Hotel Ben Aouda & Spa in Tipasa. Only the search-result title was seen, not the page's details. No official site found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-fontaine-dor",
@@ -2942,26 +2957,41 @@
      "title": "Visiter Tipaza — Routard",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://maghrebemergent.news/fr/tipasa-le-barrage-de-boukerdane-atteint-un-seuil-critique/",
+     "title": "Tipasa : le barrage de Boukerdane atteint un seuil critique (Maghreb Émergent, seen in search results)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "rttp"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "permitted activities"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Maghreb Émergent (independent of Routard) reports on the Boukerdane dam in Tipasa, and several Blida University theses study the Boukourdane dam in Tipaza wilaya. It is a drinking-water reservoir: the article title says its level reached a critical threshold, so water-based leisure may be limited. It is listed as nature_park on Routard's word only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-aloha-vibes",
@@ -4623,7 +4653,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru score 2.4 (71 votes). Not the La Turquoise in Aïn Taya (Algiers) that appears in Wanderlog's Algiers list. [wave 2]"
+   "notes": "Restaurant Guru score 2.4 (71 votes). Not the La Turquoise in Aïn Taya (Algiers) that appears in Wanderlog's Algiers list. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent found. The Trip.com 'La Turquoise Hotel & Restaurant' (filed under Tipasa) matches a Wanderlog place of the same name at Aïn Taya, Algiers (36.7923, 3.3067), so the Tipaza placement may be a misfiling. This needs a local check before the record is kept.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-hotel-lalla-foughala",
@@ -4833,7 +4871,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Single listing found; spa and sea view taken from the property name only. [wave 2]"
+   "notes": "Single listing found; spa and sea view taken from the property name only. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group copies (Hotels.com, Travelocity, Orbitz, Wotif) and a Sembo resale page were found. Nothing independent, and no address or official page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-hotel-cesaree-cherchell",
@@ -7667,7 +7713,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: grey pebbles, no facilities, clear water, public, usually deserted. Beachsearcher places it about 550 m from Damous. [wave 2]"
+   "notes": "Beachsearcher features: grey pebbles, no facilities, clear water, public, usually deserted. Beachsearcher places it about 550 m from Damous. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Found only on Beachsearcher (the record's source). Sandee's 'La Cave Plage' is at Sidi Abderrahmane, Chlef, a different beach.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-tighza",
@@ -7781,7 +7835,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: natural, rocky shore and seabed, clear water, busy in season. Beachsearcher distance 2.1 mi from Damous; commune not stated. [wave 2]"
+   "notes": "Beachsearcher features: natural, rocky shore and seabed, clear water, busy in season. Beachsearcher distance 2.1 mi from Damous; commune not stated. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Found only on Beachsearcher (the record's source), which places it about 1.8 km from Sidi El Kassadi.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-sidi-brahim",
@@ -8637,7 +8699,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Single directory listing; facilities unknown. [wave 2]"
+   "notes": "Single directory listing; facilities unknown. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Found only on Sandee (the record's source).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-bleu-tipaza",
@@ -8856,14 +8926,20 @@
      "title": "Damous: plages les plus proches - Beachsearcher (fetched)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://sandee.com/algeria/tipaza/tipaza/elbelg-beach",
+     "title": "Elbelg Beach, Tipaza (Sandee)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -8878,8 +8954,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -8887,7 +8963,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: small beige pebbles, water-sport rentals, good for paddleboard, busy in season. Restaurant Guru also lists a 'Restaurant Étoilé de Mer Elbeldj' (score 2.0), not recorded. [wave 2]"
+   "notes": "Beachsearcher features: small beige pebbles, water-sport rentals, good for paddleboard, busy in season. Restaurant Guru also lists a 'Restaurant Étoilé de Mer Elbeldj' (score 2.0), not recorded. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Sandee (independent of Beachsearcher) lists 'Elbelg Beach' in Tipaza, about 8 mi west of Akouali beach, which matches El Beldj on the Chenoua side. The 2005 PAC coastal report also names El Beldj as the main settlement on the north shore of the Chenoua massif.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-carroubier-tipaza",
@@ -9001,7 +9085,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: deserted, natural, rocky shore and seabed, public. About 63 km from Damous (Tipaza area); commune not stated. [wave 2]"
+   "notes": "Beachsearcher features: deserted, natural, rocky shore and seabed, public. About 63 km from Damous (Tipaza area); commune not stated. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Found only on Beachsearcher (the record's source), whose Tipaza list places it about 940 m from 'Village Taline'. It is not in Sandee's nearby lists. It should not be confused with 'Plage Azeffoun Le Caroubier' in Tizi Ouzou.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-kouali-tipaza",
@@ -9012,9 +9104,10 @@
    "neighbourhood": "Tipaza centre / port",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.590612,
+    "lng": 2.492984,
+    "precision": "approximate",
+    "source_id": "w7a"
    },
    "primary_category": "beach",
    "secondary_categories": [],
@@ -9084,18 +9177,27 @@
      "title": "Damous: plages les plus proches - Beachsearcher (fetched)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://sandee.com/algeria/tipaza/tipaza/akouali-beach",
+     "title": "Akouali Beach, Tipaza (Sandee)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
-     "status": "unknown"
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -9106,8 +9208,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -9115,7 +9217,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: beige sand and stones, good for swimming, natural, clear water, public. Placed at Tipaza east by Beachsearcher distance (about 71 km from Damous); coordinates not set. [wave 2]"
+   "notes": "Beachsearcher features: beige sand and stones, good for swimming, natural, clear water, public. Placed at Tipaza east by Beachsearcher distance (about 71 km from Damous); coordinates not set. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Sandee (independent of Beachsearcher) lists Akouali Beach in Tipaza: a long sandy beach about 0.6 mi from the C.E.T. complex. Coordinates come from its plus code HFRV+65X (8F84HFRV+65X), east of Tipaza town, which fits Beachsearcher's 'Tipaza east'. Sandee's facility details contradict each other, so none are recorded.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-cap-colombi",
@@ -9198,6 +9308,13 @@
      "title": "Damous: plages les plus proches - Beachsearcher (fetched)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://sandee.com/algeria/chlef/el-marsa/cap-colombi-beach",
+     "title": "Cap Colombi Beach, El Marsa, Chlef (Sandee)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
@@ -9229,7 +9346,20 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: beige sand and stones, natural, deserted, public. About 69 km from Damous; commune not stated. [wave 2]"
+   "notes": "Beachsearcher features: beige sand and stones, natural, deserted, public. About 69 km from Damous; commune not stated. [wave 2]",
+   "rejected": {
+    "reason": "Wrong province. Sandee places Cap Colombi Beach in El Marsa, wilaya of Chlef, at plus code CWXQ+9Q (decodes to about 36.448, 0.939), roughly 60 km west of Damous and outside Tipaza wilaya. Beachsearcher only gave a distance from Damous, and its Tipaza beach list does not include it.",
+    "wave": 7,
+    "on": "2027-01-01"
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "rejected",
+     "note": "Wrong province. Sandee places Cap Colombi Beach in El Marsa, wilaya of Chlef, at plus code CWXQ+9Q (decodes to about 36.448, 0.939), roughly 60 km west of Damous and outside Tipaza wilaya. Beachsearcher only gave a distance from Damous, and its Tipaza beach list does not include it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-bouharoune",
@@ -9237,7 +9367,7 @@
    "record_type": "natural_site",
    "city": "tipaza",
    "wilaya": "Tipaza",
-   "neighbourhood": null,
+   "neighbourhood": "Bou Haroun",
    "address": null,
    "location": {
     "lat": null,
@@ -9312,14 +9442,20 @@
      "title": "Damous: plages les plus proches - Beachsearcher (fetched)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://sandee.com/algeria/tipaza/haouch-ben-said/plage-bouharoune",
+     "title": "Plage Bouharoune, Haouch Ben Said, Tipaza (Sandee)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -9334,8 +9470,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -9343,7 +9479,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: beige sand and stones, good for swimming, natural, clear water, busy in season. Bou Haroun is not a harvest-grid district. [wave 2]"
+   "notes": "Beachsearcher features: beige sand and stones, good for swimming, natural, clear water, busy in season. Bou Haroun is not a harvest-grid district. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected neighbourhood: None -> 'Bou Haroun'. Sandee (independent of Beachsearcher) lists 'Plage Bouharoune' (Haouch Ben Said) and a separate 'Bouharoune Beach' (Bouharoun), both about 9 mi east of Akouali beach in Tipaza. Beachsearcher's own list puts Plage Bouharoune about 850 m from Bou Haroun, so the neighbourhood is set to Bou Haroun.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-sidi-boumaaza",
@@ -9457,7 +9601,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: beige sand, sandy seabed, natural, public, easy access. About 87 km from Damous, i.e. the Bou Haroun / Bou Ismaïl stretch; commune not stated. [wave 2]"
+   "notes": "Beachsearcher features: beige sand, sandy seabed, natural, public, easy access. About 87 km from Damous, i.e. the Bou Haroun / Bou Ismaïl stretch; commune not stated. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Found only on Beachsearcher (the record's source), whose Tipaza list places it about 700 m from Bou Ismaïl, so the neighbourhood is probably Bou Ismaïl. Nothing independent was found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-port-des-mines-gouraya",
@@ -9563,7 +9715,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Horizons mentions Les Mines (near Gouraya) as a hiking site; the beach itself is from Sandee only. [wave 2]"
+   "notes": "Horizons mentions Les Mines (near Gouraya) as a hiking site; the beach itself is from Sandee only. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the record's own sources were found (Sandee for the beach, Horizons for the nearby Les Mines hiking site). Beachsearcher shows 'Rocher Plat' only as a locality.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-small-canoe-gouraya",
@@ -9662,7 +9822,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Single directory listing; facilities unknown. [wave 2]"
+   "notes": "Single directory listing; facilities unknown. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Found only on Sandee (the record's source). The English name looks machine-translated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-gounini-hadjret-en-nouss",
@@ -9760,7 +9928,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Single directory listing; facilities unknown. [wave 2]"
+   "notes": "Single directory listing; facilities unknown. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Found only on Sandee (the record's source). It is not in Beachsearcher's Tipaza list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-menaceur-mountains",
@@ -9768,12 +9944,13 @@
    "record_type": "natural_site",
    "city": "tipaza",
    "wilaya": "Tipaza",
-   "neighbourhood": null,
+   "neighbourhood": "Menaceur",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.492,
+    "lng": 2.220774,
+    "precision": "approximate",
+    "source_id": "w7a"
    },
    "primary_category": "hiking",
    "secondary_categories": [],
@@ -9834,17 +10011,27 @@
      "title": "Tourisme de montagne à Tipasa : un déclic nommé randonnée - Horizons (fetched, 2 Jan 2026)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Menaceur",
+     "title": "Menaceur (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
-     "status": "unknown"
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -9854,8 +10041,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "trail names",
@@ -9866,7 +10053,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Same article: Mont Chenoua hikes often end with a lunch cooked by a local woman; Aghbal (Dahra, above Gouraya) has a new 40-bed youth hostel for hikers. [wave 2]"
+   "notes": "Same article: Mont Chenoua hikes often end with a lunch cooked by a local woman; Aghbal (Dahra, above Gouraya) has a new 40-bed youth hostel for hikers. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected neighbourhood: None -> 'Menaceur'. Wikipedia (independent of Horizons) describes Menaceur as a commune in Tipaza province about 100 km west of Algiers, with nearby mountains Zabrir, el Pic, Boumaad and Tizi Franco. The coordinates are the commune's, from Wikipedia, so they are approximate for the hiking area.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-maison-de-la-culture-de-tipaza",
@@ -10483,7 +10678,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities",
@@ -10491,7 +10686,15 @@
      "current development status"
     ]
    },
-   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]"
+   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No official order or other page for a Saïdia recreational forest found. Only the 2018 Algérie360 article. The record's coordinates are a wilaya-centre placeholder.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-foret-recreative-de-bouzar",
@@ -10587,7 +10790,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities",
@@ -10595,7 +10798,15 @@
      "current development status"
     ]
    },
-   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]"
+   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the 2018 Algérie360 article found. The coordinates are a placeholder.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-foret-recreative-de-ouradmdane",
@@ -10668,13 +10879,20 @@
      "title": "Tipaza: À propos des forêts récréatives - Algérie360 (2018)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://faolex.fao.org/docs/pdf/Alg172454.pdf",
+     "title": "Arrêtés du 27 septembre 2017 portant détermination des forêts récréatives Si Ouramdhane (Sidi Ghilès) et Sidi Slimane Est (Hadjout), wilaya de Tipaza (JORADP n° 72, 13 Dec 2017, via FAOLEX)",
+     "type": "government",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -10689,9 +10907,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities",
@@ -10699,7 +10917,15 @@
      "current development status"
     ]
    },
-   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]"
+   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Ministerial order of 27 Sep 2017 (Official Journal no. 72) designates the 'Si Ouramdhane' recreational forest, about 13.2 ha, in the commune of Sidi Ghilès, wilaya of Tipaza. The official spelling is Si Ouramdhane; the record's 'Ouradmdane' looks like a typo and the name should be corrected.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-foret-recreative-de-sidi-bouzid",
@@ -10795,7 +11021,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities",
@@ -10803,7 +11029,15 @@
      "current development status"
     ]
    },
-   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]"
+   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the 2018 Algérie360 article found. The coordinates are a placeholder.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-foret-recreative-de-berbessa",
@@ -10899,7 +11133,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities",
@@ -10907,7 +11141,15 @@
      "current development status"
     ]
    },
-   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]"
+   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the 2018 Algérie360 article found. The coordinates are a placeholder.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-foret-recreative-de-sidi-abdelhak",
@@ -11003,7 +11245,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities",
@@ -11011,7 +11253,15 @@
      "current development status"
     ]
    },
-   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]"
+   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the 2018 Algérie360 article found. The coordinates are a placeholder.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-foret-recreative-de-si-slimane",
@@ -11084,13 +11334,20 @@
      "title": "Tipaza: À propos des forêts récréatives - Algérie360 (2018)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://faolex.fao.org/docs/pdf/Alg172454.pdf",
+     "title": "Arrêtés du 27 septembre 2017 portant détermination des forêts récréatives Si Ouramdhane (Sidi Ghilès) et Sidi Slimane Est (Hadjout), wilaya de Tipaza (JORADP n° 72, 13 Dec 2017, via FAOLEX)",
+     "type": "government",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -11105,9 +11362,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities",
@@ -11115,7 +11372,15 @@
      "current development status"
     ]
    },
-   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. Covers Si Slimane Est and Ouest. [wave 3]"
+   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. Covers Si Slimane Est and Ouest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Ministerial order of 27 Sep 2017 (Official Journal no. 72, 13 Dec 2017) designates the 'Sidi Slimane Est' recreational forest, about 24.6 ha, in the commune of Hadjout, wilaya of Tipaza. Independent of the Algérie360 source. It covers Si Slimane Est; the order names no Ouest section.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-foret-recreative-de-bourouis",
@@ -11211,7 +11476,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities",
@@ -11219,7 +11484,15 @@
      "current development status"
     ]
    },
-   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]"
+   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the 2018 Algérie360 article found. The coordinates are a placeholder.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-foret-recreative-de-si-hassane",
@@ -11315,7 +11588,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities",
@@ -11323,7 +11596,15 @@
      "current development status"
     ]
    },
-   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]"
+   "notes": "Listed in a 2018 press article on Tipaza's 15 recreational forests. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent found. A Blida thesis names forêts domaniales 'Taghzout Hassane' (Gouraya) and 'Tarzout Hassen' (Cherchell area), which may or may not be the same forest. The coordinates are a placeholder.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-tipaza-horses",
@@ -16741,14 +17022,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the Algérie360 source found in French or Arabic.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-plage-mer-et-soleil",
@@ -16847,14 +17136,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "Described just east of Cherchell (Algérie360, 2013). [wave 3]"
+   "notes": "Described just east of Cherchell (Algérie360, 2013). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the 2013 Algérie360 article found. The name may refer to a private concession rather than a named public beach.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-plage-ain-tagourait",
@@ -16953,14 +17250,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]"
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent names a beach called 'Aïn Tagourait'. Sandee lists a 'Swiss Beach' in Aïn Tagourait, and Beachsearcher uses Aïn Tagourait only as a locality.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-hotel-yassine",
@@ -17034,6 +17339,13 @@
      "title": "Tipasa hotels with pool (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.travelocity.com/Tipasa-Hotels-YASSINE.h108724862.Hotel-Information",
+     "title": "YASSINE, Tipasa: 'Entire apartment' (Travelocity/Hotels.com listing titles, seen in search results)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
@@ -17059,7 +17371,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -17067,7 +17379,20 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "rejected": {
+    "reason": "Not a hotel. The Expedia-group property 'YASSINE' in Tipasa (the record's source) is listed as 'Entire apartment · Private host' on Hotels.com, Travelocity, Orbitz and Ebookers, and Trip.com lists only 'Yassine'. It is a private holiday apartment, not a hotel or leisure venue. No hotel of that name ",
+    "wave": 7,
+    "on": "2027-01-01"
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "rejected",
+     "note": "Not a hotel. The Expedia-group property 'YASSINE' in Tipasa (the record's source) is listed as 'Entire apartment · Private host' on Hotels.com, Travelocity, Orbitz and Ebookers, and Trip.com lists only 'Yassine'. It is a private holiday apartment, not a hotel or leisure venue. No hotel of that name was found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-jawla-kayak-tipasa",
@@ -18099,7 +18424,7 @@
     "lng": null,
     "precision": "unknown"
    },
-   "primary_category": "other",
+   "primary_category": "hotel",
    "secondary_categories": [
     "hotel",
     "restaurant"
@@ -18157,13 +18482,28 @@
      "title": "CET Tourist Complex in Tipaza: Exceptional Musical Performances Every Weekend (Dzair Tube, 5 May 2025)",
      "type": "publication",
      "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/tourisme-club-med-gerera-le-complexe-touristique-tipasa-village/",
+     "title": "Tourisme : Club Med gérera le complexe touristique Tipasa Village (Algérie360, seen in search results)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.algerie360.com/egt-tipasa-un-fleuron-du-tourisme-balneaire-qui-renoue-avec-la-croissance/",
+     "title": "EGT Tipasa : Un fleuron du tourisme balnéaire qui renoue avec la croissance (Algérie360, seen in search results)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -18182,8 +18522,8 @@
    },
    "verification": {
     "last_verified": "2027-01-01",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "whether weekly evenings continue",
      "exact location in Tipaza",
@@ -18192,7 +18532,15 @@
      "current operation"
     ]
    },
-   "notes": "Article (5 May 2025) says the Tourism Management Foundation of Tipaza organised weekly artistic evenings in the complex's grand hall, with performances by Nawel Iskander, and that the complex also offers food. No days, times or prices given. Classified as other: one 2025 article on weekly evenings does not show a regular live-music programme today. [wave 6]"
+   "notes": "Article (5 May 2025) says the Tourism Management Foundation of Tipaza organised weekly artistic evenings in the complex's grand hall, with performances by Nawel Iskander, and that the complex also offers food. No days, times or prices given. Classified as other: one 2025 article on weekly evenings does not show a regular live-music programme today. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected primary_category: 'other' -> 'hotel'. Algérie360 (independent of Dzair Tube) covers the 'complexe touristique Tipasa Village' run by EGT Tipasa, the state seaside tourism company. Dzair Tube's August 2026 articles report that the CET resort reopened for the 2026 season. Category corrected from other to hotel: it is a seaside tourist complex with accommodation, like the Corne d'Or and Mat",
+     "on": "2027-01-01"
+    }
+   ]
   }
  ],
  "waves": [

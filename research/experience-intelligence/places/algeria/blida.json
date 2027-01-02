@@ -1178,7 +1178,7 @@
    "record_type": "heritage_site",
    "city": "blida",
    "wilaya": "Blida",
-   "neighbourhood": "Arcades of Place du 1er Novembre",
+   "neighbourhood": "Place du 1er-Novembre (ex-place Ettout)",
    "address": null,
    "location": {
     "lat": 36.47,
@@ -1326,6 +1326,12 @@
      "wave": 7,
      "verdict": "enriched",
      "note": "Algérie360 article (Oct 2017, updated 2019) describes the Mauguin printing house and bookshop at place du 1er-Novembre (place Ettout), Blida, founded 1857 by Alexandre Mauguin, restarting under new managers. Independent of the TSA reportage. It is a working printer/bookshop, not a museum; no visitin",
+     "on": "2027-01-01"
+    },
+    {
+     "wave": 7,
+     "verdict": "corrected",
+     "note": "corrected neighbourhood: 'Arcades of Place du 1er Novembre' -> 'Place du 1er-Novembre (ex-place Ettout)'. round-1 correction that the first apply skipped because the field was already filled",
      "on": "2027-01-01"
     }
    ]

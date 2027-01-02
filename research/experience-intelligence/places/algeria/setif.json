@@ -17306,7 +17306,7 @@
    "record_type": "heritage_site",
    "city": "setif",
    "wilaya": "Sétif",
-   "neighbourhood": "Aïn El Kebira",
+   "neighbourhood": "Beni Aziz (Beni Aziz district)",
    "address": null,
    "location": {
     "lat": 36.47,
@@ -17426,6 +17426,12 @@
      "wave": 7,
      "verdict": "enriched",
      "note": "Wikipedia's own article on Ikjan (with scholarly references: Encyclopédie berbère, Halm 1996, 2024–25 journal studies of the archaeological site) places it near Beni Aziz, in Beni Aziz district of Sétif Province, at 36.47000, 5.65694, on a plateau about 983 m up near the N7 road. The record's 'Aïn E",
+     "on": "2027-01-01"
+    },
+    {
+     "wave": 7,
+     "verdict": "corrected",
+     "note": "corrected neighbourhood: 'Aïn El Kebira' -> 'Beni Aziz (Beni Aziz district)'. round-1 correction that the first apply skipped because the field was already filled",
      "on": "2027-01-01"
     }
    ]

@@ -1,28 +1,29 @@
 {
  "generated": "2027-01-01",
- "unique_places": 4397,
- "duplicates_marked": 24,
- "independently_verified": 974,
+ "unique_places": 4390,
+ "duplicates_marked": 31,
+ "independently_verified": 1092,
  "by_confidence": {
   "high": 223,
-  "medium": 1244,
-  "low": 2930
+  "medium": 1362,
+  "low": 2805
  },
- "possibly_closed": 24,
+ "possibly_closed": 22,
  "with_published_hours": 337,
  "with_hours_from_official_source": 63,
- "with_coordinates": 1779,
- "with_exact_coordinates": 282,
+ "with_coordinates": 1782,
+ "with_exact_coordinates": 284,
  "with_sourced_price_dzd": 108,
  "with_website": 82,
  "with_social_link": 265,
  "with_licensed_image": 0,
- "investigated_by_enrichment": 1272,
+ "investigated_by_enrichment": 1790,
  "enrichment_verdicts": {
-  "enriched": 268,
-  "not_found": 556,
-  "confirmed": 189,
+  "enriched": 279,
+  "not_found": 956,
+  "confirmed": 296,
   "closed": 8,
+  "corrected": 10,
   "new_record": 253,
   "recategorised": 1
  },
@@ -42,7 +43,7 @@
    "activities": 31,
    "stays": 19,
    "nightlife": 9,
-   "dining": 120,
+   "dining": 119,
    "cafes": 12
   },
   "bejaia": {
@@ -50,7 +51,7 @@
    "culture": 33,
    "stays": 24,
    "activities": 20,
-   "dining": 163,
+   "dining": 162,
    "cafes": 113,
    "nightlife": 8
   },
@@ -83,7 +84,7 @@
    "stays": 10,
    "nightlife": 18,
    "cafes": 60,
-   "dining": 159,
+   "dining": 156,
    "activities": 19
   },
   "djanet": {
@@ -133,10 +134,10 @@
   "tipaza": {
    "culture": 31,
    "outdoors": 42,
-   "stays": 8,
+   "stays": 9,
    "dining": 61,
    "cafes": 12,
-   "activities": 11
+   "activities": 10
   },
   "tizi-ouzou": {
    "outdoors": 34,
@@ -163,8 +164,8 @@
   "ar": 416
  },
  "outings": {
-  "partially_verified": 107,
-  "unverified": 15,
+  "partially_verified": 108,
+  "unverified": 14,
   "verified": 24
  }
 }

@@ -3444,13 +3444,28 @@
      "title": "Petit Futé - restaurants à Constantine",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/annaba/fruits-de-mer",
+     "title": "Fruits de mer à Annaba (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide (Trip.com)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "price": {
@@ -3465,11 +3480,17 @@
       "s1"
      ],
      "note": "pin from Purday existing catalogue row"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "still operating",
@@ -3477,7 +3498,15 @@
      "menu prices"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh lists Restaurant La Caravelle in Annaba (seafood, €€€) and Trip.com's Annaba guide lists it at Rue Frères Saadane, matching the record's address. The existing source was a Petit Futé Constantine page; Annaba is confirmed as the city. Primary category stays restaurant (seafood).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-le-pecheur",
@@ -3489,8 +3518,8 @@
    "record_type": "permanent_venue",
    "city": "annaba",
    "wilaya": "Annaba",
-   "neighbourhood": "About 1.3 km from the Sheraton",
-   "address": null,
+   "neighbourhood": "Port de pêche (Avant-port)",
+   "address": "Port de Pêche, 1 Rue de l'Avant Port, 23000 Annaba",
    "location": {
     "lat": null,
     "lng": null,
@@ -3553,20 +3582,38 @@
      "title": "Dining at Sheraton Annaba Hotel (official)",
      "type": "official_site",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide (Trip.com)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "listed on Marriott page as nearby dining"
+      "w7a"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -3575,7 +3622,15 @@
      "prices"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected neighbourhood: 'About 1.3 km from the Sheraton' -> 'Port de pêche (Avant-port)'; address: None -> \"Port de Pêche, 1 Rue de l'Avant Port, 23000 Annaba\". Trip.com's Annaba guide (independent of Marriott's page) lists Le Pecheur at Port de Pêche, 1 Rue de l'Avant Port, 23000 Annaba. Neighbourhood set to fishing port / Avant-port; address added.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-dar-el-bey",
@@ -3649,19 +3704,27 @@
      "title": "Dining at Sheraton Annaba Hotel (official)",
      "type": "official_site",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g1071600-d13392941-Reviews-Dar_El_Bey-Annaba_Annaba_Province.html",
+     "title": "Dar El Bey, Annaba – Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
+      "w7a",
       "s1"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -3669,7 +3732,15 @@
      "prices"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Tripadvisor's Annaba restaurants list (fetched 2027-01-01) as 'Dar El Bey' (Italian, 1 review). The Sheraton Annaba (Marriott) dining page lists it under 'More options nearby', 3.6 km from the hotel, as Italian cuisine 'in the heart of Annaba', open for dinner: it is not a Sheraton outlet and that page is not the restaurant's own, so confidence stays medium.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-sunstar-coffee",
@@ -3753,20 +3824,26 @@
      "title": "Hotel El Mountazah - Expedia",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/annaba/internationale",
+     "title": "Internationale à Annaba (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -3774,7 +3851,15 @@
      "whether it is a chain with several branches"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh (independent of the Marriott/Expedia mentions) lists Sunstar Coffee in Annaba, cuisine Internationale, €€. No address given.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-el-kala-national-park",
@@ -3968,15 +4053,20 @@
      "title": "El Bouni travel guide - Trip.com",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g1071600-d7656080-Reviews-Bigben_Town-Annaba_Annaba_Province.html",
+     "title": "Bigben Town, Annaba – Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2",
-      "s3"
+      "w7a"
      ]
     },
     "location": {
@@ -3995,8 +4085,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -4004,7 +4094,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Tripadvisor's Annaba restaurants list (fetched 2027-01-01) as 'Bigben Town' (Moroccan, Pizza, 7 reviews). Tripadvisor is a separate site from Trip.com, though Trip.com's Annaba food pages may draw on the same listing data; no opening status or date of latest review checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-la-potiniere",
@@ -4075,14 +4173,20 @@
      "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g1071600-d1211798-Reviews-La_Potiniere-Annaba_Annaba_Province.html",
+     "title": "La Potiniere, Annaba – Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -4094,8 +4198,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -4103,7 +4207,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Tripadvisor's Annaba restaurants list (fetched 2027-01-01) as 'La Potiniere' (Pub, Diner, 13 reviews). Tripadvisor is a separate site from Trip.com, though Trip.com's Annaba food pages may draw on the same listing data; no opening status or date of latest review checked. Neighbourhood 'Centre-ville' not checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-l-olivier-seraidi",
@@ -4190,14 +4302,20 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g1071600-d6167330-Reviews-L_olivier-Annaba_Annaba_Province.html",
+     "title": "L'olivier, Annaba – Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -4207,8 +4325,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -4216,7 +4334,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2] [also listed by dz-annaba-restaurant-l-olivier]"
+   "notes": "[wave 2] [also listed by dz-annaba-restaurant-l-olivier]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Tripadvisor's Annaba restaurants list (fetched 2027-01-01) as \"L'olivier\" (French, American, 53 reviews); a Tripadvisor photo on the listing is titled 'Restaurant l'olivier Séraidi' (seen in search), which supports the Seraïdi location. Independent of the Restaurant Guru and Trip.com sources.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-la-renaissance",
@@ -4289,14 +4415,20 @@
      "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g1071600-d4308862-Reviews-La_Renaissance-Annaba_Annaba_Province.html",
+     "title": "La Renaissance, Annaba – Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -4308,8 +4440,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -4317,7 +4449,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Tripadvisor's Annaba restaurants list (fetched 2027-01-01) as 'La Renaissance' (French, Mediterranean, 53 reviews). Tripadvisor is a separate site from Trip.com, though Trip.com's Annaba food pages may draw on the same listing data; no opening status or date of latest review checked. Corniche location not checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-pizzeria-mediterraneenne",
@@ -4391,14 +4531,20 @@
      "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g1071600-d5929547-Reviews-Pizzeria_Mediterraneenne-Annaba_Annaba_Province.html",
+     "title": "Pizzeria Mediterraneenne, Annaba – Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "price": {
@@ -4407,8 +4553,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -4416,7 +4562,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Tripadvisor's Annaba restaurants list (fetched 2027-01-01) as 'Pizzeria Mediterraneenne' (Pizza, 2 reviews). Tripadvisor is a separate site from Trip.com, though Trip.com's Annaba food pages may draw on the same listing data; no opening status or date of latest review checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-amadeus",
@@ -4489,14 +4643,20 @@
      "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g1071600-d4567287-Reviews-Amadeus-Annaba_Annaba_Province.html",
+     "title": "Amadeus, Annaba – Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -4508,8 +4668,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -4517,7 +4677,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Tripadvisor's Annaba restaurants list (fetched 2027-01-01) as 'Amadeus' (French, 18 reviews). Tripadvisor is a separate site from Trip.com, though Trip.com's Annaba food pages may draw on the same listing data; no opening status or date of latest review checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-pacha-corniche",
@@ -4602,15 +4770,20 @@
      "title": "El Bouni travel guide - Trip.com",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g1071600-d5929550-Reviews-Pacha_Corniche-Annaba_Annaba_Province.html",
+     "title": "Pacha Corniche, Annaba – Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2",
-      "s3"
+      "w7a"
      ]
     },
     "location": {
@@ -4622,8 +4795,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -4631,7 +4804,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Tripadvisor's Annaba restaurants list (fetched 2027-01-01) as 'Pacha Corniche' (6 reviews). Tripadvisor is a separate site from Trip.com, though Trip.com's Annaba food pages may draw on the same listing data; no opening status or date of latest review checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-l-hipponois",
@@ -4714,15 +4895,20 @@
      "title": "Sidi Amar travel guide - Trip.com",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/people/Restaurant-lhipponois/100067823231669/",
+     "title": "Restaurant l'hipponois (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2",
-      "s3"
+      "w7a"
      ]
     },
     "price": {
@@ -4733,8 +4919,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -4742,7 +4928,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook page 'Restaurant l'hipponois' found in an Annaba restaurant search (page title seen in search; page itself not readable); 'hipponois' is the demonym of Annaba (Hippo). Independent of Trip.com. City not in the title, so local check advised.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-brown-burger",
@@ -4819,20 +5013,26 @@
      "title": "El Bouni travel guide - Trip.com",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/Brownannaba/",
+     "title": "Brown Burger (Facebook, /Brownannaba)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -4840,7 +5040,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook page 'Brown Burger' at /Brownannaba found in an Annaba burger search (page title seen in search; page itself not readable); independent of Trip.com. Activity date not seen.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-british-food",
@@ -4923,7 +5131,15 @@
      "address"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found only Trip.com pages for British Food Annaba (existing source type); nothing independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-safsaf",
@@ -4993,20 +5209,26 @@
      "title": "Safsaf Hotel - Expedia",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g1071600-d1211803-Reviews-Restaurant_SafSaf-Annaba_Annaba_Province.html",
+     "title": "Restaurant SafSaf, Annaba – Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -5014,7 +5236,15 @@
      "current operation"
     ]
    },
-   "notes": "Link between Restaurant SafSaf and Safsaf Hotel is unconfirmed. [wave 2]"
+   "notes": "Link between Restaurant SafSaf and Safsaf Hotel is unconfirmed. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Tripadvisor's Annaba restaurants list (fetched 2027-01-01) as 'Restaurant SafSaf' (7 reviews). Independent of the Trip.com Sidi Amar page and the Expedia Safsaf Hotel page; Sidi Amar location not checked on Tripadvisor.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-flash-back-pizza",
@@ -5123,7 +5353,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches (FR/EN) found only the Real Journey Travels page (the record's own source); it is not on Tripadvisor's Annaba list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-el-walima",
@@ -5186,19 +5424,34 @@
      "title": "El Walima Annaba (search result)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/annaba",
+     "title": "Restaurants à Annaba (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://m.facebook.com/103332277739597/photos/a.104019601004198/205605627512261/?type=3",
+     "title": "Restaurant el Walima Annaba (Facebook photo post)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "cuisine",
@@ -5206,7 +5459,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh (independent of Restaurant Guru) lists El Walima in Annaba, Algérien traditionnel, €€. No address given. A Facebook photo post from 'Restaurant el Walima Annaba' (plat du jour: couscous tunisien au mérou) also appeared in search.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-goodness-plus",
@@ -5269,19 +5530,34 @@
      "title": "Goodness + (search result)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/annaba/internationale",
+     "title": "Internationale à Annaba (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.instagram.com/goodness_plus_annaba/",
+     "title": "GOODNESS PLUS FAMILY ANNABA (Instagram)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "category",
@@ -5289,7 +5565,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh (independent of Restaurant Guru) lists Goodness+ in Annaba, cuisine Internationale, €€. No address given. Instagram 'GOODNESS PLUS FAMILY ANNABA' (burgers) also found (title seen in search).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-le-saint",
@@ -5385,7 +5669,15 @@
      "city confirmation"
     ]
    },
-   "notes": "Lonely Planet page does not name the city; Annaba inferred from the distances to Hippo Regius it lists. Listing may be old. [wave 2]"
+   "notes": "Lonely Planet page does not name the city; Annaba inferred from the distances to Hippo Regius it lists. Listing may be old. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found only the Lonely Planet listing (existing source); nothing independent, and the city remains inferred.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-casanova-cafe",
@@ -5483,7 +5775,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found only Trip.com pages and unrelated 'Casanova Coffee' pages; nothing independent tying it to Sidi Amar.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-ammar-coffeeshop",
@@ -5569,7 +5869,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found only Trip.com and the unrelated coffee brand 'Cafés Ammar'; nothing independent for an El Hadjar coffee shop.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-cafe-amar-oued-el-aneb",
@@ -5652,7 +5960,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found nothing beyond Trip.com for Café Amar in Oued El Aneb.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-d-and-k-lounge",
@@ -13173,7 +13489,15 @@
    "notes": "Cuisine/type on list page: tunisian. Rating text shown on list page — Restaurant Guru: 4.9 (769 votes). [wave 3]",
    "name_alt": {
     "ar": "مطعم طبرقة"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page for مطعم طبرقة in Annaba beyond Restaurant Guru (searches returned Tabarka, Tunisia). Possibly the same business as dz-annaba-restaurant-tabarka-annaba-2 (Tunisian/pizzeria, Cours de la Révolution, Winrouh) or a sister branch; not resolved.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-le-baroque",
@@ -13244,7 +13568,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: tunisian, italian. Rating text shown on list page — Restaurant Guru: 4.8 (206 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: tunisian, italian. Rating text shown on list page — Restaurant Guru: 4.8 (206 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook pages named Le Baroque found (e.g. Lafayette) are not tied to Annaba; nothing independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-le-jasmin",
@@ -13440,15 +13772,29 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.instagram.com/diyarbakir_restaurant_/",
+     "title": "Diyarbakır Turkish Restaurant, Annaba (Instagram)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.facebook.com/p/Diyarbakir-Turkish-Restaurant-61559829802926/",
+     "title": "Diyarbakir Turkish Restaurant (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a",
+      "w7b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -13464,8 +13810,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -13473,7 +13819,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: turkish. Rating text shown on list page — Restaurant Guru: 4.2 (118 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: turkish. Rating text shown on list page — Restaurant Guru: 4.2 (118 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Instagram account 'Diyarbakır Turkish Restaurant, Annaba' and a Facebook page of the same name (page title seen in search; page itself not readable); independent of Restaurant Guru.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-thaisty-crousty-annaba",
@@ -13543,7 +13897,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: thai. Rating text shown on list page — Restaurant Guru: 4.0 (69 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: thai. Rating text shown on list page — Restaurant Guru: 4.0 (69 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only a national Instagram account 'Thaisty.dz' found (the brand also has a Tlemcen outlet); no page for the Annaba outlet.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-bourek-annabi",
@@ -13578,15 +13940,29 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/annaba",
+     "title": "Restaurants à Annaba (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.facebook.com/p/Bourek-Annabi-100064897964881/",
+     "title": "Bourek Annabi (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a",
+      "w7b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -13602,8 +13978,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -13611,7 +13987,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: bourek, local. Rating text shown on list page — Restaurant Guru: 4.0 (162 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: bourek, local. Rating text shown on list page — Restaurant Guru: 4.0 (162 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh (independent of Restaurant Guru) lists Bourek Annabi in Annaba as Pâtisserie & Boulangerie, €. No address given. A Facebook page named Bourek Annabi also appeared in an Annaba search (city not in its title).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mtam-sydy-bwsayd",
@@ -13679,7 +14063,16 @@
    "notes": "Cuisine/type on list page: restaurant, fast food. Rating text shown on list page — Restaurant Guru: 3.9 (18 votes). [wave 3]",
    "name_alt": {
     "ar": "مطعم سيدي بوسعيد"
-   }
+   },
+   "duplicate_of": "dz-annaba-restaurant-sidi-bousaid",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-annaba-restaurant-sidi-bousaid",
+     "note": "مطعم سيدي بوسعيد is the Arabic name of Restaurant Sidi Bousaid Annaba; both records come from Restaurant Guru Annaba list pages, and the restaurant's own Facebook/Instagram carry both names. Keep dz-annaba-restaurant-sidi-bousaid.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-fiizo",
@@ -13828,7 +14221,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: 3.6 (75 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: 3.6 (75 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "A Facebook page 'Restaurant La Marina' appeared in an Annaba search but names no city (common name); not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-chez-baby",
@@ -13896,7 +14297,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.6 (17 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.6 (17 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-khaimat-ouled-azouz-khyma-awlad-azwz",
@@ -14044,7 +14453,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.4 (14 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.4 (14 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Pages named Pizza Mania found are in other countries; nothing tied to Annaba.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mtam-albyk",
@@ -14110,7 +14527,15 @@
    "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.4 (17 votes). [wave 3]",
    "name_alt": {
     "ar": "مطعم البيك"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-bourek-le-doyen",
@@ -14178,7 +14603,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: bourek. Rating text shown on list page — Restaurant Guru: 3.3 (24 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: bourek. Rating text shown on list page — Restaurant Guru: 3.3 (24 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-draidi",
@@ -14248,7 +14681,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: american fast food. Rating text shown on list page — Restaurant Guru: 3.2 (19 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: american fast food. Rating text shown on list page — Restaurant Guru: 3.2 (19 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-sultan-corniche",
@@ -14483,15 +14924,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/Zoneburgersannaba/",
+     "title": "Zone Burgers (Facebook, /Zoneburgersannaba)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -14507,8 +14954,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -14516,7 +14963,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 3.6 (22 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 3.6 (22 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook page 'Zone Burgers' at /Zoneburgersannaba (page title seen in search; page itself not readable); independent of Restaurant Guru.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-riz-os",
@@ -14584,7 +15039,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.5 (20 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.5 (20 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-burger-corner",
@@ -14621,15 +15084,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.instagram.com/burgercorner23/",
+     "title": "Burger Corner (Instagram, @burgercorner23)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -14645,8 +15114,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -14654,7 +15123,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: burgers, halal. Rating text shown on list page — Restaurant Guru: 2.4 (32 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: burgers, halal. Rating text shown on list page — Restaurant Guru: 2.4 (32 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Instagram account @burgercorner23 (23 = Annaba wilaya code) found in an Annaba search (page title seen in search; page itself not readable); independent of Restaurant Guru.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-texmex",
@@ -14717,7 +15194,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: tex-mex. Rating text shown on list page — Restaurant Guru: (16 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: tex-mex. Rating text shown on list page — Restaurant Guru: (16 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-kskad-lbnan",
@@ -14791,7 +15276,15 @@
    "notes": "Cuisine/type on list page: grill (lebanese). Rating text shown on list page — Restaurant Guru: (106 votes). [wave 3]",
    "name_alt": {
     "ar": "كسكاد لبنان"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook page 'مطعم كسكاد لبنان' appeared in an Annaba Arabic search, but its title names no city; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-bar-restaurant-le-grand-bleu",
@@ -14859,7 +15352,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant, bar. Rating text shown on list page — Restaurant Guru: 2.4 (30 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant, bar. Rating text shown on list page — Restaurant Guru: 2.4 (30 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Several Facebook pages named Le Grand Bleu exist (a poissonnerie, a Zemmouri beach complex, a car wash); none tied to Annaba in its title. A 'Poissonnerie Le Grand Bleu et Poissonnerie le Petit Bleu' page may be related.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-the-chic-n",
@@ -14896,15 +15397,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/p/The-Chicn-23-100069835856716/",
+     "title": "The Chic'n 23 (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -14920,8 +15427,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -14929,7 +15436,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (36 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (36 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook page 'The Chic'n 23' (23 = Annaba wilaya code) found in an Annaba fast-food search (page title seen in search; page itself not readable); independent of Restaurant Guru. Activity date not seen.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-taco-tacos",
@@ -14994,7 +15509,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (20 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (20 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-pizza-rio",
@@ -15059,7 +15582,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Several Facebook pages named Pizza Rio exist, none tied to Annaba; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-santiago-food",
@@ -15124,7 +15655,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (8 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (8 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "A Facebook page 'Santiago Food' appeared in an Annaba search but names no city; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-bourek-amar-yezza",
@@ -15161,15 +15700,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/annaba/pizzeria",
+     "title": "Pizzeria à Annaba (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -15185,8 +15730,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -15194,7 +15739,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: bourek, pizza. Rating text shown on list page — Restaurant Guru: 2.3 (96 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: bourek, pizza. Rating text shown on list page — Restaurant Guru: 2.3 (96 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh (independent of Restaurant Guru) lists Bourek Amar Yezza in Annaba under Pizzeria, €€. No address given.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-american-snacks",
@@ -15231,15 +15784,29 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/annaba/fast-food",
+     "title": "Fast Food à Annaba (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.facebook.com/Americansnacks23/",
+     "title": "American Snacks (Facebook, /Americansnacks23)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a",
+      "w7b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -15255,8 +15822,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -15264,7 +15831,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.5 (20 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.5 (20 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh (independent of Restaurant Guru) lists American Snacks in Annaba, Fast Food, €. No address given. Facebook page /Americansnacks23 (23 = Annaba code) also appeared in search.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-red-pepper",
@@ -15411,7 +15986,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 3.2 (29 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 3.2 (29 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "A Facebook page 'Burgista' (/burgista) appeared in Annaba searches but names no city; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-shwa-naym",
@@ -15484,7 +16067,15 @@
    "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Restaurant Guru: 3.1 (15 votes). [wave 3]",
    "name_alt": {
     "ar": "شواء نعيم"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-quickline",
@@ -15554,7 +16145,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.1 (57 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.1 (57 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-planete-burger",
@@ -15624,7 +16223,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 3.0 (21 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 3.0 (21 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "A Facebook page 'Planete burger' appeared in an Annaba search but names no city; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-fast-food-sindbad",
@@ -15694,7 +16301,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 2.1 (46 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 2.1 (46 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-patisserie-telepherique",
@@ -15762,7 +16377,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: patisserie. Rating text shown on list page — Restaurant Guru: (13 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: patisserie. Rating text shown on list page — Restaurant Guru: (13 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook page 'Pâtisserie \"Telepherique\"' appeared in an Annaba search, but its title names no city (several Algerian cities have a téléphérique); not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-el-mexicano",
@@ -15827,7 +16450,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: mexican. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: mexican. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-jaguar-food",
@@ -15897,7 +16528,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.6 (71 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.6 (71 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook pages 'Jaguar FOOD' appeared in an Annaba search but name no city; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mega-pizza",
@@ -15967,7 +16606,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.5 (553 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.5 (553 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for a plain 'Méga Pizza'. Annaba has Méga Pizza Saint Cloud and Méga Pizza Centre Ville (both separate records with Facebook pages); this Restaurant Guru entry (553 votes) is probably one of those branches, but which one could not be shown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-gaadet-ezman",
@@ -16004,15 +16651,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/GaadetezzmanAnnaba/",
+     "title": "Gaadet Ezzman (Facebook, /GaadetezzmanAnnaba)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -16028,8 +16681,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -16037,7 +16690,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: traditional. Rating text shown on list page — Restaurant Guru: 3.4 (33 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: traditional. Rating text shown on list page — Restaurant Guru: 3.4 (33 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook page 'Gaadet Ezzman' at /GaadetezzmanAnnaba (page title seen in search; page itself not readable); independent of Restaurant Guru.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-poissonnerie-et-restaurant-el-bahja",
@@ -16107,7 +16768,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (46 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (46 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "A Facebook page 'Restaurant el Bahja' appeared in an Annaba search but names no city; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-msmka-mshawy-almyna",
@@ -16266,7 +16935,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (169 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (169 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram 'Restaurant/Café La Perle' appeared in an Annaba search but name no city (common name); not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-poissonnerie-l-avant-port",
@@ -16343,7 +17020,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood.  [wave 3]"
+   "notes": "Cuisine/type on list page: seafood.  [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-poissonnerie-bouna",
@@ -16413,7 +17098,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood.  [wave 3]"
+   "notes": "Cuisine/type on list page: seafood.  [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-le-216",
@@ -16448,15 +17141,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/annaba/mediterraneen",
+     "title": "Méditerranéen à Annaba (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -16466,8 +17165,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -16476,7 +17175,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.2 (120 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.2 (120 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh (independent of Restaurant Guru) lists Le 216 in Annaba as Méditerranéen, €. No address given.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-petit-bleu",
@@ -16541,7 +17248,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: mediterranean, algerian. Rating text shown on list page — Restaurant Guru: (1 vote). [wave 3]"
+   "notes": "Cuisine/type on list page: mediterranean, algerian. Rating text shown on list page — Restaurant Guru: (1 vote). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "A Facebook page 'Poissonnerie Le Grand Bleu et Poissonnerie le Petit Bleu' (no city in title) suggests Petit Bleu and Le Grand Bleu may be linked fishmongers; not tied to Annaba, so not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-takoul-tahssel",
@@ -16611,7 +17326,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (8 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (8 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-mama-saliha",
@@ -16676,7 +17399,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (3 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (3 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-nassim-ali-jouanou",
@@ -16744,7 +17475,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 2.6 (39 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 2.6 (39 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mtam-altwna-alanyda",
@@ -16817,7 +17556,15 @@
    "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (10 votes). [wave 3]",
    "name_alt": {
     "ar": "مطعم التونة العنيدة"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-el-cherif",
@@ -16854,15 +17601,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.instagram.com/elcherif_annaba/",
+     "title": "La terrasse de El Cherif (@elcherif_annaba) (Instagram)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -16878,8 +17631,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -16887,7 +17640,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 2.7 (33 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 2.7 (33 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Instagram account 'La terrasse de El Cherif' (@elcherif_annaba) (page title seen in search; page itself not readable); independent of Restaurant Guru. Restaurant Guru types it as pizza.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-la-tranche-23",
@@ -16957,7 +17718,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 2.4 (18 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 2.4 (18 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-patron-food",
@@ -17022,7 +17791,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (18 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (18 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-le-rouge-gorge-pizza-fast-food",
@@ -17092,7 +17869,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (12 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (12 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-la-casa-del-food",
@@ -17129,15 +17914,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/LaCass23/",
+     "title": "La Casa Del Food (@LaCass23) (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -17147,8 +17938,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -17157,7 +17948,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (13 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (13 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook page 'La Casa Del Food (@LaCass23)' (23 = Annaba wilaya code) found in an Annaba search (page title seen in search; page itself not readable); independent of Restaurant Guru. Other pages with the same name exist elsewhere (e.g. Condé), so local check advised.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-homies-pizza",
@@ -17227,7 +18026,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (7 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "A Facebook page 'homies.pizza' appeared in an Annaba search but names no city; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-pizzeria-la-carree",
@@ -17292,7 +18099,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (9 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (9 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-pizza-fougasse",
@@ -17357,7 +18172,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (5 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (5 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-fast-food-chez-nadjib",
@@ -17422,7 +18245,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (3 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (3 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mtam-alshaf-khlyl",
@@ -17490,7 +18321,15 @@
    "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (6 votes). [wave 3]",
    "name_alt": {
     "ar": "مطعم الشاف خليل"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mtam-sybws-and-abd-alnwr",
@@ -17556,7 +18395,15 @@
    "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.1 (11 votes). [wave 3]",
    "name_alt": {
     "ar": "مطعم سيبوس عند عبد النور"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-fast-food-mourad",
@@ -17621,7 +18468,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Fast food. Rating text shown on list page — Restaurant Guru: 3.1 (12 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Fast food. Rating text shown on list page — Restaurant Guru: 3.1 (12 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-copa-cabana",
@@ -17684,7 +18539,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.1 (17 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.1 (17 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Many 'Copa Cabana' pages exist (one in Ksar Hellal, Tunisia); none tied to Annaba.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mega-pizza-centre-ville",
@@ -17845,7 +18708,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3 (40 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3 (40 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-bbq-house-grillade-chez-lili-et-maman",
@@ -17913,7 +18784,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Barbecue. Rating text shown on list page — Restaurant Guru: 3 (61 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Barbecue. Rating text shown on list page — Restaurant Guru: 3 (61 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-the-kim",
@@ -17981,7 +18860,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3 (18 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3 (18 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-uncle-s-burger-zaafrania",
@@ -18155,7 +19042,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 2.9 (16 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 2.9 (16 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-eucalyptus-annaba",
@@ -18356,15 +19251,21 @@
      "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/p/Slow-Food-Annaba-61551595786135/",
+     "title": "Slow Food Annaba (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -18380,8 +19281,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -18389,7 +19290,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 2.9 (20 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 2.9 (20 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook page 'Slow Food Annaba' (page title seen in search; page itself not readable); independent of Restaurant Guru. Activity date not seen.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-ksar-carthage",
@@ -18457,7 +19366,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 2.9 (30 votes). [wave 3]"
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 2.9 (30 votes). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "A Facebook page 'مطعم قصر قرطاج - restaurant ksar carthage' exists but its title names no city; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mshawy-hlb",
@@ -19136,7 +20053,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant.  [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant.  [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for Zoom (Saint-Cloud, Annaba) beyond Winrouh; not on Tripadvisor's Annaba list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-la-criee",
@@ -19206,7 +20131,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant (seafood).  [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant (seafood).  [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook page 'La Criée' (@lacriee.restaurants) appeared in an Annaba search but names no city (common name); not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-beldi",
@@ -19274,7 +20207,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant.  [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant.  [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "An Instagram 'Beldi Restaurant' appeared in an Annaba search but names no city (common name); not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-l-atelier-du-chef",
@@ -19342,7 +20283,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant.  [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant.  [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Several 'L'Atelier du Chef' pages exist (common name), none tied to Annaba in the title; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-ouadfrcha",
@@ -19405,7 +20354,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Winrouh: Très bien (9 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Winrouh: Très bien (9 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-el-arabi",
@@ -19468,7 +20425,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Winrouh: Bien (95 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Winrouh: Bien (95 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mille-sapori",
@@ -19531,7 +20496,15 @@
      "price"
     ]
    },
-   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Winrouh: 4.8 (5 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Winrouh: 4.8 (5 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-donatella",
@@ -19568,15 +20541,29 @@
      "title": "Winrouh — Restaurants à Annaba (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.instagram.com/donatella.annaba/",
+     "title": "restaurant Donatella Annaba (Instagram)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.facebook.com/p/Donatella-Annaba-61556238010967/",
+     "title": "Donatella Annaba (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a",
+      "w7b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -19592,8 +20579,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -19601,7 +20588,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: italian. Rating text shown on list page — Winrouh: Bien (109 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: italian. Rating text shown on list page — Winrouh: Bien (109 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Instagram 'restaurant Donatella Annaba' and Facebook 'Donatella Annaba' (page title seen in search; page itself not readable); independent of Winrouh. Another Facebook page for Donatella has 'lacaroube23' in its address, hinting at La Caroube, not set.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-machaoui-el-boustane",
@@ -19640,15 +20635,29 @@
      "title": "Winrouh — Restaurants à Annaba (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/machaouielboustane",
+     "title": "Machaoui El Boustane (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.instagram.com/machaouielboustane/",
+     "title": "Machaoui El Boustane (Instagram)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a",
+      "w7b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -19664,8 +20673,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -19673,7 +20682,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: traditional algerian, grill. Rating text shown on list page — Winrouh: Très bien (7 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: traditional algerian, grill. Rating text shown on list page — Winrouh: Très bien (7 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook and Instagram accounts with the exact name 'Machaoui El Boustane' found in an Annaba restaurant search (page title seen in search; page itself not readable); independent of Winrouh. City not in the titles.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-tabarka-annaba-2",
@@ -19795,15 +20812,21 @@
      "title": "Winrouh — Restaurants à Annaba (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/chapati.annaba/",
+     "title": "Chapati Annaba laurier-rose (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -19819,8 +20842,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -19828,7 +20851,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Winrouh: Très bien (36 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Winrouh: Très bien (36 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook page 'Chapati Annaba laurier-rose' (page title seen in search; page itself not readable); independent of Winrouh. The page name suggests the Laurier-Rose area but this was not checked, so neighbourhood is not set.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-le-castanea",
@@ -19899,7 +20930,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: traditional algerian.  [wave 3]"
+   "notes": "Cuisine/type on list page: traditional algerian.  [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "A Facebook page 'Le Castanea' appeared in an Annaba search but names no city; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-nassim-la-caroube",
@@ -19977,7 +21016,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: traditional algerian.  [wave 3]"
+   "notes": "Cuisine/type on list page: traditional algerian.  [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches in French and Arabic found nothing for Restaurant Nassim at La Caroube beyond Winrouh; not on Tripadvisor's Annaba list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-lala-torkia-restaurant",
@@ -20048,7 +21095,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: traditional algerian.  [wave 3]"
+   "notes": "Cuisine/type on list page: traditional algerian.  [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook/Instagram-restricted and open web searches (FR/AR/EN) with the name and Annaba found nothing independent of the existing directory listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-manar-el-cham",
@@ -20087,15 +21142,21 @@
      "title": "Winrouh — Algérien traditionnel à Annaba (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/manaralsham23/",
+     "title": "منار الشام عنابة Manar Al-Sham (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -20111,8 +21172,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -20120,7 +21181,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: traditional algerian, syrian.  [wave 3]"
+   "notes": "Cuisine/type on list page: traditional algerian, syrian.  [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook page 'منار الشام عنابة Manar Al-Sham' (/manaralsham23) (page title seen in search; page itself not readable); independent of Winrouh. Activity date not seen.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-citerne-hippone",
@@ -20937,7 +22006,15 @@
      "operating status"
     ]
    },
-   "notes": "Wave 5 ar-east stream. [wave 5]"
+   "notes": "Wave 5 ar-east stream. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches (AR/FR) found only the restaurant's own Facebook page, which is the existing source; nothing independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-nassamat-seraidi-travel-ecofamily",
@@ -21646,7 +22723,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Winrouh (existing source) lists MechmoumElyasmine; FB/IG and web searches found nothing independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-melina-happiness-in-a-cup",
@@ -21722,13 +22807,20 @@
      "title": "Café & Desserts à Annaba (Winrouh)",
      "type": "directory",
      "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/melina.happiness.in.a.cup/",
+     "title": "Mélina Happiness in a Cup (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "price": {
@@ -21746,7 +22838,7 @@
    },
    "verification": {
     "last_verified": "2027-01-01",
-    "confidence": "low",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
@@ -21754,7 +22846,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook page with the exact name 'Mélina Happiness in a Cup' found in an Annaba café search (page title seen in search; page itself not readable); independent of Winrouh. City not in the title; an Instagram 'Melina coffee shop' also appeared.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-igloo-gelato",
@@ -21855,7 +22955,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook page 'Igloo Gelato' appeared in an Annaba gelato search, but its title names no city and a targeted search found nothing else; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-zoom-gelato",
@@ -21948,7 +23056,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2] Possible duplicate of dz-annaba-zoom-saint-cloud; kept because that record is typed restaurant. [wave 5]"
+   "notes": "[wave 5, ar-east2] Possible duplicate of dz-annaba-zoom-saint-cloud; kept because that record is typed restaurant. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Facebook page 'Zoom Gelato' appeared in an Annaba gelato search, but its title names no city. Possible duplicate of dz-annaba-zoom-saint-cloud (also Winrouh-sourced) remains unresolved.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-le-maestro-seraidi",
@@ -22038,7 +23154,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches (FR/AR/EN) found nothing for Le Maestro at Seraïdi beyond Restaurant Guru; not on Tripadvisor's Annaba list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-sultana-beach",
@@ -22143,7 +23267,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches (FR/AR/EN) found nothing for Sultana Beach at Seraïdi beyond Restaurant Guru; not on Tripadvisor's Annaba list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-atmosphere-gastronomie-et-plus-seraidi",
@@ -22232,7 +23364,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches (FR/AR/EN) found nothing for Atmosphère, Gastronomie & Plus at Seraïdi beyond Restaurant Guru; not on Tripadvisor's Annaba list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-jnan-el-bey-seraidi",
@@ -22325,7 +23465,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches (FR/AR/EN) found nothing for Jnan El Bey at Seraïdi beyond Restaurant Guru; not on Tripadvisor's Annaba list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-bar-es-safir",
@@ -22622,7 +23770,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "The record's only source is Evendo's page for a different venue (Bar es Safir); that page lists 'Casa del Rio' only as a nearby venue labelled 'Salon de thé Chicha & Restauration rapide', 2 km away, and elsewhere calls it a grill restaurant. No independent page found; category (tea room vs grill/fast food) is uncertain.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-sidi-bousaid",
@@ -22696,19 +23852,34 @@
      "title": "Restaurants in Annaba, page 3 (Restaurant Guru)",
      "type": "review_platform",
      "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.facebook.com/sidibousaid23/",
+     "title": "Restaurant Sidi Bousaid Annaba - مطعم (Facebook)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.instagram.com/restaurant_sidi_bousaid/",
+     "title": "Restaurant SidiBousaid Annaba (Instagram)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
     "last_verified": "2027-01-01",
-    "confidence": "low",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
@@ -22716,7 +23887,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Facebook page 'Restaurant Sidi Bousaid Annaba' and Instagram 'Restaurant SidiBousaid Annaba' with Tunisian and Algerian flags (page title seen in search; page itself not readable); independent of Restaurant Guru. Same place as dz-annaba-mtam-sydy-bwsayd (Arabic-name duplicate), which is marked duplicate_of this record.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-sekranin",

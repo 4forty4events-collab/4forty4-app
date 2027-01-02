@@ -32,6 +32,7 @@ for pf in sorted(glob.glob(os.path.join(sys.argv[1], '*.jsonl'))):
             s['id'] = n; idmap[sid] = n; have.add(n)
             if s['url'] not in {x['url'] for x in r['sources']}: r['sources'].append(s)
             else: idmap[sid] = next(x['id'] for x in r['sources'] if x['url'] == s['url'])
+        corr = []
         for k, val in (p.get('set') or {}).items():
             if k == 'location':
                 if val and PREC.get(val.get('precision'), 0) > PREC.get((r.get('location') or {}).get('precision'), 0) and val.get('lat') is not None:
@@ -43,6 +44,8 @@ for pf in sorted(glob.glob(os.path.join(sys.argv[1], '*.jsonl'))):
                 r[k] = cur
             elif k in ('atmosphere', 'suitable_for'):
                 r[k] = list(dict.fromkeys((r.get(k) or []) + (val or [])))
+            elif k in ('primary_category', 'neighbourhood', 'address') and not empty(val) and val != r.get(k):
+                corr.append(f"{k}: {r.get(k)!r} -> {val!r}"); r[k] = val
             elif empty(r.get(k)) and not empty(val):
                 r[k] = val
         for k, ev in (p.get('evidence') or {}).items():
@@ -62,7 +65,8 @@ for pf in sorted(glob.glob(os.path.join(sys.argv[1], '*.jsonl'))):
             r['duplicate_of'] = verdict.split(':', 1)[1]
         r['verification']['last_verified'] = '2027-01-01' if verdict in ('confirmed', 'enriched') else r['verification']['last_verified']
         inv = r.setdefault('investigations', [])
-        inv.append({'wave': WAVE, 'verdict': verdict or 'unknown', 'note': (p.get('note') or '')[:300], 'on': '2027-01-01'})
+        inv.append({'wave': WAVE, 'verdict': verdict or 'unknown', 'note': ((('corrected ' + '; '.join(corr) + '. ') if corr else '') + (p.get('note') or ''))[:400], 'on': '2027-01-01'})
+        if corr: stats['fields_corrected'] += len(corr)
         TYPE_FIX = {'press':'publication','news':'publication','academic':'publication','guide':'publication','booking':'review_platform','official':'official_site'}
         for s_ in r.get('sources', []): s_['type'] = TYPE_FIX.get(s_.get('type'), s_.get('type'))
         errs = list(v.iter_errors(r))

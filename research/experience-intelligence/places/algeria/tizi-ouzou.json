@@ -766,12 +766,13 @@
    "record_type": "natural_site",
    "city": "tizi-ouzou",
    "wilaya": "Tizi Ouzou",
-   "neighbourhood": "Djurdjura",
+   "neighbourhood": "Djurdjura (Ras Timédouine, below the Akouker ridges)",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.468806,
+    "lng": 4.152806,
+    "precision": "exact",
+    "source_id": "w7a"
    },
    "primary_category": "adventure",
    "secondary_categories": [],
@@ -837,28 +838,56 @@
      "title": "Massif du Djurdjura — Routard",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Anou_Ifflis",
+     "title": "Anou Ifflis (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://grottomap.org/entrance/TEmxXuZc/anou_ifflis_anu_n'iffis_gouffre_du_leopard",
+     "title": "Anou Ifflis [Anu n'Iffis] [Gouffre du Léopard] (Grottomap, seen in search results)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
+     "status": "verified",
+     "source_ids": [
+      "w7a",
+      "w7b"
+     ]
+    },
+    "location": {
      "status": "secondary",
      "source_ids": [
-      "rtd"
-     ],
-     "note": "Routard page notes it was generated with automated tools and edited"
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "depth figure",
      "access rules",
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected neighbourhood: 'Djurdjura' -> 'Djurdjura (Ras Timédouine, below the Akouker ridges)'. Wikipedia (independent of Routard) gives the cave's depth as 1,170 m, its entrance at about 2,150 m on the edge of the Ras Timédouine depression under the Akouker ridges, and its entrance coordinates. It is a narrow vertical shaft system, for expedition caving only and not for casual visitors. Grottomap",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-yakouren-forest",
@@ -1185,13 +1214,20 @@
      "title": "Hotels in Tizi Ouzou — Hotels.com",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://maghrebemergent.news/fr/lhotel-tamgout-de-yakouren-le-joyau-de-la-foret-rouvre-ses-portes-pour-un-sejour-au-calme-paradisiaque/",
+     "title": "L'Hôtel Tamgout de Yakouren, le joyau de la forêt rouvre ses portes (Maghreb Émergent, seen in search results)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "hottz"
+      "w7a"
      ]
     },
     "price": {
@@ -1203,15 +1239,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "facilities",
      "address"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Maghreb Émergent (independent of Hotels.com) reports that the Hôtel Tamgout in Yakouren forest has reopened. Only the headline was seen, so the reopening date is unknown. Expedia-group sites also list it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-tigzirt-roman-ruins",
@@ -1785,13 +1829,28 @@
      "title": "Hotels in Tizi Ouzou — Hotels.com",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.trip.com/hotels/tigzirt-hotel-detail-15905814/hotel-mizrana-tigzirt",
+     "title": "Hotel Mizrana Tigzirt (Trip.com, seen in search results)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://us.halalbooking.com/mizrana-hotel/p/401121",
+     "title": "Mizrana Hotel (HalalBooking, seen in search results)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "hottz"
+      "w7a",
+      "w7b"
      ]
     },
     "facilities": {
@@ -1803,16 +1862,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "bar access for non-residents",
      "alcohol service",
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com and HalalBooking (both outside the Expedia/Hotels.com group behind the record's source) list the Mizrana Hotel at Tigzirt. Only search-result titles were seen. The record's bars and pool details still rest on the Hotels.com listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-azeffoun-old-village",
@@ -2257,13 +2324,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "access road"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Tazaghart is not in Beachsearcher's 33-beach Azeffoun list or in Sandee's nearby lists. Only Routard names it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-ait-el-kaid",
@@ -2381,7 +2456,15 @@
      "coordinates"
     ]
    },
-   "notes": "About 3 km from Agouni Gueghrane; residents' privacy should be respected."
+   "notes": "About 3 km from Agouni Gueghrane; residents' privacy should be respected.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Algérie360 articles (same publisher as the record's source, including 'le village d'Ath El Kaïd se meurt') and unread academic PDFs were found. Nothing independent was confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-beni-yenni-silver",
@@ -2975,26 +3058,41 @@
      "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Tizi_Ouzou",
+     "title": "Tizi Ouzou (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "tyb"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "access path",
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Wikipedia (independent of Take Your Backpack) says Mount Belloua stands on the northern edge of Tizi Ouzou and rises to 850 m. It does not describe the view. No viewpoint coordinates found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-haute-ville-bordj",
@@ -3089,27 +3187,41 @@
      "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Tizi_Ouzou",
+     "title": "Tizi Ouzou (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "secondary",
      "source_ids": [
-      "ztz",
-      "tyb"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "whether the bordj is open",
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Wikipedia (independent of Zoom Algérie and Take Your Backpack) describes the old city of Tizi Ouzou, 'known as the High City', on the eastern slopes of Mount Belloua. It does not mention the Ottoman bordj or the 1720 date, so the fort details still rest on the record's own sources.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-central-market",
@@ -3224,13 +3336,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact streets",
      "market days"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source on the central market streets found. Wikipedia's Tizi Ouzou article does not mention markets.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-bouzeguene-villages",
@@ -3323,26 +3443,49 @@
      "title": "Bouzeguene — Routard",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://observalgerie.com/2021/04/13/societe/kabylie-azra-le-village-le-plus-propre-de-tizi-ouzou-en-images/",
+     "title": "Kabylie : Azra, le village le plus propre de Tizi Ouzou en images (Observ'Algérie, 13 Apr 2021)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.algerie360.com/environnement-sahel-village-remporte-le-prix-du-village-le-plus-propre-de-tizi-ouzou/",
+     "title": "Environnement : Sahel village remporte le prix du village le plus propre de Tizi Ouzou (Algérie360, seen in search results)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "rtbz"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "festival dates",
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Observ'Algérie and Algérie360 (both independent of Routard) report that the village of Sahel in Bouzeguene won the wilaya's cleanest-village prize in 2019. This supports the record's 'award-winning clean villages' description. The record covers a group of villages, not a single site.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-maison-sadoudi",
@@ -6633,7 +6776,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "exact location",
@@ -6642,7 +6785,15 @@
      "restaurant on site"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page for Hôtel Abzim found besides Petit Futé. Hotel directory pages for Tizi Ouzou did not show it by name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-thamaghra-park",
@@ -7141,14 +7292,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page for Sofia Park Tizi found besides Evendo.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-dina-parc",
@@ -7249,13 +7408,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found. The amusement park database RCDB has a 'Dino Parc', but it is in Bordj El Kiffan, Algiers, not Tizi Ouzou. Algérie360 reported plans for a hypermarket and leisure park in Tizi Ouzou without naming it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-flash-games",
@@ -7755,13 +7922,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "prices"
     ]
    },
-   "notes": "Evendo has two entries (Montagne de Makouda / Ach'rouf Oussiwan) at neighbouring plus codes; merged here. [wave 2]"
+   "notes": "Evendo has two entries (Montagne de Makouda / Ach'rouf Oussiwan) at neighbouring plus codes; merged here. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found only generic topographic and Wikipedia pages for Makouda, none naming Achrouf u Siwan.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-telepherique-tizi-ouzou",
@@ -9059,14 +9234,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Found only on Sandee (the record's source). Not in the Beachsearcher lists seen.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-feraoun-beach",
@@ -9270,14 +9453,20 @@
      "title": "Tigzirt Port: A Mediterranean Jewel (Evendo)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://observalgerie.com/2021/04/13/societe/kabylie-azra-le-village-le-plus-propre-de-tizi-ouzou-en-images/",
+     "title": "Kabylie : Azra, le village le plus propre de Tizi Ouzou en images (Observ'Algérie, 13 Apr 2021)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -9293,16 +9482,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Observ'Algérie (independent of Evendo) places Azra village in the coastal area of the commune of Tigzirt. It won first prize in the APW's 'Aïssat Rabah' cleanest-village contest (8th edition, ceremony 12 Apr 2021). It is a lived-in village, so visitors should respect residents.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-azeffoun-centre-beach",
@@ -9627,14 +9824,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Found only on Sandee (the record's own source, including the Sidi Klifa page's nearby list). Beachsearcher's Azeffoun list does not include it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-blerouna-beach",
@@ -9734,14 +9939,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Found only on Sandee (two entries, the record's own sources). Not in Beachsearcher's Azeffoun list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-sidi-khelifa-beach",
@@ -9749,7 +9962,7 @@
    "record_type": "natural_site",
    "city": "tizi-ouzou",
    "wilaya": "Tizi Ouzou",
-   "neighbourhood": "Azeffoun",
+   "neighbourhood": "Aït Chafâa (Azeffoun coast)",
    "address": null,
    "location": {
     "lat": 36.894,
@@ -9808,19 +10021,27 @@
      "title": "A Tigzirt et Azeffoun, les prix sont inabordables (Algérie360, 2016)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://sandee.com/algeria/tizi-ouzou/ait-chafaa/sidi-klifa-beach",
+     "title": "Sidi Klifa Beach, Aït Chafâa, Tizi Ouzou (Sandee)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
-     "status": "inference",
-     "source_ids": [],
-     "note": "Town or area centroid, not a surveyed pin"
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -9830,9 +10051,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "seasonal",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "current status",
      "exact location",
@@ -9840,7 +10061,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected neighbourhood: 'Azeffoun' -> 'Aït Chafâa (Azeffoun coast)'. Sandee (independent of Algérie360) lists Sidi Klifa Beach in the commune of Aït Chafâa, about 2.9 mi from P'tit Port beach and 5.6 mi from Azeffoun beach. It says there are no lifeguards, restrooms or food nearby. Coordinates come from its plus code VGM8+8M (8F86VGM8+8M). Neighbourhood corrected from Azeffoun to Aït Chafâa, the ",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-petit-paradis-beach",
@@ -10200,7 +10429,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "current operation",
      "current prices",
@@ -10208,7 +10437,15 @@
      "opening hours"
     ]
    },
-   "notes": "Newest dated evidence is 2016; operating status needs checking. [wave 2]"
+   "notes": "Newest dated evidence is 2016; operating status needs checking. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches for Hôtel Le Marin Azeffoun return only hotels of that name in France and the record's LiveTheWorld page. Nothing after the 2016 press report, so the hotel's current operation is unconfirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-taguemount-boudrar",
@@ -10311,14 +10548,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only a postcode directory naming a locality 'Taguemount Boudrar' in Tizi Ouzou wilaya was found, with no commune or leisure use given. Nothing independent confirms a picnic or hiking site in Azeffoun.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-azrou-n-thor",
@@ -10653,13 +10898,28 @@
      "title": "Algérie: Tizi-Ouzou - La splendeur de la nature... (AllAfrica, Aug 2025)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://news.radioalgerie.dz/fr/node/48866",
+     "title": "Festival de la poterie de Maâtkas : un art et un métier ancestral à préserver (Radio Algérienne, seen in search results)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.echoroukonline.com/festival-de-la-poterie-a-maatkas-tizi-ouzou",
+     "title": "Festival de la poterie à Maâtkas, Tizi Ouzou (Echorouk, seen in search results)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -10673,9 +10933,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
@@ -10683,7 +10943,15 @@
      "workshops open to visitors"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Radio Algérienne and Echorouk (both independent of AllAfrica) cover the pottery festival of Maâtkas, and a UMMTO study covers pottery terms at Agueni Boufal (Maâtkas). Algérie360 dates the 8th festival edition to 25–29 July. This confirms a living pottery tradition. Specific workshops that can be visited are not named.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-tamda-ouguelmim-lake",
@@ -10763,13 +11031,20 @@
      "title": "Algérie: Tizi-Ouzou - La splendeur de la nature... (AllAfrica, Aug 2025)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/video-images-epoustouflantes-de-tamda-ouguelmim-vue-du-ciel/",
+     "title": "Vidéo: Images époustouflantes de TAMDA OUGUELMIM vue du ciel (Algérie360, seen in search results)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -10783,9 +11058,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "seasonal",
     "needs_verification": [
      "exact location",
      "opening hours",
@@ -10794,7 +11069,15 @@
      "trail access"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Algérie360 (independent of the AllAfrica source) published aerial footage of Tamda Ouguelmim. Only the title was seen, so no coordinates or access details. The record already calls the lake seasonal.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-la-main-du-juif",
@@ -10802,7 +11085,7 @@
    "record_type": "natural_site",
    "city": "tizi-ouzou",
    "wilaya": "Tizi Ouzou",
-   "neighbourhood": "Djurdjura",
+   "neighbourhood": "Djurdjura (Akouker massif)",
    "address": null,
    "location": {
     "lat": null,
@@ -10865,13 +11148,20 @@
      "title": "La Main du Juif: A Kabylie Landmark (Evendo) (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://download.osmand.net/wiki/File:Main_du_juive.jpg",
+     "title": "File:Main du juive.jpg (Wikimedia Commons file description, OsmAnd mirror; photo by Nabil Chettouh, 2012)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -10885,9 +11175,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "access",
      "exact location",
@@ -10895,7 +11185,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected neighbourhood: 'Djurdjura' -> 'Djurdjura (Akouker massif)'. A Wikimedia Commons photo description (independent of Evendo) identifies the 'Main du Juif' as Thaletat, a 1,638 m peak in the Akouker massif at the centre of the Djurdjura. The Kabyle name means 'little finger' and the French name comes from its shape like a raised hand. No coordinates. The Commons photo (attribution/share-alik",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-annexe-de-la-bibliotheque-nationale-d-algerie",
@@ -11084,14 +11382,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices",
      "season"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for Club Djzeera found. Only the Tigzirt marina (PredictWind) and general Tigzirt pages came up.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-tizi-plongee",
@@ -11182,14 +11488,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "base location",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for Tizi Plongée found. Searches for diving clubs in Tizi Ouzou returned Tigzirt beach clean-up and diving-accident news only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-centre-commercial-de-loisirs-l-usine",
@@ -11280,14 +11594,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "confirm city",
      "address",
      "leisure offer"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches for the L'Usine shopping and leisure centre in Tizi Ouzou found only its Facebook page and unrelated academic theses.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-centre-commercial-ameyoud",
@@ -11375,13 +11697,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for Centre Commercial Ameyoud beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-cinematheque-de-tizi-ouzou-le-mondial",
@@ -11455,13 +11785,20 @@
      "title": "Cinémathèque de Tizi-Ouzou, Le Mondial - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://news.radioalgerie.dz/fr/node/40778",
+     "title": "Cinémathèque de Tizi-Ouzou : hommage au moudjahid Pierre Chaulet (Radio Algérienne, seen in search results)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -11476,15 +11813,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "address",
      "programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Radio Algérienne (independent of the Facebook page) reports a screening tribute held at the Cinémathèque de Tizi-Ouzou. Algérie360 pieces on the Cinémathèque algérienne's Yennayer programmes also mention screenings in Tizi Ouzou. The Facebook page gives the 'Le Mondial' hall name; the article title does not.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-stade-hocine-ait-ahmed",
@@ -11777,14 +12122,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "outing calendar",
      "fees"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found. A Media Line article (Feb 2020) on Tizi Ouzou hiking names only the wilaya's Youth and Sports Directorate circuits, and the European Youth Portal 'Randonneurs' entry is the Béjaïa association. This is a hiking group, not a fixed place.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-loisirs-et-sports-de-montagne-tizi-ouzou",
@@ -11876,13 +12229,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "outing calendar"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found beyond the Facebook page. This is an outings association, not a fixed place.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-centre-culturel-matoub-lounes-ain-el-hammam",
@@ -11950,13 +12311,20 @@
      "title": "centre culturel ain el hammam matoub lounes - Arts center - Aïn El Hammam (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.travelocity.com/Centre-Culturel-Ain-El-Hammam-Matoub-Lounes-Ain-El-Hammam.d1001622857364914176.Vacation-Attraction",
+     "title": "Centre Culturel Ain El Hammam Matoub Lounes (Travelocity attraction listing, seen in search results)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -11971,15 +12339,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "A Travelocity attraction listing (independent of Mapcarta/OSM) names the 'Centre Culturel Ain El Hammam Matoub Lounes' in Aïn El Hammam. Only the search-result title was seen, so no programme or hours.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-maison-de-l-artisanat-de-tizi-ouzou",
@@ -12075,13 +12451,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "what is on sale"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Radio Algérienne and Algérie360 report yearly national craft fairs in Tizi Ouzou but name no 'Maison de l'Artisanat' building. The Mapcarta source (OSM W372528405) is the same one given for the public library record, so the pin needs a check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-bibliotheque-principale-de-lecture-publique-de-tizi",
@@ -12173,13 +12557,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found reading-promotion news and the university library but no page naming the main public reading library of Tizi Ouzou. The Mapcarta source is shared with the Maison de l'Artisanat record (same OSM way W372528405), so both pins need a check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-centre-commercial-djurdjura",
@@ -12267,14 +12659,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "commune",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for Centre commercial Djurdjura beyond the Mapcarta/OSM pin.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-parc-de-hasnaoua",
@@ -12365,13 +12765,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for a public park at Hasnaoua found. Wikipedia names Hasnaoua only for the university campuses.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-cinema-djurdjura",
@@ -12467,7 +12875,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for Cinéma Djurdjura found. It may be a disused colonial-era hall; whether it is operating is unknown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-foret-de-taksebt",
@@ -12559,14 +12975,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "access",
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches turned up only forestry theses and official orders for other recreational forests (Harouza, Tizi Ouzou). None names a Taksebt recreational forest.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-foret-d-azzouza",
@@ -12659,14 +13083,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "access",
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page describing an Azzouza forest as a leisure site. The Mapcarta pin may be a plain forest polygon.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-maison-de-la-culture-krim-belkacem-azazga",
@@ -12680,9 +13112,10 @@
    "neighbourhood": "Azazga",
    "address": null,
    "location": {
-    "lat": 36.7169,
-    "lng": 4.0497,
-    "precision": "city_centre"
+    "lat": 36.749879,
+    "lng": 4.371094,
+    "precision": "approximate",
+    "source_id": "w7a"
    },
    "primary_category": "theatre",
    "secondary_categories": [
@@ -12737,18 +13170,27 @@
      "title": "La Maison de la culture d'Azazga baptisée au nom de Krim Belkacem - Algérie360",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.archnet.org/sites/7182",
+     "title": "Azazga Cultural Center (Archnet)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
-     "status": "inference",
-     "note": "city centre placeholder; exact position not found"
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -12758,15 +13200,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "programme",
      "address"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Archnet (independent of Algérie360) documents the Azazga Cultural Center by architect Rachid Hamidouche, completed in 2008: a main building with a 500-seat theatre and exhibition hall, a second building with a smaller theatre and darkroom, a library and multimedia building, and a landscaped piazza. Coordinates come from Archnet's map link. Archnet does not mention the Krim Belkacem name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-theatre-de-verdure-de-tizi-ouzou",
@@ -12860,13 +13310,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "event calendar"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only more Algérie360 articles (same publisher as the record's source) were found, including 'Tizi Ouzou: le théâtre en plein air livré avant la fin 2016'. Nothing from another site, and it was not checked whether the venue is in use.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-la-patisse-de-kaly",
@@ -17883,7 +18341,15 @@
      "whether active"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for Kayak Tizi Ouzou beyond its Facebook page. It may be a group without a fixed site.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-jumus-lounge",
@@ -17980,7 +18446,15 @@
      "second source"
     ]
    },
-   "notes": "[wave 4, night stream] [wave 4]"
+   "notes": "[wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page for Jumus Lounge found besides the Tripadvisor listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-grande-traversee-de-l-ilot-de-tigzirt",
@@ -18218,7 +18692,15 @@
      "venue"
     ]
    },
-   "notes": "Only a 2013 report found; current status unknown. Wave 5 ar-east stream. [wave 5]"
+   "notes": "Only a 2013 report found; current status unknown. Wave 5 ar-east stream. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Algérie360 pieces (same publisher as the source) were found, one saying an insect pest destroyed the cherry crop. No recent edition of the festival was found, so it may have lapsed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-centre-culturel-ahcene-mezani",
@@ -18324,7 +18806,15 @@
      "Arabic name (researcher transliteration)"
     ]
    },
-   "notes": "Category approximated as theatre/cultural centre. Wave 5 ar-east stream. [wave 5]"
+   "notes": "Category approximated as theatre/cultural centre. Wave 5 ar-east stream. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches in French found no page naming a cultural centre 'Ahcène Mezani' in Larbaâ Nath Irathen besides the 2013 Algérie360 report.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-la-roche-tigzirt",
@@ -18814,7 +19304,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for La Petite Vague, Tigzirt, beyond Winrouh.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-le-bord-d-eau-tigzirt",
@@ -21877,7 +22375,15 @@
      "music"
     ]
    },
-   "notes": "Directory text ('varied music') is generic and not recorded. [wave 6]"
+   "notes": "Directory text ('varied music') is generic and not recorded. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No mention of 'Mirqis Klub' found anywhere except the Evendo listing. Nightclub status is unconfirmed; Algérie360 has reported repeated bar closures in Tizi Ouzou.",
+     "on": "2027-01-01"
+    }
+   ]
   }
  ],
  "waves": [

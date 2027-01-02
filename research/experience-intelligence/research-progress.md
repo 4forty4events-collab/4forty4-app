@@ -4,13 +4,13 @@ Regenerated from the data by `tools/progress_report.py` on 2027-01-02. Every num
 
 ## Totals
 
-- Place records: **4421** in 16 cities (223 high, 1249 medium, 2949 low confidence).
+- Place records: **4421** in 16 cities (223 high, 1367 medium, 2831 low confidence).
 - Linked to an existing Purday venue (enrichment, not duplicates): 565.
-- With coordinates: 1791; with published hours: 337; with a sourced DZD price: 108.
+- With coordinates: 1795; with published hours: 337; with a sourced DZD price: 108.
 - Records with EN/FR/AR descriptions: 778.
 - Curated combinations: 146.
 - Searches logged: 2233; district × category cells marked done: 355, marked thin after retries: 1051.
-- Ingest dry-run: 1143 new rows, 565 enrichments of existing rows, 2713 held for review (low confidence, suspected duplicates of existing rows, possibly closed).
+- Ingest dry-run: 1256 new rows, 565 enrichments of existing rows, 2600 held for review (low confidence, suspected duplicates of existing rows, possibly closed).
 
 ## By city (the 11 target cities first)
 
@@ -18,14 +18,14 @@ Regenerated from the data by `tools/progress_report.py` on 2027-01-02. Every num
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Algiers | 1596 | 45/348/1203 | 53 | 1037 | 210 | 102 | 87 | 69 | 38 | 454 | 39 | 602 | 17 |
 | Oran | 720 | 40/179/501 | 38 | 361 | 115 | 66 | 55 | 41 | 44 | 31 | 22 | 293 | 17 |
-| Constantine | 312 | 24/86/202 | 18 | 159 | 60 | 14 | 32 | 19 | 10 | 14 | 13 | 180 | 13 |
-| Annaba | 240 | 18/60/162 | 9 | 120 | 12 | 36 | 19 | 25 | 19 | 14 | 12 | 158 | 13 |
-| Béjaïa | 422 | 9/140/273 | 8 | 163 | 113 | 73 | 33 | 8 | 24 | 8 | 11 | 149 | 13 |
-| Tizi Ouzou | 201 | 7/59/135 | 3 | 83 | 23 | 38 | 33 | 14 | 7 | 6 | 13 | 116 | 12 |
-| Tipaza | 165 | 6/62/97 | 0 | 61 | 12 | 49 | 31 | 4 | 8 | 9 | 11 | 112 | 9 |
+| Constantine | 312 | 24/101/187 | 18 | 159 | 60 | 14 | 32 | 19 | 10 | 14 | 13 | 180 | 13 |
+| Annaba | 240 | 18/94/128 | 9 | 120 | 12 | 36 | 19 | 25 | 19 | 14 | 12 | 158 | 13 |
+| Béjaïa | 422 | 9/178/235 | 8 | 163 | 113 | 73 | 33 | 8 | 24 | 8 | 11 | 149 | 13 |
+| Tizi Ouzou | 201 | 7/73/121 | 3 | 83 | 23 | 38 | 33 | 14 | 7 | 6 | 13 | 116 | 12 |
+| Tipaza | 165 | 6/71/88 | 0 | 61 | 12 | 49 | 31 | 3 | 9 | 9 | 11 | 112 | 9 |
 | Boumerdès | 159 | 1/91/67 | 1 | 66 | 15 | 50 | 14 | 7 | 6 | 9 | 11 | 86 | 8 |
 | Sétif | 182 | 19/57/106 | 7 | 79 | 35 | 9 | 18 | 14 | 20 | 6 | 12 | 126 | 10 |
-| Tlemcen | 205 | 18/74/113 | 8 | 80 | 25 | 26 | 41 | 11 | 14 | 10 | 13 | 159 | 12 |
+| Tlemcen | 205 | 18/82/105 | 8 | 80 | 25 | 26 | 41 | 11 | 14 | 10 | 13 | 159 | 12 |
 | Ghardaïa | 146 | 13/57/76 | 0 | 47 | 18 | 19 | 32 | 4 | 26 | 3 | 11 | 122 | 10 |
 | Biskra | 11 | 4/5/2 | 1 | 0 | 0 | 5 | 2 | 0 | 3 | 0 | — | 13 | 2 |
 | Blida | 16 | 3/11/2 | 1 | 1 | 0 | 7 | 3 | 2 | 2 | 0 | — | 26 | 3 |
@@ -59,15 +59,15 @@ Regenerated from the data by `tools/progress_report.py` on 2027-01-02. Every num
 
 ## Sources by type
 
-- directory: 3260
-- publication: 1149
-- review_platform: 1047
-- official_social: 380
-- wiki: 369
+- directory: 3302
+- publication: 1167
+- review_platform: 1115
+- official_social: 404
+- wiki: 375
 - official_site: 183
-- other: 112
-- government: 96
-- map_data: 75
+- other: 113
+- government: 98
+- map_data: 76
 - event_organiser: 6
 
 ## Known limits of this environment

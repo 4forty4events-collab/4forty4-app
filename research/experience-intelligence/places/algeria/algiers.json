@@ -34314,7 +34314,7 @@
    "record_type": "permanent_venue",
    "city": "algiers",
    "wilaya": "Algiers",
-   "neighbourhood": "Chéraga / Beni Messous (Olympic complex)",
+   "neighbourhood": "Dély Ibrahim (Complexe olympique Mohamed-Boudiaf)",
    "address": null,
    "location": {
     "lat": 36.7587,
@@ -34428,6 +34428,12 @@
      "wave": 7,
      "verdict": "enriched",
      "note": "Wikipedia: 5,500-seat indoor arena of the Mohamed-Boudiaf Olympic complex, route du 5-Juillet, Dély Ibrahim, opened 1975; hosts indoor sports, concerts and gatherings. Neighbourhood corrected from Chéraga/Beni Messous to Dély Ibrahim per Wikipedia; coordinates from the article.",
+     "on": "2027-01-01"
+    },
+    {
+     "wave": 7,
+     "verdict": "corrected",
+     "note": "corrected neighbourhood: 'Chéraga / Beni Messous (Olympic complex)' -> 'Dély Ibrahim (Complexe olympique Mohamed-Boudiaf)'. round-1 correction that the first apply skipped because the field was already filled",
      "on": "2027-01-01"
     }
    ]
@@ -34546,7 +34552,7 @@
    "record_type": "permanent_venue",
    "city": "algiers",
    "wilaya": "Algiers",
-   "neighbourhood": "Alger Centre",
+   "neighbourhood": "Alger Centre (Telemly)",
    "address": null,
    "location": {
     "lat": 36.7538,
@@ -34665,6 +34671,12 @@
      "wave": 7,
      "verdict": "enriched",
      "note": "TSA (2018): Parc Beyrouth (ex-Mont-Riant) on the Telemly is open, with well-kept flowerbeds and groves. It also has a French Wikipedia article (title seen in search).",
+     "on": "2027-01-01"
+    },
+    {
+     "wave": 7,
+     "verdict": "corrected",
+     "note": "corrected neighbourhood: 'Alger Centre' -> 'Alger Centre (Telemly)'. round-1 correction that the first apply skipped because the field was already filled",
      "on": "2027-01-01"
     }
    ]
@@ -35008,7 +35020,7 @@
    "record_type": "permanent_venue",
    "city": "algiers",
    "wilaya": "Algiers",
-   "neighbourhood": "Alger Centre",
+   "neighbourhood": "El Biar",
    "address": null,
    "location": {
     "lat": 36.7538,
@@ -35119,6 +35131,12 @@
      "wave": 7,
      "verdict": "enriched",
      "note": "TSA (2018) describes Jardin Tifariti in El Biar as recently rehabilitated and open, with broken swings and poor upkeep. Neighbourhood changed from Alger Centre to El Biar per TSA; the coordinates are still a city-centre placeholder.",
+     "on": "2027-01-01"
+    },
+    {
+     "wave": 7,
+     "verdict": "corrected",
+     "note": "corrected neighbourhood: 'Alger Centre' -> 'El Biar'. round-1 correction that the first apply skipped because the field was already filled",
      "on": "2027-01-01"
     }
    ]
@@ -116278,7 +116296,7 @@
    "record_type": "natural_site",
    "city": "algiers",
    "wilaya": "Algiers",
-   "neighbourhood": "Birmandreis",
+   "neighbourhood": "El Mouradia",
    "address": null,
    "location": {
     "lat": 36.75083,
@@ -116399,6 +116417,12 @@
      "wave": 7,
      "verdict": "enriched",
      "note": "The Wikipedia article on El-Mouradia Forest (renamed Atlas Forest after 1962) says it was formerly Boulogne Forest and lies in El Mouradia municipality. Neighbourhood changed from Birmandreis to El Mouradia. Point coordinates from the article, marked approximate because a forest covers an area. Publ",
+     "on": "2027-01-01"
+    },
+    {
+     "wave": 7,
+     "verdict": "corrected",
+     "note": "corrected neighbourhood: 'Birmandreis' -> 'El Mouradia'. round-1 correction that the first apply skipped because the field was already filled",
      "on": "2027-01-01"
     }
    ]
@@ -119903,7 +119927,7 @@
    "record_type": "natural_site",
    "city": "algiers",
    "wilaya": "Alger",
-   "neighbourhood": "Staouéli",
+   "neighbourhood": "Zéralda",
    "address": null,
    "location": {
     "lat": 36.76,
@@ -120020,6 +120044,12 @@
      "wave": 7,
      "verdict": "enriched",
      "note": "Sandee (independent of Algérie360) lists Azur Plage in Zéralda with plus code PRMR+M4H, which decodes to about 36.7342, 2.8404, on the Zéralda shore; neighbourhood corrected from Staouéli to Zéralda. Sandee's facility details are unverified and not recorded.",
+     "on": "2027-01-01"
+    },
+    {
+     "wave": 7,
+     "verdict": "corrected",
+     "note": "corrected neighbourhood: 'Staouéli' -> 'Zéralda'. round-1 correction that the first apply skipped because the field was already filled",
      "on": "2027-01-01"
     }
    ]

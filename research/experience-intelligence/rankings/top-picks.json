@@ -4887,16 +4887,16 @@
      "rank": 9
     },
     {
-     "place_id": "dz-tizi-ouzou-taourirt-mimoun",
-     "score": 0.7425,
+     "place_id": "dz-tizi-ouzou-mount-belloua",
+     "score": 0.7637,
      "components": {
-      "fit": 0.9,
-      "aesthetic": 0.8,
+      "fit": 0.925,
+      "aesthetic": 0.85,
       "aesthetic_basis": "derived_from_category_and_moments",
       "confidence": 0.7,
       "evidence_depth": 0.35
      },
-     "reason": "Ath Yenni hill village of stone houses and olive groves, birthplace of the writer Mouloud Mammeri.",
+     "reason": "Hill above the city with views across the Sebaou valley to the Djurdjura; best in early or late light.",
      "rank": 10
     }
    ]
@@ -5054,7 +5054,7 @@
      "score": 1.0,
      "high_confidence_sights": 13,
      "hotels_recorded": 13,
-     "dining_recorded": 13,
+     "dining_recorded": 47,
      "anchor_place_ids": [
       "dz-annaba-basilica-saint-augustine",
       "dz-annaba-seraidi-village",
@@ -5068,7 +5068,7 @@
      "score": 1.0,
      "high_confidence_sights": 16,
      "hotels_recorded": 5,
-     "dining_recorded": 45,
+     "dining_recorded": 60,
      "anchor_place_ids": [
       "dz-constantine-sidi-mcid-bridge",
       "dz-constantine-mellah-slimane-footbridge",
@@ -5109,7 +5109,7 @@
      "city": "tlemcen",
      "score": 1.0,
      "high_confidence_sights": 15,
-     "hotels_recorded": 5,
+     "hotels_recorded": 6,
      "dining_recorded": 29,
      "anchor_place_ids": [
       "dz-tlemcen-great-mosque",
@@ -5124,7 +5124,7 @@
      "score": 0.82,
      "high_confidence_sights": 7,
      "hotels_recorded": 18,
-     "dining_recorded": 34,
+     "dining_recorded": 70,
      "anchor_place_ids": [
       "dz-bejaia-gouraya-national-park",
       "dz-bejaia-cap-carbon-lighthouse",
@@ -5137,7 +5137,7 @@
      "city": "tipaza",
      "score": 0.76,
      "high_confidence_sights": 6,
-     "hotels_recorded": 4,
+     "hotels_recorded": 6,
      "dining_recorded": 14,
      "anchor_place_ids": [
       "dz-tipaza-archaeological-park",
@@ -5146,6 +5146,20 @@
       "dz-tipaza-camus-stele"
      ],
      "rank": 7
+    },
+    {
+     "city": "tizi-ouzou",
+     "score": 0.7,
+     "high_confidence_sights": 5,
+     "hotels_recorded": 4,
+     "dining_recorded": 18,
+     "anchor_place_ids": [
+      "dz-tizi-ouzou-djurdjura-national-park",
+      "dz-tizi-ouzou-lalla-khedidja",
+      "dz-tizi-ouzou-petit-paradis-beach",
+      "dz-tizi-ouzou-telepherique-tizi-ouzou"
+     ],
+     "rank": 8
     },
     {
      "city": "setif",
@@ -5158,20 +5172,6 @@
       "dz-setif-djemila-museum",
       "dz-setif-ain-el-fouara",
       "dz-setif-national-archaeology-museum"
-     ],
-     "rank": 8
-    },
-    {
-     "city": "tizi-ouzou",
-     "score": 0.633,
-     "high_confidence_sights": 5,
-     "hotels_recorded": 2,
-     "dining_recorded": 18,
-     "anchor_place_ids": [
-      "dz-tizi-ouzou-djurdjura-national-park",
-      "dz-tizi-ouzou-lalla-khedidja",
-      "dz-tizi-ouzou-petit-paradis-beach",
-      "dz-tizi-ouzou-telepherique-tizi-ouzou"
      ],
      "rank": 9
     },
@@ -5260,7 +5260,7 @@
    "scope": "per_city_dynamic",
    "criteria": "Computed at request time: candidates with published hours that are open between now+30min and now+3h, in the user's city, plus events from events/ and nightlife/recurring-events.json happening tonight; ranked by the same score with fit = 0.6 + 0.2 late_close + 0.2 live_music/dj. Static list below is only the candidate pool (places with published hours).",
    "evidence_strength": "moderate",
-   "count": 168,
+   "count": 169,
    "candidate_place_ids": [
     "dz-algiers-sofitel-bar-oasis",
     "dz-algiers-sheraton-1001-nuits",
@@ -5326,6 +5326,7 @@
     "dz-bejaia-house-of-burgers",
     "dz-bejaia-loiseau-bleu-akbou",
     "dz-bejaia-auberge-mimosa-ouzellaguen",
+    "dz-bejaia-le-chalet-souk-oufella",
     "dz-bejaia-rk-food",
     "dz-bejaia-osteria",
     "dz-blida-auberge-ruisseau-des-singes",

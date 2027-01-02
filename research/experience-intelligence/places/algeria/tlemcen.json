@@ -7301,7 +7301,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "coordinates",
@@ -7309,7 +7309,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only more copies of the record's own listings were found (Hotels.com is in the same group as Expedia; Trip.com is already a source). No address or official page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-hotel-restaurant-stambouli",
@@ -7375,20 +7383,35 @@
      "title": "Trip.com: hotel restaurant stambouli (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://au.hotels.com/ho424507360/stambouli-hotel-tlemcen-algeria",
+     "title": "Stambouli Hotel, Tlemcen (Hotels.com, seen in search results)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.kayak.com/Tlemcen-Hotels-Stambouli-Hotel.764208.ksp",
+     "title": "Stambouli Hotel, Tlemcen (Kayak, seen in search results)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "coordinates",
@@ -7397,7 +7420,15 @@
      "existence"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Besides the record's Trip.com page, Hotels.com/Travelocity (Expedia group), Priceline/Booking and Kayak all list a Stambouli Hotel in Tlemcen. Only search-result titles were seen. Trip.com also has a second 'Stambouli Hotel' entry (id 17501859), which may be a duplicate listing of the same property.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-dar-essourour",
@@ -7487,7 +7518,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "coordinates",
@@ -7495,7 +7526,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beyond the record's Booking.com and BedandBreakfast.eu pages, only booking aggregators (Skyscanner, ViaMichelin hotel map, a Booking white-label) list Dar Essourour, and these resell the same listing. It may be a private guesthouse or apartment.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-hotel-la-bourgeoise-marsa",
@@ -7575,7 +7614,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "coordinates",
@@ -7583,7 +7622,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group copies (Hotels.com, Travelocity) of the record's listing were found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-le-geant",
@@ -8459,7 +8506,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "coordinates",
@@ -8469,7 +8516,15 @@
      "women/men hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches for 'Zen Prestige' spa in Tlemcen found only hotel-spa listings (Renaissance etc.); nothing independent of Tripbase.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-librairie-alili",
@@ -8768,7 +8823,15 @@
      "hours"
     ]
    },
-   "notes": "Newest evidence 2015/2017. [wave 2]"
+   "notes": "Newest evidence 2015/2017. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Algérie360 pieces (same publisher as the source) name CAREX. A Radio Algérienne report on the 13th national fine-arts salon in Tlemcen could not be read (robots blocked), so its venue is unconfirmed. Newest evidence is still 2015–2017.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-institut-francais-tlemcen",
@@ -8940,27 +9003,42 @@
      "title": "Algérie360: Tlemcen la nuit, tous les chemins mènent vers Lalla Setti (2017)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.univ-tlemcen.dz/en/actualites/2227/le-concours-de-r-citation-et-tadjwid-du-coran-r-citant-tlemcen",
+     "title": "University of Tlemcen news, 11 Apr 2022",
+     "type": "other",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "address",
      "coordinates",
      "current programme"
     ]
    },
-   "notes": "Newest evidence 2017. [wave 2]"
+   "notes": "Newest evidence 2017. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "University of Tlemcen news item (11 Apr 2022) says the house of culture 'Abdelkader Alloula' hosted the second edition of a Quran recitation competition evenings, showing the venue in use in 2022. It is a multi-purpose cultural centre rather than a dedicated theatre; category left as theatre for review.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-sidi-el-haloui-mosque",
@@ -10086,13 +10164,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "what is there now"
     ]
    },
-   "notes": "Known only from an article title; article not fetched. [wave 2]"
+   "notes": "Known only from an article title; article not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the record's own was found. The record's UNESCO source (tentative list, submitted 28 Apr 2025) does name 'la place de la Tarbiâ', where Nedroma's four main quarters meet. It is an official source already on the record, so it may justify raising confidence in review, but nothing new was added.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-foret-petit-perdreau",
@@ -10603,13 +10689,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "current status",
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches (FR/AR) found no page on a hammam at Sidi Abdelli other than the 2013 Algérie360 article. Note Sidi Abdelli is its own commune in Bensekrane daïra.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-moscarda-beach",
@@ -11261,13 +11355,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities"
     ]
    },
-   "notes": "Coordinates are the Ghazaouet district centroid from the harvest grid, not surveyed. [wave 2]"
+   "notes": "Coordinates are the Ghazaouet district centroid from the harvest grid, not surveyed. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of Sandee names a town beach at Ghazaouet. Beachsearcher lists Oued Abdellah and Sidna Youchaa nearby (both already recorded), and Cabaigne gives only sea temperatures for the town.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-plage-ain-adjroud",
@@ -11673,14 +11775,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "facilities",
      "bathing status"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the record's Sandee page came up in searches in French and Arabic.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-plage-ouled-benayad",
@@ -11769,14 +11879,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "commune",
      "facilities"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beachsearcher has a locality page for Ouled Benayad (a coastal place in Tlemcen wilaya) but no beach of that name. Nothing independent of the 2018 Algérie360 list names the beach.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-plage-mkhalled",
@@ -11788,7 +11906,7 @@
    "record_type": "natural_site",
    "city": "tlemcen",
    "wilaya": "Tlemcen",
-   "neighbourhood": "Honaine",
+   "neighbourhood": "Beni Khellad (Honaine coast)",
    "address": null,
    "location": {
     "lat": null,
@@ -11859,27 +11977,49 @@
      "title": "Algérie360: Tlemcen, les premiers vacanciers débarquent (2018)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/ساحل-هنين-بتلمسان-وراء-كل-شاطئ-قصة",
+     "title": "ساحل هنين بتلمسان.. وراء كل شاطئ قصة (Echorouk, 26 Jul 2025)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://sandee.com/algeria/tlemcen/beni-khellad/mkhalled-plage",
+     "title": "Mkhalled plage, Beni Khellad, Tlemcen (Sandee, seen in search results)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "verified",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "bathing status",
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected neighbourhood: 'Honaine' -> 'Beni Khellad (Honaine coast)'. Echorouk (26 Jul 2025, independent of Beachsearcher and Algérie360) names المخلد (Makhlad) beach with Tafsout and Wakla among the Honaine coast beaches that holidaymakers use. Sandee lists 'Mkhalled plage' under Beni Khellad, the commune next to Honaine, so the neighbourhood is refined. The 2018 bathing ban in the record may be ",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-annexe-de-la-bibliotheque-nationale-d-algerie",
@@ -12066,13 +12206,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for a Tlemcen riding centre found. The record's Facebook source (page name 'Khalidibnekwalid') does not plainly match the record name, so this needs checking.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-orca-club-tlemcen-plongee",
@@ -12163,14 +12311,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "base location",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for ORCA Club Tlemcen Plongée. Searches returned unrelated Orca dive clubs abroad.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-mansourah-mall",
@@ -12236,13 +12392,20 @@
      "title": "Mansourah Mall - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://nz.trip.com/hotels/mansourah-1-centre-commercial-imama/hotels-c304156m29739969",
+     "title": "Hotels near Centre Commercial imama, Mansourah (Trip.com)",
+     "type": "map_data",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -12257,15 +12420,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com has a map landmark 'Centre Commercial imama' in Mansourah (title seen in search), independent of the mall's Facebook page; taken as the same Imama shopping centre. Opening hours and tenants not checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-jeux-et-loisirs-tlemcen",
@@ -12354,13 +12525,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "what it offers",
      "address"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found. A Cybo arcades directory for Tlemcen turned up in search but could not be read.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-galerie-le-phenix",
@@ -12451,13 +12630,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "confirm city",
      "address"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for Galerie Le Phénix in Tlemcen beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-cine-box-tlemcen",
@@ -12546,14 +12733,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "programme",
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for Ciné Box Tlemcen. Searches found only University of Tlemcen cinema-club news.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-united-games-tlemcen",
@@ -12642,13 +12837,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found beyond the Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-hammam-chiguer",
@@ -12656,7 +12859,7 @@
    "record_type": "permanent_venue",
    "city": "tlemcen",
    "wilaya": "Tlemcen",
-   "neighbourhood": "near Maghnia",
+   "neighbourhood": "Maghnia",
    "address": null,
    "location": {
     "lat": 34.8783,
@@ -12714,13 +12917,20 @@
      "title": "Tlemcen / Tourisme, Les stations thermales font leur mue - Algérie360",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.petitfute.com/v41764-maghnia/c1074-beaute-bien-etre/c1064-detente-forme",
+     "title": "Détente et remise en forme aux alentours de Maghnia (Petit Futé)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -12732,11 +12942,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location",
@@ -12744,7 +12960,15 @@
      "operating status"
     ]
    },
-   "notes": "Source dated Feb 2013. [wave 3]"
+   "notes": "Source dated Feb 2013. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected neighbourhood: 'near Maghnia' -> 'Maghnia'. Petit Futé lists 'Résidence Hammam Chiguer' in Maghnia as a thermal spa: chloride-sodium springs known for kidney treatments. Independent of Algérie360 (2013). Current operation not dated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-tahmamit-thermal-spring-ouzidane",
@@ -12752,7 +12976,7 @@
    "record_type": "permanent_venue",
    "city": "tlemcen",
    "wilaya": "Tlemcen",
-   "neighbourhood": "Ouzidane (Chetouane)",
+   "neighbourhood": "Between Aïn El Houtt and Ouzidane (Chetouane)",
    "address": null,
    "location": {
     "lat": 34.8783,
@@ -12813,13 +13037,20 @@
      "title": "Tlemcen / Tourisme, Les stations thermales font leur mue - Algérie360",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/تاحماميت-هنا-تنبع-المياه-الدافئة-في-ع",
+     "title": "تاحماميت.. هنا تنبع المياه الدافئة (Echorouk, 22 Dec 2026)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -12831,19 +13062,33 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "exact location",
      "facilities",
      "operating status"
     ]
    },
-   "notes": "Source dated Feb 2013. [wave 3]"
+   "notes": "Source dated Feb 2013. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected neighbourhood: 'Ouzidane (Chetouane)' -> 'Between Aïn El Houtt and Ouzidane (Chetouane)'. Echorouk (22 Dec 2026) describes Tahmamit as an open-air natural hot spring (about 32°C) with a stone bathing basin in Chetouane commune, between Aïn El Houtt and Ouzidane near Oued Messaoud, about 3 km from Aïn El Houtt on a track cars cannot use. Busy in autumn/winter; waste and possible sewage le",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-stade-colonel-lotfi",
@@ -13036,14 +13281,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "public sessions",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the Mapcarta/OSM pin was found. Public access (club-only or open swimming) is unknown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-cinema-lux",
@@ -13142,7 +13395,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for Cinéma Lux found beyond the Mapcarta/OSM pin. Many old Algerian cinema halls are closed, so whether it is operating is unknown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-ftair-mrad",
@@ -17007,7 +17268,15 @@
      "coordinates"
     ]
    },
-   "notes": "Latitude/longitude given on the list page carry an east sign that would place it outside Tlemcen, so they were not used. [wave 3]"
+   "notes": "Latitude/longitude given on the list page carry an east sign that would place it outside Tlemcen, so they were not used. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR/AR/EN searches found nothing independent of the Wikipedia list of cultural assets (only general Tlemcen monument pages and Marçais's 1903 'Les monuments arabes de Tlemcen').",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-lalla-er-roya-mosque",
@@ -17018,12 +17287,13 @@
    "record_type": "heritage_site",
    "city": "tlemcen",
    "wilaya": "Tlemcen",
-   "neighbourhood": "Tlemcen",
+   "neighbourhood": "Harat al-Rumah (Archers' quarter)",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 34.88389,
+    "lng": -1.30694,
+    "precision": "exact",
+    "source_id": "w7a"
    },
    "primary_category": "religious_site",
    "secondary_categories": [],
@@ -17084,6 +17354,13 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Lalla_Ruya_Mosque",
+     "title": "Lalla Ruya Mosque (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
@@ -17101,7 +17378,16 @@
      "note": "Category from the nature of the listed property"
     },
     "location": {
-     "status": "unknown"
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
@@ -17115,7 +17401,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "corrected neighbourhood: 'Tlemcen' -> \"Harat al-Rumah (Archers' quarter)\". No source on another site found. A separate English Wikipedia article (Lalla Ruya Mosque) places it in the Archers' quarter (Harat al-Rumah) of the Almohad part of Tlemcen, calls it an active modest mosque with the tomb of the saint Lalla Ruya, and gives coordinates 34.88389, -1.30694; location set from that article, but it",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-sidi-bou-ishaq-tayyar-mosque",
@@ -17223,7 +17517,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found a Wikimedia file title naming Abou Ishaq et-Tayyar but it could not be opened; no independent page found. Algérie360 and Echorouk pieces on El Eubbad/Sidi Boumediene do not mention it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-bab-el-qarmadin",
@@ -17300,13 +17602,20 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.ceeol.com/search/article-detail?id=603196",
+     "title": "Interventions and uses of the defensive heritage in Tlemcen: Case of Bab El Quarmadin (Urbanism. Arhitectura. Constructii, Sep 2017, via CEEOL; seen in search results)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a"
      ]
     },
     "category": {
@@ -17321,8 +17630,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -17331,7 +17640,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "A 2017 peer-reviewed article in Urbanism. Arhitectura. Constructii (independent of the Wikipedia list) studies Bab El Quarmadin as a case of Tlemcen's defensive heritage, and Tlemcen University theses also cover it. Only the title was seen, so no coordinates or visiting details.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-sidi-yacoub-cemetery",
@@ -17439,7 +17756,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found. A 2018 paper (Nagy, Periodica Polytechnica) on the 14th-century Ya'qubiyya complex says that complex is now known as Sidi Ibrahim al-Masmudi, so it was not taken as this cemetery.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-sidi-daoudi",
@@ -17547,7 +17872,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR/AR searches found nothing independent of the Wikipedia list; Tlemcen monument articles checked (Algérie360 2011/2017) do not mention it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-sidi-el-ghali-mosque",
@@ -17655,7 +17988,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR/AR searches found nothing independent of the Wikipedia list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-beni-snous-mosque",
@@ -17763,7 +18104,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source names the El Khemis mosque of Beni Snous. Wikipedia's Beni Snous page does not mention it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-beni-snous-villages",
@@ -17872,7 +18221,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Wikipedia's Beni Snous article lists Khemis among the commune's localities but does not name Tafessera, Tleta or Zahra as classified villages. Algérie360 features on Beni Snous were seen only as titles.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-gueddarines-mosque",
@@ -17980,7 +18337,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Neither the UNESCO tentative-list entry for Nedroma (2025) nor the Afrik.com feature names a Gueddarine mosque. Nothing independent of the Wikipedia list was found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-sidi-bouali-mausoleum",
@@ -18057,13 +18422,20 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.afrik.com/nedroma-le-joyau-andalou-d-algerie-candidat-au-patrimoine-mondial-de-l-unesco",
+     "title": "Nedroma : le joyau andalou d'Algérie candidat au patrimoine mondial de l'UNESCO (Afrik.com, 27 Jun 2025)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a"
      ]
     },
     "category": {
@@ -18078,8 +18450,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -18088,7 +18460,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Afrik.com (June 2025, independent of the Wikipedia list) names 'la mosquée de Sidi Bou Ali' with multiple domes among Nedroma's religious monuments. It calls the site a mosque, not a mausoleum, so the record name may need adjusting; religious_site fits either way.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-hammam-el-bali-nedroma",
@@ -18528,7 +18908,15 @@
      "reviews"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the record's GetYourGuide product was found. Other tour marketplaces (GoWithGuide, Marriott Activities, ToursByLocals) list Tlemcen city tours but no quad tour. This is a bookable activity, not a fixed venue.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-tlemcenguide",
@@ -18615,7 +19003,15 @@
      "prices"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for 'TlemcenGuide' found. Searches returned other operators' Tlemcen tours. This is a tour operator, not a place.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-chicha-les-jumeaux-pomaria",
@@ -18719,7 +19115,15 @@
      "confirm alcohol-free"
     ]
    },
-   "notes": "[wave 4, night stream] [wave 4]"
+   "notes": "[wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for Chicha Les Jumeaux beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-chicha-ritej-plus",
@@ -18814,7 +19218,15 @@
      "alcohol"
     ]
    },
-   "notes": "[wave 4, night stream] [wave 4]"
+   "notes": "[wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found. There may be a duplicate: dz-tlemcen-chicha-club-ritadj-maghnia (Chicha Club Ritadj, Maghnia) has a near-identical name, and the Facebook handle 'ChichaRitajTlemcen' may refer to the wilaya rather than the city. This was not established, so duplicate_of was not used; check locally.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tlemcen-cremerie-de-ghazaouet",
@@ -21554,7 +21966,15 @@
      "current operation"
     ]
    },
-   "notes": "Evendo lists it in its bars category; 5.0 from 4 Google reviews. No hours given. [wave 6]"
+   "notes": "Evendo lists it in its bars category; 5.0 from 4 Google reviews. No hours given. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of Evendo names this club's address. Skyscanner shows a point of interest called 'Billard Club 360°' in Tlemcen, which may or may not be the same place.",
+     "on": "2027-01-01"
+    }
+   ]
   }
  ],
  "waves": [
