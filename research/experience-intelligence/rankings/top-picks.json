@@ -701,6 +701,19 @@
      "rank": 8
     },
     {
+     "place_id": "dz-oran-le-ciel-d-oran",
+     "score": 0.625,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.5,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 1.0
+     },
+     "reason": "Restaurant listed among the Oran Bay tower's dining rooms (Spanish and Oriental cuisine per Wikipedia) and described by a neighbouring hotel as elegant with bay views.",
+     "rank": 9
+    },
+    {
      "place_id": "dz-oran-el-bahri-bousfer",
      "score": 0.5912,
      "components": {
@@ -711,7 +724,7 @@
       "evidence_depth": 0.175
      },
      "reason": "Panoramic seaside restaurant close to the beach at Bousfer Plage.",
-     "rank": 9
+     "rank": 10
     },
     {
      "place_id": "dz-oran-le-cliff-four-points",
@@ -724,7 +737,7 @@
       "evidence_depth": 0.65
      },
      "reason": "Cliffside hotel restaurant with views along the Oran coastline, open from breakfast to 22:30.",
-     "rank": 10
+     "rank": 11
     },
     {
      "place_id": "dz-constantine-qasar-restaurant",
@@ -737,7 +750,7 @@
       "evidence_depth": 0.65
      },
      "reason": "Arab-Mediterranean buffet and à la carte restaurant whose breakfast and outdoor seating look out over Constantine.",
-     "rank": 11
+     "rank": 12
     },
     {
      "place_id": "dz-annaba-feast",
@@ -750,7 +763,7 @@
       "evidence_depth": 0.475
      },
      "reason": "The Sheraton's all-day Mediterranean restaurant with a show kitchen and city views, open 06:30–23:30.",
-     "rank": 12
+     "rank": 13
     },
     {
      "place_id": "dz-bejaia-sirene-bleu-tichy",
@@ -763,7 +776,7 @@
       "evidence_depth": 0.35
      },
      "reason": "Seaside fish restaurant in Tichy with tables by the water and an air-conditioned room; reviewers put a fish dinner around 2,000 DA a head.",
-     "rank": 13
+     "rank": 14
     },
     {
      "place_id": "dz-oran-les-gazelles-arzew",
@@ -776,19 +789,6 @@
       "evidence_depth": 0.35
      },
      "reason": "Seafront fish restaurant toward Arzew where terrace tables sit by the water at sunset; grilled fish, shrimp and paella, about 4,000–6,000 DA for two.",
-     "rank": 14
-    },
-    {
-     "place_id": "dz-oran-le-petit-chalet-ain-franin",
-     "score": 0.5275,
-     "components": {
-      "fit": 0.5,
-      "aesthetic": 0.5,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 0.7,
-      "evidence_depth": 0.35
-     },
-     "reason": "Seaside fish and seafood restaurant at Aïn Franin, east of Oran, that Petit Futé rates worth the trip for a day out.",
      "rank": 15
     }
    ]
@@ -5068,7 +5068,7 @@
      "score": 1.0,
      "high_confidence_sights": 16,
      "hotels_recorded": 5,
-     "dining_recorded": 60,
+     "dining_recorded": 64,
      "anchor_place_ids": [
       "dz-constantine-sidi-mcid-bridge",
       "dz-constantine-mellah-slimane-footbridge",
@@ -5082,7 +5082,7 @@
      "score": 1.0,
      "high_confidence_sights": 10,
      "hotels_recorded": 13,
-     "dining_recorded": 15,
+     "dining_recorded": 16,
      "anchor_place_ids": [
       "dz-ghardaia-ksar-ghardaia",
       "dz-ghardaia-grande-mosquee-ghardaia",
@@ -5096,7 +5096,7 @@
      "score": 1.0,
      "high_confidence_sights": 10,
      "hotels_recorded": 23,
-     "dining_recorded": 81,
+     "dining_recorded": 166,
      "anchor_place_ids": [
       "dz-oran-santa-cruz-fort",
       "dz-oran-santa-cruz-chapel",
@@ -5138,7 +5138,7 @@
      "score": 0.76,
      "high_confidence_sights": 6,
      "hotels_recorded": 6,
-     "dining_recorded": 14,
+     "dining_recorded": 41,
      "anchor_place_ids": [
       "dz-tipaza-archaeological-park",
       "dz-tipaza-royal-mausoleum",
@@ -5152,7 +5152,7 @@
      "score": 0.7,
      "high_confidence_sights": 5,
      "hotels_recorded": 4,
-     "dining_recorded": 18,
+     "dining_recorded": 25,
      "anchor_place_ids": [
       "dz-tizi-ouzou-djurdjura-national-park",
       "dz-tizi-ouzou-lalla-khedidja",
@@ -5166,7 +5166,7 @@
      "score": 0.64,
      "high_confidence_sights": 4,
      "hotels_recorded": 10,
-     "dining_recorded": 34,
+     "dining_recorded": 52,
      "anchor_place_ids": [
       "dz-setif-djemila-ruins",
       "dz-setif-djemila-museum",
@@ -5260,7 +5260,7 @@
    "scope": "per_city_dynamic",
    "criteria": "Computed at request time: candidates with published hours that are open between now+30min and now+3h, in the user's city, plus events from events/ and nightlife/recurring-events.json happening tonight; ranked by the same score with fit = 0.6 + 0.2 late_close + 0.2 live_music/dj. Static list below is only the candidate pool (places with published hours).",
    "evidence_strength": "moderate",
-   "count": 169,
+   "count": 179,
    "candidate_place_ids": [
     "dz-algiers-sofitel-bar-oasis",
     "dz-algiers-sheraton-1001-nuits",
@@ -5370,6 +5370,7 @@
     "dz-oran-las-palmas",
     "dz-oran-le-cintra",
     "dz-oran-kaia-pool-club",
+    "dz-oran-el-firdaous",
     "dz-oran-havana-coffee",
     "dz-oran-pralin-illusion",
     "dz-oran-coralia-pecherie",
@@ -5379,12 +5380,17 @@
     "dz-oran-layali-zaman",
     "dz-oran-khayma-beni-chougrane",
     "dz-oran-111-restaurant",
+    "dz-oran-illusia-maraval",
+    "dz-oran-brunch-la-cerise",
+    "dz-oran-les-dauphins-arzew",
+    "dz-oran-residence-arsenal-arzew",
     "dz-oran-havana-club-hotel-liberte",
     "dz-oran-so-pizz-gambetta",
     "dz-oran-restaurant-la-corniche",
     "dz-oran-so-pizz-maraval",
     "dz-oran-pizza-up-seddikia",
     "dz-oran-maharaja-indian-restaurant",
+    "dz-oran-burj-wahran",
     "dz-oran-fresh-up-restaurant-cafe-brunch",
     "dz-oran-so-pizz-usto",
     "dz-oran-maharaja-indian-restaurant-az-mall",
@@ -5398,6 +5404,8 @@
     "dz-setif-crepolio",
     "dz-setif-migusto",
     "dz-setif-lhacienda",
+    "dz-setif-texmex-setif",
+    "dz-setif-naturalia-grill",
     "dz-setif-keyf-i-mangal",
     "dz-setif-tajinia",
     "dz-setif-lemet-zmene",
@@ -5424,6 +5432,8 @@
     "dz-tizi-ouzou-le-bagdad",
     "dz-tizi-ouzou-clarkston",
     "dz-tizi-ouzou-restaurant-pranzo",
+    "dz-tizi-ouzou-restaurant-lotus",
+    "dz-tizi-ouzou-night-food-truck",
     "dz-tizi-ouzou-chez-moh-lounes-azazga",
     "dz-tizi-ouzou-mouaici-azazga",
     "dz-tizi-ouzou-chez-nous-tigzirt",

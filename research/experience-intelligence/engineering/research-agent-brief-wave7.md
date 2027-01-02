@@ -17,3 +17,5 @@ Changes from the wave 4 format:
 - Write the file early and rewrite it as you go (the whole file with a python script), because your run may be cut off; re-read it ~10 s after the last write. Every line must parse as JSON and name a target id.
 
 Return under 150 words: lines written, counts by verdict, confidence raised, categories corrected, rejected reasons, fetches used.
+
+Note from round 2: in "set", primary_category, neighbourhood and address REPLACE the current value, so put them there only when the value is wrong and your source shows the right one. Every other field in set only fills empty fields. Source "type" must be one of: official_site, official_social, government, tourism_board, publication, directory, review_platform, wiki, event_organiser, map_data, other.

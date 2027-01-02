@@ -2034,13 +2034,28 @@
      "title": "Restaurants in Tipasa — Restaurant Guru",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Restaurants pas chers à Tipaza (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424906-Tipasa_Tipaza_Province.html",
+     "title": "Restaurants in Tipasa (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "rg"
+      "w7a",
+      "w7b"
      ]
     },
     "cuisine": {
@@ -2051,9 +2066,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
@@ -2061,7 +2076,15 @@
      "views"
     ]
    },
-   "notes": "Restaurant Guru shows 4.9 from ~1,980 votes (aggregated). Seafood option."
+   "notes": "Restaurant Guru shows 4.9 from ~1,980 votes (aggregated). Seafood option.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh's Tipaza list and Tripadvisor's Tipasa list (both independent of the record's Restaurant Guru source) list Fontaine d'Or in Tipaza; Tripadvisor tags it French / bars & pubs. No address shown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-le-dauphin",
@@ -2145,13 +2168,28 @@
      "title": "Restaurants in Tipasa — Restaurant Guru",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424906-Tipasa_Tipaza_Province.html",
+     "title": "Restaurants in Tipasa (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://fr.cybo.com/DZ-biz/restaurant-le-dauphin",
+     "title": "Restaurant Le Dauphin - HFV2+639, Tipaza (Cybo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "rg"
+      "w7a",
+      "w7b"
      ]
     },
     "cuisine": {
@@ -2162,16 +2200,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "prices"
     ]
    },
-   "notes": "Not the Algiers/Fouka restaurants of the same name."
+   "notes": "Not the Algiers/Fouka restaurants of the same name.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Tripadvisor's Tipasa restaurant list (steakhouse/seafood) and a Cybo business listing titled 'Restaurant Le Dauphin - HFV2+639, Tipaza' (search result, page not opened), both independent of Restaurant Guru, show it in Tipaza. No street address.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-albert-camus",
@@ -2183,8 +2229,8 @@
    "record_type": "permanent_venue",
    "city": "tipaza",
    "wilaya": "Tipaza",
-   "neighbourhood": null,
-   "address": null,
+   "neighbourhood": "Port de Tipaza",
+   "address": "Port de Tipaza, Tipaza 42000",
    "location": {
     "lat": null,
     "lng": null,
@@ -2255,27 +2301,48 @@
      "title": "Restaurants in Tipasa — Restaurant Guru",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Restaurants pas chers à Tipaza (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "rg"
+      "w7a"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "prices"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected neighbourhood: None -> 'Port de Tipaza'; address: None -> 'Port de Tipaza, Tipaza 42000'. Winrouh (independent of Restaurant Guru) lists Restaurant Albert Camus at 'Port de Tipaza, Tipaza 42000'; neighbourhood filled from it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-la-couronne",
@@ -2355,27 +2422,50 @@
      "title": "Restaurants in Tipasa — Restaurant Guru",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Restaurants pas chers à Tipaza (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424906-Tipasa_Tipaza_Province.html",
+     "title": "Restaurants in Tipasa (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "rg"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "prices"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh and Tripadvisor (both independent of Restaurant Guru) list Restaurant La Couronne in Tipaza; Tripadvisor tags it French/African. Winrouh's address text ('high Place de') is garbled, so no address set.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-cherchell-museum",
@@ -3275,13 +3365,20 @@
      "title": "Restaurants in Tipasa - Restaurant Guru (list page, fetched)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424906-Tipasa_Tipaza_Province.html",
+     "title": "Restaurants in Tipasa (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -3303,8 +3400,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -3312,7 +3409,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: French, Italian, Mediterranean, Tunisian, Algerian; rating 3.7 (19 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: French, Italian, Mediterranean, Tunisian, Algerian; rating 3.7 (19 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Tripadvisor's Tipasa list (independent of Restaurant Guru) lists Restaurant BIT ALLAMMA, Italian/French. No address shown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-casa-mia-plus",
@@ -3485,13 +3590,20 @@
      "title": "Restaurants in Tipasa - Restaurant Guru (list page, fetched)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424906-Tipasa_Tipaza_Province.html",
+     "title": "Restaurants in Tipasa (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -3513,8 +3625,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -3522,7 +3634,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 4.1 (59 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 4.1 (59 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Tripadvisor's Tipasa list (independent of Restaurant Guru) lists La Casa Food. No address or cuisine shown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-langoustine",
@@ -3632,7 +3752,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: seafood restaurant; rating 3.3 (28 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: seafood restaurant; rating 3.3 (28 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-les-grands-thermes",
@@ -3641,7 +3769,7 @@
    "city": "tipaza",
    "wilaya": "Tipaza",
    "neighbourhood": "Tipaza centre / port",
-   "address": null,
+   "address": "Rue Aissat Idir, Tipaza",
    "location": {
     "lat": 36.592,
     "lng": 2.447,
@@ -3701,13 +3829,20 @@
      "title": "Restaurants in Tipasa - Restaurant Guru (list page, fetched)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Restaurants pas chers à Tipaza (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -3726,11 +3861,17 @@
       "s1"
      ],
      "note": "Directory price marker only"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -3738,7 +3879,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 3.1 (43 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 3.1 (43 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected address: None -> 'Rue Aissat Idir, Tipaza'. Winrouh (independent of Restaurant Guru) lists Restaurant les Grand Thermes at Rue Aissat Idir, Tipaza (plus code HCVX+46M). Address filled. Record dz-tipaza-restaurant-les-grands-thermes-2 is the same place.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-so-frisco-glace",
@@ -3943,7 +4092,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 4.1 (60 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 4.1 (60 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-terazza-chez-ziani",
@@ -4042,7 +4199,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (85 votes). Live 'open until' badges on the list page were not recorded as hours. Terrace implied by the name only; moments.terrace not set. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (85 votes). Live 'open until' badges on the list page were not recorded as hours. Terrace implied by the name only; moments.terrace not set. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-la-cote-42",
@@ -4145,7 +4310,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating no score shown (84 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating no score shown (84 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-house-of-fish",
@@ -4246,7 +4419,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating no score shown (26 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating no score shown (26 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-la-montana",
@@ -4255,7 +4436,7 @@
    "city": "tipaza",
    "wilaya": "Tipaza",
    "neighbourhood": "Tipaza centre / port",
-   "address": null,
+   "address": "Rue de Chenoua (Rue de chenwa), Tipaza",
    "location": {
     "lat": 36.592,
     "lng": 2.447,
@@ -4315,13 +4496,20 @@
      "title": "Restaurants in Tipasa - Restaurant Guru (list page, fetched)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Restaurants pas chers à Tipaza (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -4333,11 +4521,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -4345,7 +4539,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (252 votes). Live 'open until' badges on the list page were not recorded as hours. Score not shown on the list page; confidence kept low. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (252 votes). Live 'open until' badges on the list page were not recorded as hours. Score not shown on the list page; confidence kept low. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected address: None -> 'Rue de Chenoua (Rue de chenwa), Tipaza'. Winrouh (independent of Restaurant Guru) lists La Montana at 'Rue de chenwa, Tipaza'. Address filled.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-ali-bab-chenoua",
@@ -4444,7 +4646,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Single Trip.com listing; no rating, hours or price shown. [wave 2]"
+   "notes": "Single Trip.com listing; no rating, hours or price shown. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Trip.com and Tripadvisor list Ali Bab (Chenoua, Tipasa 42000, seafood/Mediterranean); Trip.com's text mirrors Tripadvisor's, so no independent source was found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-la-pose",
@@ -4543,7 +4753,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Single Trip.com listing; type and hours unconfirmed. [wave 2]"
+   "notes": "Single Trip.com listing; type and hours unconfirmed. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Tripadvisor and Trip.com list La Pose under Tipasa; Trip.com's text mirrors Tripadvisor's, so they are not independent. Trip.com gives 'Rue 1er Novembre, Tipasa 16000': 16000 is an Algiers postcode, and the same Trip.com block places Stavolta Lounge (Draria, Algiers) in 'Tipasa', so the town is doubtful.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-hotel-cote-turquoise",
@@ -5411,13 +5629,20 @@
      "title": "Restaurants in Fouka - Restaurant Guru (list page, fetched)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Restaurants pas chers à Tipaza (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -5439,8 +5664,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -5448,7 +5673,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating no score shown (290 votes). Live 'open until' badges on the list page were not recorded as hours. Score not shown; kept low. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating no score shown (290 votes). Live 'open until' badges on the list page were not recorded as hours. Score not shown; kept low. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Winrouh (independent of Restaurant Guru) lists Fouked's in Fouka, Tipaza. No street address.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-liberte-fouka",
@@ -5456,8 +5689,8 @@
    "record_type": "permanent_venue",
    "city": "tipaza",
    "wilaya": "Tipaza",
-   "neighbourhood": "Fouka",
-   "address": null,
+   "neighbourhood": "Douaouda Marine",
+   "address": "Douaouda Marine, Tipaza 42000",
    "location": {
     "lat": 36.66,
     "lng": 2.74,
@@ -5521,13 +5754,20 @@
      "title": "Restaurants in Fouka - Restaurant Guru (list page, fetched)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Restaurants pas chers à Tipaza (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -5546,11 +5786,17 @@
       "s1"
      ],
      "note": "Directory price marker only"
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -5558,7 +5804,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: seafood restaurant; rating 5 (65 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: seafood restaurant; rating 5 (65 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected neighbourhood: 'Fouka' -> 'Douaouda Marine'; address: None -> 'Douaouda Marine, Tipaza 42000'. Winrouh (independent of Restaurant Guru) lists Restaurant Liberté at 'Douaouda Marine, Tipaza 42000'. Douaouda Marine is the coast next to Fouka; neighbourhood corrected to Douaouda Marine and address filled.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-le-recoin-kolea",
@@ -5665,7 +5919,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 4.8 (83 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 4.8 (83 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-qlyah-kolea",
@@ -5988,7 +6250,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 4.1 (26 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 4.1 (26 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-zaza-kolea",
@@ -6095,7 +6365,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: steakhouse; rating 5 (38 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: steakhouse; rating 5 (38 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-el-andalous-kolea",
@@ -6204,7 +6482,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 3.3 (76 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 3.3 (76 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-mr-nutella-kolea",
@@ -6531,7 +6817,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: crêpes/desserts (by name); rating no score shown (1106 votes). Live 'open until' badges on the list page were not recorded as hours. Score not shown on the list page. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: crêpes/desserts (by name); rating no score shown (1106 votes). Live 'open until' badges on the list page were not recorded as hours. Score not shown on the list page. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-pizza-chicago-kolea",
@@ -6629,7 +6923,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: pizza; rating 3.8 (43 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: pizza; rating 3.8 (43 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-vapiano-bou-ismail",
@@ -7063,7 +7365,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: cafeteria; rating no score shown (37 votes). Live 'open until' badges on the list page were not recorded as hours. Seafront location from the listing name. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: cafeteria; rating no score shown (37 votes). Live 'open until' badges on the list page were not recorded as hours. Seafront location from the listing name. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-hamouma-glaces-bou-ismail",
@@ -7172,7 +7482,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: ice cream and juice; rating 3.2 (16 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: ice cream and juice; rating 3.2 (16 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-le-chalutier-cherchell",
@@ -7351,13 +7669,20 @@
      "title": "Restaurants in Cherchell - Restaurant Guru (list page, fetched)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.cybo.com/DZ/cherchell/restaurants",
+     "title": "Restaurants in Cherchell (Cybo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -7372,8 +7697,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -7381,7 +7706,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 3.7 (39 votes). Live 'open until' badges on the list page were not recorded as hours. Name spelled 'Chercehllois' on the listing. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 3.7 (39 votes). Live 'open until' badges on the list page were not recorded as hours. Name spelled 'Chercehllois' on the listing. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Cybo's Cherchell directory (independent of the record's Restaurant Guru source) lists 'Sallé Cherchelois' (plus code J54Q+PF4, Cherchell), the same name spelt differently. No street address.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-marhba-cherchell",
@@ -7450,13 +7783,20 @@
      "title": "Restaurants in Cherchell - Restaurant Guru (list page, fetched)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.cybo.com/DZ/cherchell/restaurants",
+     "title": "Restaurants in Cherchell (Cybo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -7471,8 +7811,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -7480,7 +7820,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (147 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]"
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (147 votes). Live 'open until' badges on the list page were not recorded as hours. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Cybo's Cherchell directory (independent of Restaurant Guru) lists 'Restaurant marhba chez Ouzaghla' (plus code J55Q+87Q, Cherchell). No street address.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-cherchell-el-rahman-mosque",
@@ -11963,7 +12311,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.8 (31) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.8 (31) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-kunafa-tipaza",
@@ -12066,7 +12422,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.8 (28) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.8 (28) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-mustang-food-42",
@@ -12131,13 +12495,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Tipasa",
+     "title": "Restaurants in Tipasa (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -12161,8 +12532,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -12171,7 +12542,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.3 (55) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.3 (55) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tipasa list (independent of the record's Winrouh source) lists 'Mustang food 42' in Tipasa, Tipaza Province. No address shown there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-manel-bouhendi",
@@ -12238,13 +12617,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Tipasa",
+     "title": "Restaurants in Tipasa (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -12268,8 +12654,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -12278,7 +12664,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.6 (11) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.6 (11) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tipasa list (independent of the record's Winrouh source) lists 'Manel Bouhendi منال بوهندي' in Tipasa, Tipaza Province. No address shown there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-les-grands-thermes-2",
@@ -12383,7 +12777,16 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.2 (43) [Winrouh]. Listed type/cuisine: Méditerranéen. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.2 (43) [Winrouh]. Listed type/cuisine: Méditerranéen. Wave 3 dining-b list-page harvest. [wave 3]",
+   "duplicate_of": "dz-tipaza-restaurant-les-grands-thermes",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-tipaza-restaurant-les-grands-thermes",
+     "note": "Same restaurant as dz-tipaza-restaurant-les-grands-thermes: Winrouh's 'Restaurant les Grand Thermes' (Rue Aissat Idir, Tipaza) is the Restaurant Guru 'Restaurant les grand thermes' in Tipasa; same name and town.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-street-food-tipaza",
@@ -12448,13 +12851,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Tipasa",
+     "title": "Restaurants in Tipasa (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -12478,8 +12888,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -12488,7 +12898,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.0 (53) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.0 (53) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tipasa list (independent of the record's Winrouh source) lists 'Street food' in Tipasa, Tipaza Province. No address shown there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-switch",
@@ -12553,13 +12971,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Tipasa",
+     "title": "Restaurants in Tipasa (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -12583,8 +13008,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -12593,7 +13018,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.0 (14) [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.0 (14) [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tipasa list (independent of the record's Winrouh source) lists 'Restaurant switch' in Tipasa, Tipaza Province. No address shown there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-patisserie-mansouria",
@@ -12696,7 +13129,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.6 (24) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.6 (24) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-bim-tipaza",
@@ -12761,13 +13202,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Tipasa",
+     "title": "Restaurants in Tipasa (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -12791,8 +13239,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -12801,7 +13249,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.3 (40) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.3 (40) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tipasa list (independent of the record's Winrouh source) lists 'BIM Tipaza' in Tipasa, Tipaza Province. No address shown there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-youvi",
@@ -12908,7 +13364,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.3 (39) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.3 (39) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-wonder-foods-tipaza-ville",
@@ -12973,13 +13437,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Tipasa",
+     "title": "Restaurants in Tipasa (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -13003,8 +13474,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -13013,7 +13484,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.2 (100) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.2 (100) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tipasa list (independent of the record's Winrouh source) lists 'Wonder Foods - Tipaza ville' in Tipasa, Tipaza Province. No address shown there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-les-oursins",
@@ -13078,13 +13557,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurants-g2602584-Tipasa_Province.html",
+     "title": "Restaurants in Tipasa Province (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -13108,8 +13594,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -13118,7 +13604,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.4 (5) [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.4 (5) [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Tripadvisor's Tipasa Province list (independent of the record's Winrouh source) lists Restaurant les Oursins in Ain Tagourait, seafood/Mediterranean, matching the record's neighbourhood. A Trip.com listing titled 'Restaurant les Oursins' under the Attatba area also appeared in search.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-el-kahina",
@@ -13223,7 +13717,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.2 [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.2 [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not confirmed. Tripadvisor's Tipasa Province list has an 'El Kahina' seafood restaurant but places it in Ain Benian (Algiers province), while the record's Winrouh source gives 'Corniche, Tipaza 42000'. These may be different places; neither location is confirmed independently.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-le-romain",
@@ -13330,7 +13832,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.0 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.0 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found in Tipaza: the Winrouh Tipaza budget page given as its source no longer lists 'Le Romain' (26 names read on 2027-01-01), and no other Tipaza listing shows it. A 'Le Romain' restaurant exists in Tizi Ouzou (Tripadvisor and Restaurant Guru Tizi Ouzou lists; record dz-tizi-ouzou-le-romain), so this may be a mis-harvest. Consider removal after a check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-le-perdrix",
@@ -13437,7 +13947,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.7 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.7 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-oz-mutlu-istanbul",
@@ -13502,13 +14020,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Tipasa",
+     "title": "Restaurants in Tipasa (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -13532,8 +14057,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -13542,7 +14067,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Internationale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Internationale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tipasa list (independent of the record's Winrouh source) lists 'ÖZ Mutlu Istanbul Restaurant Elmanar Tipaza' in Tipasa, Tipaza Province. No address shown there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-tipasa-en-cornet",
@@ -13607,13 +14140,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Tipasa",
+     "title": "Restaurants in Tipasa (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -13637,8 +14177,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -13647,7 +14187,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tipasa list (independent of the record's Winrouh source) lists 'Tipasa en Cornet' in Tipasa, Tipaza Province. No address shown there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-le-chenoua",
@@ -13752,7 +14300,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.5 [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.5 [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-necib",
@@ -13761,7 +14317,7 @@
    "city": "tipaza",
    "wilaya": "Tipaza",
    "neighbourhood": "Cherchell",
-   "address": null,
+   "address": "Rue Abdelhak, Place de Cherchell, Cherchell",
    "location": {
     "lat": null,
     "lng": null,
@@ -13815,13 +14371,20 @@
      "title": "Tripadvisor city restaurant list",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.cybo.com/DZ/cherchell/restaurants",
+     "title": "Restaurants in Cherchell (Cybo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -13835,11 +14398,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -13848,7 +14417,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 4.0 (2) Tripadvisor [Tripadvisor]. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 4.0 (2) Tripadvisor [Tripadvisor]. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected address: None -> 'Rue Abdelhak, Place de Cherchell, Cherchell'. Cybo's Cherchell directory (independent of the record's Tripadvisor source) lists Restaurant Necib at 'Rue Abdelhak Place de Cherchell'. Address filled.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-patrimoine-cherchell",
@@ -13857,7 +14434,7 @@
    "city": "tipaza",
    "wilaya": "Tipaza",
    "neighbourhood": "Cherchell",
-   "address": null,
+   "address": "05 Rue Hamdani Brahem, Cherchell",
    "location": {
     "lat": null,
     "lng": null,
@@ -13911,13 +14488,28 @@
      "title": "Tripadvisor city restaurant list",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.cybo.com/DZ/cherchell/restaurants",
+     "title": "Restaurants in Cherchell (Cybo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://restaurantguru.com/Cherchell",
+     "title": "Restaurants in Cherchell (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -13931,11 +14523,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -13944,7 +14542,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 2.5 (2) Tripadvisor [Tripadvisor]. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 2.5 (2) Tripadvisor [Tripadvisor]. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected address: None -> '05 Rue Hamdani Brahem, Cherchell'. Cybo (05 Rue Hamdani Brahem) and Restaurant Guru's Cherchell list, both independent of the record's Tripadvisor source, list Patrimoine in Cherchell. Address filled.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-casanova-tedj-cherchell",
@@ -14010,13 +14616,20 @@
      "title": "Tripadvisor city restaurant list",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.cybo.com/DZ/cherchell/restaurants",
+     "title": "Restaurants in Cherchell (Cybo)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -14033,8 +14646,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -14043,7 +14656,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: American, Pizza, Cafe. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: American, Pizza, Cafe. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Cybo's Cherchell directory (independent of Tripadvisor) lists 'Casanova tedj cherchell' (plus code J54P+CRW, Cherchell). No street address.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-le-green-cherchell",
@@ -14106,13 +14727,20 @@
      "title": "Tripadvisor city restaurant list",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Cherchell",
+     "title": "Restaurants in Cherchell (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -14129,8 +14757,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -14139,7 +14767,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Cafe. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Cafe. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Cherchell list (independent of the record's Tripadvisor source) lists 'Le green coffee' in Cherchell, taken to be the same café (Tripadvisor tags Le Green as a café).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-piccadilly-fast-food-tipaza",
@@ -14238,7 +14874,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 5.0 (2) Tripadvisor [Tripadvisor]. Listed type/cuisine: Italian, American. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 5.0 (2) Tripadvisor [Tripadvisor]. Listed type/cuisine: Italian, American. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Tripadvisor lists 'Piccadilly fast food - Tipaza' in Tipasa (city and province lists); not on Restaurant Guru's or Winrouh's Tipaza lists, and searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-le-romarin",
@@ -14305,13 +14949,20 @@
      "title": "Tripadvisor city restaurant list",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Tipasa",
+     "title": "Restaurants in Tipasa (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -14328,8 +14979,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -14338,7 +14989,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Algerian. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Algerian. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tipasa list (independent of the record's Tripadvisor source) lists 'Le romarin lunch' in Tipasa, taken to be the same place. No address shown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-restaurant-le-petit-pecheur",
@@ -14405,13 +15064,20 @@
      "title": "Tripadvisor city restaurant list",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Tipasa",
+     "title": "Restaurants in Tipasa (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -14428,8 +15094,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -14438,7 +15104,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Algerian. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Algerian. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tipasa list (independent of Tripadvisor) lists 'Cafétéria le Petit Pêcheur' among Tipasa seafood listings. No address shown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-arsenal-tipaza",
@@ -14537,7 +15211,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Lebanese, Mediterranean. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Lebanese, Mediterranean. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Tripadvisor lists 'Arsenal' in Tipasa (city and province lists); not on Restaurant Guru's or Winrouh's Tipaza lists, and searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-ain-ksiba",

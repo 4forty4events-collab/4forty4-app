@@ -2582,7 +2582,15 @@
      "still operating"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not on Restaurant Guru's Sétif pages 1-4, Winrouh's Sétif list or Cybo's fast-food list. Trip.com has listings under the same name (titles seen in search), but Trip.com restaurant pages may draw on the same listing data as Tripadvisor, so they were not counted as independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-havana-cafe",
@@ -2677,7 +2685,15 @@
      "still operating"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not on Restaurant Guru's Sétif pages 1-4, Winrouh's Sétif list or Cybo's fast-food list. Trip.com has listings under the same name (titles seen in search), but Trip.com restaurant pages may draw on the same listing data as Tripadvisor, so they were not counted as independent. Trip.com files its 'Havana cafe' under Ouled Sabor, a commune next to Sétif; location not changed on that basis alone.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-pizza-pino",
@@ -4756,7 +4772,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -4764,7 +4780,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Restaurant Guru.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-lhacienda",
@@ -5143,7 +5167,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -5151,7 +5175,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not on Restaurant Guru's Sétif pages 1-4, Winrouh's Sétif list or Cybo; searches found only Tripadvisor.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-lasiatico",
@@ -5159,7 +5191,7 @@
    "record_type": "permanent_venue",
    "city": "setif",
    "wilaya": "Sétif",
-   "neighbourhood": null,
+   "neighbourhood": "Centre-ville",
    "address": null,
    "location": {
     "precision": "unknown",
@@ -5220,20 +5252,41 @@
      "title": "Best Restaurants in Setif, Algeria - Tripadvisor",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/setif/occasion/budget",
+     "title": "Winrouh: restaurants pas chers à Sétif",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://restaurantguru.com/LAsiatico-Setif-2",
+     "title": "Restaurant Guru: L'Asiatico, Setif",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -5241,7 +5294,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected neighbourhood: None -> 'Centre-ville'. Winrouh's Sétif budget list (independent of Tripadvisor) lists L'Asiatico (Asian) in Sétif centre-ville; neighbourhood set (was empty). Restaurant Guru also has its own L'Asiatico Sétif page (title seen in search).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-le-serail-lounge",
@@ -5321,7 +5382,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -5329,7 +5390,15 @@
      "price"
     ]
    },
-   "notes": "Park Mall also lists 'Le Serail Snack' (food court); relationship between the two not established. [wave 2]"
+   "notes": "Park Mall also lists 'Le Serail Snack' (food court); relationship between the two not established. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not on Restaurant Guru's Sétif pages 1-4 or Winrouh's Sétif list; searches found only Tripadvisor. The record's note about a 'Le Serail Snack' in Park Mall could not be re-checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-illusia",
@@ -5340,9 +5409,10 @@
    "neighbourhood": null,
    "address": null,
    "location": {
-    "precision": "unknown",
-    "lat": null,
-    "lng": null
+    "lat": 36.19084,
+    "lng": 5.42448,
+    "precision": "exact",
+    "source_id": "w7a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [],
@@ -5392,20 +5462,33 @@
      "title": "Best Restaurants in Setif, Algeria - Tripadvisor",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://mapcarta.com/N4100749291",
+     "title": "Mapcarta (OpenStreetMap): illusia, fast food restaurant, Sétif",
+     "type": "map_data",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -5413,7 +5496,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Mapcarta/OpenStreetMap (independent of Tripadvisor) maps 'illusia' as a fast-food restaurant (node 4100749291) in Sétif near the Bouaroua shopping centre, at 36.19084, 5.42448; coordinates set from that page. Primary category left as restaurant (schema has no fast-food value).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-khaima-ham-ham",
@@ -5491,7 +5582,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -5499,7 +5590,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not on Restaurant Guru's Sétif pages 1-4, Winrouh's Sétif list or Cybo's fast-food list. Trip.com has listings under the same name (titles seen in search), but Trip.com restaurant pages may draw on the same listing data as Tripadvisor, so they were not counted as independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-w11",
@@ -5575,7 +5674,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "operating status",
      "address",
@@ -5584,7 +5683,15 @@
      "cuisine"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Wikivoyage names W11; not on Restaurant Guru, Winrouh or Tripadvisor Sétif lists, and searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-cafe-napolitan-djahid",
@@ -5671,7 +5778,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -5679,7 +5786,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-texmex-setif",
@@ -5688,7 +5803,7 @@
    "city": "setif",
    "wilaya": "Sétif",
    "neighbourhood": null,
-   "address": null,
+   "address": "25 Avenue du 1er Novembre, Sétif",
    "location": {
     "precision": "unknown",
     "lat": null,
@@ -5747,13 +5862,20 @@
      "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/setif/occasion/budget",
+     "title": "Winrouh: restaurants pas chers à Sétif",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "hours": {
@@ -5761,12 +5883,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -5774,7 +5902,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected address: None -> '25 Avenue du 1er Novembre, Sétif'. Winrouh's Sétif budget list (independent of Restaurant Guru) lists TEXMEX SETIF at 25 Av. du 1er Novembre, Sétif; address set.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-restaurant-healthy",
@@ -5782,8 +5918,8 @@
    "record_type": "permanent_venue",
    "city": "setif",
    "wilaya": "Sétif",
-   "neighbourhood": null,
-   "address": null,
+   "neighbourhood": "El Gasria",
+   "address": "Près de la clinique Babor, El Gasria, Sétif",
    "location": {
     "precision": "unknown",
     "lat": null,
@@ -5840,20 +5976,39 @@
      "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/setif/occasion/budget",
+     "title": "Winrouh: restaurants pas chers à Sétif",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -5861,7 +6016,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected address: None -> 'Près de la clinique Babor, El Gasria, Sétif'; neighbourhood: None -> 'El Gasria'. Winrouh's Sétif budget list (independent of Restaurant Guru) lists 'Healthy' (international) near the Babor clinic, El Gasria, Sétif; address and neighbourhood set (neighbourhood was empty).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-cafe-grain-de-soleil",
@@ -5937,7 +6100,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -5945,7 +6108,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-damasco-shawarma",
@@ -5954,11 +6125,12 @@
    "city": "setif",
    "wilaya": "Sétif",
    "neighbourhood": null,
-   "address": null,
+   "address": "6C5Q+7C2, Sétif",
    "location": {
-    "precision": "unknown",
-    "lat": null,
-    "lng": null
+    "lat": 36.20814,
+    "lng": 5.43852,
+    "precision": "approximate",
+    "source_id": "w7a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -6011,20 +6183,39 @@
      "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/setif/occasion/budget",
+     "title": "Winrouh: restaurants pas chers à Sétif",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -6032,7 +6223,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected address: None -> '6C5Q+7C2, Sétif'. Winrouh's Sétif budget list (independent of Restaurant Guru) lists Damasco Shawarma (grills) at plus code 6C5Q+7C2, Sétif, which decodes (reference Sétif) to about 36.2081, 5.4385. Address and coordinates set from that plus code.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-the-mix-maison-safri",
@@ -6108,7 +6307,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -6116,7 +6315,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. Winrouh lists a 'Maison Safri' café (record dz-setif-maison-safri) with no address; not enough to show the two are the same venue. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-pizzeria-los-tacos",
@@ -6127,9 +6334,10 @@
    "neighbourhood": null,
    "address": null,
    "location": {
-    "precision": "unknown",
-    "lat": null,
-    "lng": null
+    "lat": 36.19241,
+    "lng": 5.42437,
+    "precision": "exact",
+    "source_id": "w7b"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -6185,20 +6393,41 @@
      "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/setif/occasion/budget",
+     "title": "Winrouh: restaurants pas chers à Sétif",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://mapcarta.com/N4102546889",
+     "title": "Mapcarta (OpenStreetMap): Pizzeria Los Tacos, Sétif",
+     "type": "map_data",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -6206,7 +6435,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Winrouh's Sétif budget list (independent of Restaurant Guru) lists Pizzeria Los Tacos (burgers) in Sétif; no address given. Mapcarta/OpenStreetMap also maps Pizzeria Los Tacos (node 4102546889) near the Bouaroua shopping centre at 36.19241, 5.42437; coordinates set.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-khaima-el-hodna",
@@ -6290,7 +6527,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -6298,7 +6535,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-khaima-el-hadj-ahmed",
@@ -6395,7 +6640,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -6403,7 +6648,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-chay-el-tadj",
@@ -6482,7 +6735,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -6490,7 +6743,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-chay-timimoun",
@@ -6569,7 +6830,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -6577,7 +6838,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-kunafista",
@@ -6661,7 +6930,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -6669,7 +6938,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Restaurant Guru.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-naturalia-grill",
@@ -6678,11 +6955,12 @@
    "city": "setif",
    "wilaya": "Sétif",
    "neighbourhood": null,
-   "address": null,
+   "address": "59QR+WWF, Sétif",
    "location": {
-    "precision": "unknown",
-    "lat": null,
-    "lng": null
+    "lat": 36.18981,
+    "lng": 5.3923,
+    "precision": "approximate",
+    "source_id": "w7a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -6735,13 +7013,20 @@
      "title": "Restaurants in Setif - Restaurant Guru (list, page 2)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/setif/occasion/budget",
+     "title": "Winrouh: restaurants pas chers à Sétif",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "hours": {
@@ -6749,12 +7034,24 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -6762,7 +7059,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected address: None -> '59QR+WWF, Sétif'. Winrouh's Sétif budget list (independent of Restaurant Guru) lists Naturalia Grill (meat and grills) at plus code 59QR+WWF, which decodes (reference Sétif) to about 36.1898, 5.3923. Address and coordinates set from that plus code.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-ferjioua-grills",
@@ -6849,7 +7154,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -6857,7 +7162,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-zitouni-creme",
@@ -6947,7 +7260,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "type",
      "address",
@@ -6956,7 +7269,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Restaurant Guru.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-benouji-tea-shop",
@@ -7035,7 +7356,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -7043,7 +7364,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-au-coin-gourmand",
@@ -7119,7 +7448,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -7127,7 +7456,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the Trip.com listing was found: not on Restaurant Guru's El Eulma or Sétif pages, Tripadvisor's Sétif list or Winrouh. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-patisserie-la-bourgeoise",
@@ -7203,7 +7540,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -7211,7 +7548,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the Trip.com listing was found: not on Restaurant Guru's El Eulma or Sétif pages, Tripadvisor's Sétif list or Winrouh. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-complexe-es-salam",
@@ -7385,7 +7730,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -7393,7 +7738,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the Trip.com listing was found: not on Restaurant Guru's El Eulma or Sétif pages, Tripadvisor's Sétif list or Winrouh, and name searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-cafe-el-manara-el-eulma",
@@ -7469,7 +7822,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -7477,7 +7830,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the Trip.com listing was found: not on Restaurant Guru's El Eulma or Sétif pages, Tripadvisor's Sétif list or Winrouh. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-keyf-i-mangal",
@@ -11719,13 +12080,20 @@
      "title": "Djémila - Wikipedia",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://uk.trip.com/travel-guide/foods/Djemila-1911749-restaurant/Hotel%20Belle%20Vue%20Restaurant-46270427",
+     "title": "Trip.com: Hotel Belle Vue Restaurant, Djemila",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -11745,16 +12113,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "possibly_closed",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "operating status",
      "hours",
      "meal prices"
     ]
    },
-   "notes": "Lonely Planet text is undated and likely pre-2023. [wave 2]"
+   "notes": "Lonely Planet text is undated and likely pre-2023. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com (independent of Lonely Planet) has a 'Hotel Belle Vue Restaurant' listing under Djemila; search result title only, so current operation and details not read.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-djemila-restaurant-des-excursions",
@@ -11834,7 +12210,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "operating status",
      "location",
@@ -11842,7 +12218,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Lonely Planet's entry was found; Trip.com's Djémila restaurant results show a Belle Vue restaurant but not this one.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-maison-de-la-culture-de-setif",
@@ -13749,7 +14133,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.1/5 (176) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.1/5 (176) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Winrouh.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-maison-safri",
@@ -13852,7 +14244,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 3.9/5 (119) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 3.9/5 (119) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Winrouh. Restaurant Guru lists 'The Mix By Maison Safri' (record dz-setif-the-mix-maison-safri); neither page gives an address, so it is not clear whether the two records are one venue or two outlets of the same brand.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-restaurant-cheikh-aissa",
@@ -13959,7 +14359,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.1/5 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.1/5 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Winrouh.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-seven-days",
@@ -14024,13 +14432,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurant Guru: Sétif restaurants",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -14054,8 +14469,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -14064,7 +14479,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.9/5 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.9/5 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Sétif page (independent of Winrouh) lists 'Seven Days Pizza' in its delivery section; Winrouh places Seven Days on Bd Chelihi Kouider. Same name and city; treated as the same fast-food/pizza outlet.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-restaurant-el-hidhab",
@@ -14171,7 +14594,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.9/5 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.9/5 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Winrouh. Searches return only the El Hidhab hotel in Sétif; whether the restaurant belongs to it is not shown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-mr-crunchy",
@@ -14236,13 +14667,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurant Guru: Sétif restaurants",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -14266,8 +14704,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -14276,7 +14714,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.8/5 [Winrouh]. Listed type/cuisine: Internationale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.8/5 [Winrouh]. Listed type/cuisine: Internationale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Sétif page (independent of Winrouh) lists 'Mr crunchy setif' in its takeaway section. Winrouh places it in Park Mall.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-manola-chicken",
@@ -14381,7 +14827,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.8/5 (5) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.8/5 (5) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-chicken-master-setif",
@@ -14486,7 +14940,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.8/5 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.8/5 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-tacos-2-lyon",
@@ -14551,13 +15013,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.cybo.com/DZ/s%C3%A9tif/fast-food-restaurants/",
+     "title": "Cybo: fast-food restaurants in Sétif",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -14581,8 +15050,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -14591,7 +15060,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.7/5 (175) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.7/5 (175) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Cybo's Sétif fast-food list (independent of Winrouh) has 'Tacos 2 lyon bouaroua' at plus code 5CRG+R7P, while Winrouh gives Tacos 2 Lyon at 5CRQ+3P2, about 1 km apart; the brand is confirmed in Sétif but these may be two branches, so no coordinates set.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-frenchy-setif",
@@ -14696,7 +15173,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.6/5 (125) [Winrouh]. Listed type/cuisine: Asiatique. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.6/5 (125) [Winrouh]. Listed type/cuisine: Asiatique. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Winrouh. Restaurant Guru lists a 'Frenchy Pizzas' in Sétif, but Winrouh types Frenchy Setif as Asian at Rue Bouatoura Meryem, so they were not treated as the same place.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-manhattan-fast-food",
@@ -14801,7 +15286,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 5.0/5 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 5.0/5 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-vesuvio-19",
@@ -14906,7 +15399,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 5.0/5 (1) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 5.0/5 (1) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-restaurant-khaima",
@@ -14917,9 +15418,10 @@
    "neighbourhood": "Sétif",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.19433,
+    "lng": 5.39846,
+    "precision": "exact",
+    "source_id": "w7a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -14973,13 +15475,28 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://mapcarta.com/fr/N6268667185",
+     "title": "Mapcarta (OpenStreetMap): Khaima (الخيمة), restaurant, Sétif",
+     "type": "map_data",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://restaurantguru.com/mtam-alkhymh-styf-Setif",
+     "title": "Restaurant Guru: مطعم الخيمة سطيف (Restaurant Khaima Sétif)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -14998,13 +15515,13 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -15013,7 +15530,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.4/5 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.4/5 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Mapcarta/OpenStreetMap (independent of Winrouh) maps a restaurant 'Khaima' (الخيمة, node 6268667185) about 190 m from the Babor clinic post office, consistent with Winrouh's 'between the hospital and Cité Gasria'; coordinates 36.19433, 5.39846 set. Match is by name and area, not by address. Restaurant Guru also has a page 'مطعم الخيمة سطيف' (title seen in search).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-doctor-burger",
@@ -15118,7 +15643,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.2/5 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.2/5 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Winrouh.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-la-colombe",
@@ -15223,7 +15756,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.1/5 [Winrouh]. Listed type/cuisine: Internationale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.1/5 [Winrouh]. Listed type/cuisine: Internationale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Winrouh.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-restaurant-la-hotte",
@@ -15288,13 +15829,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Setif/2",
+     "title": "Restaurant Guru: Sétif restaurants, page 2",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -15318,8 +15866,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -15328,7 +15876,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.0/5 [Winrouh]. Listed type/cuisine: Internationale. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.0/5 [Winrouh]. Listed type/cuisine: Internationale. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Sétif ranking (page 2, independent of Winrouh) lists 'Restaurant La Hotte' as a restaurant/fast food.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-la-braza",
@@ -15433,7 +15989,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.0/5 [Winrouh]. Listed type/cuisine: Viandes & Grillades. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.0/5 [Winrouh]. Listed type/cuisine: Viandes & Grillades. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Winrouh.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-five-pizza",
@@ -15498,13 +16062,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurant Guru: Sétif restaurants",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -15528,8 +16099,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -15538,7 +16109,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.8/5 [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.8/5 [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Sétif page (independent of Winrouh) lists 'Five Pizza' as a pizzeria.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-abracadabra-setif",
@@ -15643,7 +16222,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 2.1/5 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 2.1/5 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-king-of-kebab",
@@ -15748,7 +16335,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Oriental. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Oriental. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-chi-s-burger",
@@ -15813,13 +16408,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Setif/3",
+     "title": "Restaurant Guru: Sétif restaurants, page 3",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -15843,8 +16445,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -15853,7 +16455,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Sétif ranking (page 3, independent of Winrouh) lists 'Chi's Burger' as fast food.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-wonder-food-s-setif",
@@ -15918,13 +16528,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurant Guru: Sétif restaurants",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -15948,8 +16565,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -15958,7 +16575,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Sétif page (independent of Winrouh) lists 'Wonder Food's Sétif' in its delivery section.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-pizzeria-five-2",
@@ -16063,7 +16688,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Winrouh. Restaurant Guru has 'Five Pizza' (a separate record) but no 'Five 2'.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-choco-mondo-6is-chocolaterie",
@@ -16166,7 +16799,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-la-gourmande",
@@ -16271,7 +16912,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-restaurant-l-univers",
@@ -16376,7 +17025,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.4/5 (2) [Winrouh]. Listed type/cuisine: Méditerranéen. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.4/5 (2) [Winrouh]. Listed type/cuisine: Méditerranéen. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-la-citadelle",
@@ -16384,12 +17041,13 @@
    "record_type": "permanent_venue",
    "city": "setif",
    "wilaya": "Sétif",
-   "neighbourhood": "Sétif",
+   "neighbourhood": "El Maabouda",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.19025,
+    "lng": 5.38484,
+    "precision": "exact",
+    "source_id": "w7a"
    },
    "primary_category": "restaurant",
    "secondary_categories": [
@@ -16441,13 +17099,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://mapcarta.com/fr/W1234969867",
+     "title": "Mapcarta (OpenStreetMap): la citadelle, restaurant, Douar El Maabouda, Sétif",
+     "type": "map_data",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -16466,13 +17131,19 @@
     "location": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -16481,7 +17152,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 4.0/5 (5) [Winrouh]. Listed type/cuisine: Oriental. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 4.0/5 (5) [Winrouh]. Listed type/cuisine: Oriental. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "corrected neighbourhood: 'Sétif' -> 'El Maabouda'. Mapcarta/OpenStreetMap (independent of Winrouh) maps 'la citadelle' restaurant (way 1234969867) at Douar El Maabouda, Sétif, matching Winrouh's 'Maabouda'; coordinates 36.19025, 5.38484 and neighbourhood set (neighbourhood was only 'Sétif', the city).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-la-chaumiere-club",
@@ -16588,7 +17267,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.9/5 (4) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.9/5 (4) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found on Restaurant Guru's Sétif pages 1-4, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page; name searches found nothing independent of Winrouh.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-mercado-restaurant-pizzeria",
@@ -16694,7 +17381,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Pizza, Seafood. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Pizza, Seafood. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not on Restaurant Guru's Sétif pages 1-4, Winrouh's Sétif list or Cybo's fast-food list; searches found only Tripadvisor.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-orlando-dz",
@@ -16792,7 +17487,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Pizza, Cafe. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Pizza, Cafe. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not on Restaurant Guru's Sétif pages 1-4, Winrouh's Sétif list or Cybo's fast-food list. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-resto-plaza",
@@ -16898,7 +17601,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Italian, French. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Italian, French. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not on Restaurant Guru's Sétif pages 1-4, Winrouh's Sétif list or Cybo's fast-food list. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-delicia-food",
@@ -16998,7 +17709,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Algerian. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Algerian. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Tripadvisor's Sétif list shows Delicia Food (Algerian). Not on Winrouh's Sétif page; searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-restaurant-pizzeria-el-fouara",
@@ -17103,7 +17822,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: 3/5 (1 avis) Petit Futé [Petit Futé]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: 3/5 (1 avis) Petit Futé [Petit Futé]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Petit Futé lists 'Restaurant Pizzeria El Fouara, rue Abane Ramdane, Sétif' (seen again on its Adekar page, same site). Not on Tripadvisor's, Winrouh's or Restaurant Guru's Sétif pages read; no independent source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-la-pena",
@@ -17199,7 +17926,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Restaurant. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Restaurant. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the Trip.com listing was found: not on Restaurant Guru's El Eulma or Sétif pages, Tripadvisor's Sétif list or Winrouh, and name searches found nothing else.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-kitchen-bisbis",
@@ -17262,13 +17997,20 @@
      "title": "Trip.com restaurant page \"Kitchen Bisbis\" (search result title)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/El-Eulma",
+     "title": "Restaurant Guru: El Eulma restaurants",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -17285,8 +18027,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -17295,7 +18037,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Restaurant. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Restaurant. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's El Eulma page (independent of the Trip.com listing) lists 'kitchen bisbis'.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-ikjan",
@@ -18503,7 +19253,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found outside Restaurant Guru's El Eulma page: no Winrouh, Tripadvisor or map listing turned up in name searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-malbanat-othmani-2-el-eulma",
@@ -18597,7 +19355,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2] Restaurant Guru types it as a Turkish restaurant; 'malbana' in the name denotes a dairy-dessert shop. [wave 5]"
+   "notes": "[wave 5, ar-east2] Restaurant Guru types it as a Turkish restaurant; 'malbana' in the name denotes a dairy-dessert shop. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found outside Restaurant Guru's El Eulma page: no Winrouh, Tripadvisor or map listing turned up in name searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-restaurant-l-oasis-el-eulma",
@@ -18692,7 +19458,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found outside Restaurant Guru's El Eulma page: not on Winrouh's lists or Tripadvisor's Sétif list. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-barista-coffee-el-eulma",
@@ -18783,7 +19557,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not found outside Restaurant Guru's El Eulma page: not on Winrouh's lists or Tripadvisor's Sétif list. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-khaymat-ain-arnat",
@@ -18880,7 +19662,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Restaurant Guru's Aïn Arnat page lists it. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-cafe-bellil",
@@ -18969,7 +19759,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-cafe-el-zaim",
@@ -19058,7 +19856,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-coffee-shop-popeye",
@@ -19147,7 +19953,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-cafe-al-salam",
@@ -19236,7 +20050,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Not among the 45 Winrouh Sétif entries, Tripadvisor's Sétif list, Cybo's Sétif fast-food list or Petit Futé's Sétif page. No separate name search was run for it (the shared search budget ran out), so a recheck could still confirm it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-mr-pasta",
@@ -19329,7 +20151,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-restaurant-salaheddine",
@@ -19419,7 +20249,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-grizzo-burgers",
@@ -19512,7 +20350,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-pizzalif",
@@ -19604,7 +20450,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-chicha-a-setif",

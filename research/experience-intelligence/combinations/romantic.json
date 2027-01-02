@@ -3891,12 +3891,10 @@
     "Belloua access path",
     "travel minutes are researcher estimates"
    ],
-   "operational_status": "unverified",
+   "operational_status": "partially_verified",
    "verification_checks": {
     "checked_on": "2027-01-01",
-    "issues": [
-     "stop 1 Mount Belloua viewpoint: low confidence"
-    ],
+    "issues": [],
     "unknown": [
      "start time is a rule (e.g. sunset), not a clock time",
      "stop 1 Mount Belloua viewpoint: no position",

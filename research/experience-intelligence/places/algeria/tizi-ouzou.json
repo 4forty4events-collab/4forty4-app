@@ -5202,13 +5202,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "prices"
     ]
    },
-   "notes": "Evendo lists it under bars; \"beverage\" refers to soft drinks as far as evidence shows. [wave 2]"
+   "notes": "Evendo lists it under bars; \"beverage\" refers to soft drinks as far as evidence shows. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-le-216",
@@ -5311,14 +5319,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-pranzo",
@@ -5549,7 +5565,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "basement location detail",
      "exact location",
@@ -5557,7 +5573,15 @@
      "rating"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-lotus",
@@ -5635,13 +5659,20 @@
      "title": "Restaurant Lotus, Tizi Ouzou Travel Guide (Evendo)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou/2",
+     "title": "Restaurantes en Tizi Ouzou, página 2 (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -5665,14 +5696,22 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tizi Ouzou list (independent of the record's Evendo source) ranks Restaurant Lotus 34th in Tizi Ouzou. No address shown there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-assiette-aux-saveurs",
@@ -5773,7 +5812,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
@@ -5782,7 +5821,15 @@
      "street address"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-mama-s",
@@ -5883,7 +5930,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
@@ -5892,7 +5939,15 @@
      "street address"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source. Evendo gives only 'Tizi Ouzou 15000' (no street), so it cannot be matched to Mama's Brunch (Rue Kerrad Rachid, dz-tizi-ouzou-mamas-brunch); possibly the same business, not confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-marbella",
@@ -5968,14 +6023,20 @@
      "title": "Maison Sadoudi page, related venues (Evendo)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -5991,9 +6052,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
@@ -6002,7 +6063,15 @@
      "street address"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tizi Ouzou list (independent of the record's Evendo sources) lists Restaurant Marbella among take-away restaurants. No address shown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-le-114-restaurant",
@@ -6011,7 +6080,7 @@
    "city": "tizi-ouzou",
    "wilaya": "Tizi Ouzou",
    "neighbourhood": null,
-   "address": null,
+   "address": "En face la prison, Bd Khaled Khodja, Tizi Ouzou 15000",
    "location": {
     "lat": 36.7118,
     "lng": 4.0459,
@@ -6078,14 +6147,28 @@
      "title": "Maison Sadoudi page, related venues (Evendo)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/tizi-ouzou/occasion/budget",
+     "title": "Restaurants pas chers à Tizi Ouzou (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou/4",
+     "title": "Restaurantes en Tizi Ouzou, página 4 (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -6098,12 +6181,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "opening hours",
@@ -6112,7 +6201,15 @@
      "street address"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected address: None -> 'En face la prison, Bd Khaled Khodja, Tizi Ouzou 15000'. Winrouh lists Le 114 Restaurant at 'En Face La Prison, Bd Khaled Khodja, Tizi Ouzou 15000' and Restaurant Guru ranks 'Le 114' 70th in Tizi Ouzou; both independent of the record's Evendo sources. Address filled.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-la-residence",
@@ -6202,7 +6299,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "existence on site",
@@ -6211,7 +6308,15 @@
      "street address"
     ]
    },
-   "notes": "Trip.com labels the area \"Tizi Ufella\", the same label it gives L'Ambassade, Le Bagdad and Hôtel Ittourar, which Evendo places in Tizi Ouzou. [wave 2]"
+   "notes": "Trip.com labels the area \"Tizi Ufella\", the same label it gives L'Ambassade, Le Bagdad and Hôtel Ittourar, which Evendo places in Tizi Ouzou. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-cafe-soleil",
@@ -6301,7 +6406,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "existence on site",
@@ -6310,7 +6415,15 @@
      "street address"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-night-food-truck",
@@ -6393,13 +6506,20 @@
      "title": "Best Nightclubs in Tizi Ouzou (Evendo)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -6423,15 +6543,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "prices",
      "rating basis (4 reviews)"
     ]
    },
-   "notes": "Evendo files it under nightclubs; it is a food truck. [wave 2]"
+   "notes": "Evendo files it under nightclubs; it is a food truck. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tizi Ouzou list (independent of Evendo) lists 'Night food truck' among take-away places. Matches the record (a food truck, not a nightclub).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-rich-tacos-cafe-chicha",
@@ -8664,7 +8792,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "alcohol service",
      "exact location",
@@ -8673,7 +8801,15 @@
      "street address"
     ]
    },
-   "notes": "Listed as bar and restaurant by Evendo; alcohol not confirmed. [wave 2]"
+   "notes": "Listed as bar and restaurant by Evendo; alcohol not confirmed. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Unresolved: Winrouh (independent of Evendo) lists a 'Le Légendaire' (Algérien traditionnel) at Route Nationale 12, Tizi Ouzou 15000, on its Tizi Ouzou commune page, while Evendo places its bar-restaurant Le Légendaire in Azazga. RN12 links both towns, so it may or may not be the same place; left unconfirmed and neighbourhood unchanged. Check on a map.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-la-grotte-azazga",
@@ -8763,7 +8899,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "existence on site",
@@ -8772,7 +8908,15 @@
      "street address"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-chez-nous-tigzirt",
@@ -10314,7 +10458,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "current operation",
@@ -10323,7 +10467,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Petit Futé lists it (also on its Adekar page, same site). Not on Restaurant Guru's Azeffoun list (25 names read).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-hotel-le-marin-azeffoun",
@@ -13427,7 +13579,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.3/5 (114) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.3/5 (114) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-de-la-kabylie",
@@ -13637,7 +13797,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.2/5 (24) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.2/5 (24) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-patisserie-rahoui",
@@ -13740,7 +13908,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien 4.0/5 (142) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien 4.0/5 (142) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-el-padre",
@@ -14698,7 +14874,7 @@
    "city": "tizi-ouzou",
    "wilaya": "Tizi Ouzou",
    "neighbourhood": "Tizi Ouzou",
-   "address": null,
+   "address": "À côté de la CASNOS, Bd Krim Belkacem, Tizi Ouzou 15000",
    "location": {
     "lat": null,
     "lng": null,
@@ -14752,13 +14928,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -14779,11 +14962,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -14792,7 +14981,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected address: None -> 'À côté de la CASNOS, Bd Krim Belkacem, Tizi Ouzou 15000'. Restaurant Guru's Tizi Ouzou list (independent of the record's Winrouh source) lists 'Maison Celia Tizi ouzou' among take-away places. Winrouh gives 'a côté de la CASNOS, Bd Krim Belkacem'.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-natsukashi",
@@ -15493,13 +15690,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurants-g2602621-Tizi_Ouzou_Tizi_Ouzou_Province.html",
+     "title": "Restaurants in Tizi Ouzou (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -15523,8 +15727,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -15533,7 +15737,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.8/5 (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.8/5 (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Tripadvisor's Tizi Ouzou restaurant list (independent of the record's Winrouh source) lists 'Hermes lounge cafe', tagged French. No address shown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-maison-mezghana-patisserie",
@@ -15636,7 +15848,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien 3.7/5 (5) [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien 3.7/5 (5) [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-patisserie-opera-tizi-ouzou",
@@ -15739,7 +15959,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-pizzeria-mezghana-el-forno",
@@ -16012,13 +16240,20 @@
      "title": "Winrouh restaurant directory list page",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -16042,8 +16277,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location/coordinates",
@@ -16052,7 +16287,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru's Tizi Ouzou list (independent of Winrouh) lists 'Patisserie Mezghana Centre Ville' as a pastry shop. Winrouh gives 04 Bd Mohand Saïd Ouzeffoun.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-tacos-by-paris",
@@ -16566,7 +16809,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien (9) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien (9) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-chez-mingo",
@@ -16879,7 +17130,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Ratings shown on list pages: Très bien (8) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Ratings shown on list pages: Très bien (8) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-la-grotte-azazga-2",
@@ -16975,7 +17234,16 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Restaurant. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Restaurant. Wave 3 dining-b list-page harvest. [wave 3]",
+   "duplicate_of": "dz-tizi-ouzou-restaurant-la-grotte-azazga",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-tizi-ouzou-restaurant-la-grotte-azazga",
+     "note": "Same place as dz-tizi-ouzou-restaurant-la-grotte-azazga: both records cite the same Trip.com listing (Restaurant la grotte Azazga, id 136949074) and the same town.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-cafeteria-du-stade-chez-ahmed",
@@ -17071,7 +17339,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Café. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Café. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-cafeteria-belhout",
@@ -17167,7 +17443,15 @@
      "price in DZD"
     ]
    },
-   "notes": "Listed type/cuisine: Café. Wave 3 dining-b list-page harvest. [wave 3]"
+   "notes": "Listed type/cuisine: Café. Wave 3 dining-b list-page harvest. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-allees-couvertes-ath-rhouna",
@@ -18928,7 +19212,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-patisserie-la-lycienne-tigzirt",
@@ -19017,7 +19309,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-du-boulevard-tigzirt",
@@ -19696,7 +19996,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-le-majestic-azazga",
@@ -19769,26 +20077,49 @@
      "title": "Restaurantes en Azazga (Restaurant Guru)",
      "type": "review_platform",
      "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tripadvisor.com/Restaurants-g15245215-Azazga_Tizi_Ouzou_Province.html",
+     "title": "Restaurants in Azazga (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g15245215-d25429933-Reviews-Restaurant_Le_MAJESTIC-Azazga_Tizi_Ouzou_Province.html",
+     "title": "Restaurant Le MAJESTIC, Azazga (Tripadvisor)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
     "last_verified": "2027-01-01",
-    "confidence": "low",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Tripadvisor (independent of the record's Restaurant Guru source) lists Restaurant Le MAJESTIC in Azazga, tagged French/American, with its own review page. No address read.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-le-gros-chene-azazga",
@@ -19877,7 +20208,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-le-manoir-azazga",
@@ -19966,7 +20305,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-yemma-gouraya-azazga",
@@ -20057,7 +20404,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-cafeteria-les-palmiers-azazga",
@@ -20146,7 +20501,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-chaplin-pizza-au-feu-de-bois",
@@ -20688,7 +21051,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-mamas-brunch",
@@ -20698,7 +21069,7 @@
    "city": "tizi-ouzou",
    "wilaya": "Tizi Ouzou",
    "neighbourhood": "Tizi Ouzou",
-   "address": null,
+   "address": "Rue Kerrad Rachid, Tizi Ouzou",
    "location": {
     "lat": null,
     "lng": null,
@@ -20763,19 +21134,32 @@
      "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
      "type": "review_platform",
      "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7a",
+     "url": "https://winrouh.com/restaurants/tizi-ouzou/occasion/budget",
+     "title": "Restaurants pas chers à Tizi Ouzou (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
      ]
     }
    },
    "verification": {
     "last_verified": "2027-01-01",
-    "confidence": "low",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
@@ -20783,7 +21167,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "corrected address: None -> 'Rue Kerrad Rachid, Tizi Ouzou'. Winrouh (independent of the record's Restaurant Guru source) lists Mama's Brunch at Rue Kerrad Rachid, Tizi Ouzou. Address filled.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-chicago-burger",
@@ -21425,7 +21817,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-le-petit-mignon-ami-rabah-dbk",
@@ -21609,7 +22009,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-azaghar-azeffoun",
@@ -21698,7 +22106,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-excellente-famille-azeffoun",
@@ -21788,7 +22204,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-le-phare-d-azeffoun",
@@ -21971,7 +22395,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found: not on the other directory pages read for its town (Restaurant Guru, Winrouh, Tripadvisor, Cybo where reachable) nor in searches. The shared web-search budget ran out before every name had its own search, so a later check may still find it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-restaurant-le-vieux-pecheur-azeffoun",
@@ -22273,7 +22705,15 @@
      "current operation"
     ]
    },
-   "notes": "Music evenings were reported as a new Ramadan 2023 concept (ObservAlgérie, 9 Apr 2023); the manager was considering year-round events. Not recorded as a regular live-music venue. [wave 6]"
+   "notes": "Music evenings were reported as a new Ramadan 2023 concept (ObservAlgérie, 9 Apr 2023); the manager was considering year-round events. Not recorded as a regular live-music venue. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found only the record's ObservAlgérie article (Apr 2023); no second source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tizi-ouzou-mirqis-klub",

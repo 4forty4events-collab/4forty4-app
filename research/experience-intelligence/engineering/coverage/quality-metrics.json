@@ -1,31 +1,32 @@
 {
  "generated": "2027-01-01",
- "unique_places": 4390,
- "duplicates_marked": 31,
- "independently_verified": 1092,
+ "unique_places": 4382,
+ "duplicates_marked": 39,
+ "independently_verified": 1247,
  "by_confidence": {
   "high": 223,
-  "medium": 1362,
-  "low": 2805
+  "medium": 1517,
+  "low": 2642
  },
- "possibly_closed": 22,
- "with_published_hours": 337,
+ "possibly_closed": 17,
+ "with_published_hours": 339,
  "with_hours_from_official_source": 63,
- "with_coordinates": 1782,
- "with_exact_coordinates": 284,
+ "with_coordinates": 1796,
+ "with_exact_coordinates": 295,
  "with_sourced_price_dzd": 108,
  "with_website": 82,
- "with_social_link": 265,
+ "with_social_link": 285,
  "with_licensed_image": 0,
- "investigated_by_enrichment": 1790,
+ "investigated_by_enrichment": 2307,
  "enrichment_verdicts": {
-  "enriched": 279,
-  "not_found": 956,
-  "confirmed": 296,
-  "closed": 8,
+  "enriched": 312,
+  "not_found": 1314,
+  "confirmed": 418,
+  "closed": 11,
   "corrected": 10,
   "new_record": 253,
-  "recategorised": 1
+  "recategorised": 1,
+  "duplicate_of:dz-oran-restaurant-st-tropez": 1
  },
  "by_city_group": {
   "algiers": {
@@ -99,7 +100,7 @@
    "stays": 25,
    "dining": 46,
    "activities": 18,
-   "cafes": 17
+   "cafes": 16
   },
   "jijel": {
    "outdoors": 12,
@@ -109,8 +110,8 @@
   },
   "oran": {
    "nightlife": 37,
-   "dining": 360,
-   "cafes": 115,
+   "dining": 357,
+   "cafes": 113,
    "culture": 54,
    "outdoors": 44,
    "activities": 60,
@@ -135,7 +136,7 @@
    "culture": 31,
    "outdoors": 42,
    "stays": 9,
-   "dining": 61,
+   "dining": 60,
    "cafes": 12,
    "activities": 10
   },
@@ -144,7 +145,7 @@
    "stays": 7,
    "activities": 18,
    "culture": 33,
-   "dining": 83,
+   "dining": 82,
    "cafes": 23,
    "nightlife": 3
   },

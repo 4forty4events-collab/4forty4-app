@@ -4323,7 +4323,15 @@
      "hours"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-tiddis",
@@ -7547,7 +7555,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-touareg-forestier",
@@ -8161,7 +8177,15 @@
     "operating_status": "unknown",
     "needs_verification": []
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-rockys-grills",
@@ -8258,7 +8282,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "An Instagram account 'Rocky's Grill (@rocky.grill)' appears in search, but its title names no city; not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-le-dome",
@@ -9960,7 +9992,15 @@
      "coordinates"
     ]
    },
-   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]"
+   "notes": "Known only from an Evendo listing title; details not fetched. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-l-asiatico",
@@ -21918,7 +21958,15 @@
    "notes": "Cuisine/type on list page: Restaurant (syrian). Rating text shown on list page — Restaurant Guru: 2.5 (38). [wave 3]",
    "name_alt": {
     "ar": "يامال الشام"
-   }
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-master-chef-el-khroub",
@@ -22157,7 +22205,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: Pizzeria. Rating text shown on list page — Restaurant Guru: 1.2 (35). [wave 3]"
+   "notes": "Cuisine/type on list page: Pizzeria. Rating text shown on list page — Restaurant Guru: 1.2 (35). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found Il Capo restaurants in other countries only (a Wanderlog 'Il Capo' is in Santo Domingo); nothing independent in Ali Mendjeli or Constantine.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-magic-meals",
@@ -26598,16 +26654,29 @@
      "title": "Winrouh — Restaurants à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/qadh-zman-llmakwlat-altqlydyh-Constantine",
+     "title": "قعدة زمان للمأكولات التقليدية, Constantine – Restaurant Guru",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.tripadvisor.com/Restaurants-g734459-Constantine_Constantine_Province.html",
+     "title": "Restaurants in Constantine – Tripadvisor list",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
-     ],
-     "note": "directory list-page mention only"
+      "w7a",
+      "w7b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -26621,19 +26690,34 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ],
+     "note": "Restaurant Guru: حي الوفاء تحت الدائرة الجديدة (Cité El Wafa, below the new daïra); Winrouh: 9 Rue des Frères Neghigroud. Unresolved."
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "exact location / coordinates",
      "opening hours",
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: traditional algerian. Rating text shown on list page — Winrouh: Très bien, 5.0/5 (7 avis); Winrouh: Excellent (7 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: traditional algerian. Rating text shown on list page — Winrouh: Très bien, 5.0/5 (7 avis); Winrouh: Excellent (7 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru (independent of Winrouh) lists 'قعدة زمان للمأكولات التقليدية' (traditional food: kesra, meat, sandwiches, pizza) in Constantine, open 11AM–11PM daily, Google 4.5 from 35 reviews. Its address (Cité El Wafa, below the new daïra) differs from Winrouh's 9 Rue des Frères Neghigroud, so the address was not changed. Arabic name for name_alt: قعدة زمان للمأكولات التقليدية. Tripadvisor's C",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-le-ks-constantine",
@@ -26677,16 +26761,21 @@
      "title": "Winrouh — Restaurants à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.instagram.com/le_ks_bellevue/",
+     "title": "Le_ks_constantine (@le_ks_bellevue) – Instagram (search-result title only; page not readable)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -26703,8 +26792,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -26712,7 +26801,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Winrouh: Très bien, 4.1/5 (45 avis); Winrouh: Très bien (45 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Winrouh: Très bien, 4.1/5 (45 avis); Winrouh: Très bien (45 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "An Instagram account 'Le_ks_constantine (@le_ks_bellevue)' appears in search, independent of Winrouh. The handle suggests the Bellevue area of Constantine; Winrouh gives 38 Boulevard Pasteur. Neither address nor neighbourhood changed, as only the search-result title could be read.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-laymoon-coffee-shop",
@@ -27024,7 +27121,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien, 3.9/5. [wave 3]"
+   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien, 3.9/5. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-django-box",
@@ -27171,15 +27276,21 @@
      "title": "Winrouh — Restaurants pas cher à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.instagram.com/drunch_25/",
+     "title": "D R U N C H (@drunch_25) – Instagram (search-result title only; page not readable)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -27195,8 +27306,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location / coordinates",
@@ -27204,7 +27315,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food, brunch. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: fast food, brunch. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "An Instagram account 'DRUNCH (@drunch_25)' appears in search, independent of Winrouh; 25 is Constantine's wilaya number, which fits, but the title does not name the city. Search-result title only; address (16 Rue Abane Ramdane per Winrouh) not re-checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mr-iskandarani",
@@ -28001,15 +28120,21 @@
      "title": "Winrouh — Restaurants pas cher à Constantine (list page)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://restaurantguru.com/Pizzeria-La-Mega-Constantine-2",
+     "title": "Pizzeria La Mega, Constantine – Restaurant Guru",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "directory list-page mention only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -28025,16 +28150,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "exact location / coordinates",
      "opening hours",
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: pizzeria. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Restaurant Guru (independent of Winrouh) lists Pizzeria La Mega in Constantine (address 'Unnamed Rd'), 369 Google reviews, shown open 10AM–10PM with Friday closed. Facebook pages for 'La Méga Pizza' in Sidi Mabrouk, Les Arcades and El Khroub also appear, so several branches exist; which one this record means is not certain.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-london-madame-rock",
@@ -28181,7 +28314,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: traditional algerian. Rating text shown on list page — Winrouh: Bien. [wave 3]"
+   "notes": "Cuisine/type on list page: traditional algerian. Rating text shown on list page — Winrouh: Bien. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "A Facebook page 'DAR El BEY دار الباي' appears in search but its title names no city. It may be the same place as dz-constantine-el-bey-restaurant (Evendo, traditional Algerian), but no source links the two, so no duplicate is marked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-patisserie-la-tulipe",
@@ -28924,7 +29065,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: mediterranean. Rating text shown on list page — Winrouh: Bien, 4.5/5 (3 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: mediterranean. Rating text shown on list page — Winrouh: Bien, 4.5/5 (3 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page names a Le Vieux Rocher restaurant on Boulevard Zighoud Youcef. Hotel sites list a 'Hôtel le V. Rocher' in Aïn Smara (Constantine province, plus code 7G54+2V6), but nothing links it to this restaurant, so it is not used.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-cafe-maracana",
@@ -29281,7 +29430,15 @@
      "operating status"
     ]
    },
-   "notes": "Cuisine/type on list page: fast food, lounge. Rating text shown on list page — Winrouh: Bien 4.7/5 (5 avis); Winrouh: 4.7 (5 avis). [wave 3]"
+   "notes": "Cuisine/type on list page: fast food, lounge. Rating text shown on list page — Winrouh: Bien 4.7/5 (5 avis); Winrouh: 4.7 (5 avis). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-el-bey-mosque",
@@ -31348,7 +31505,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page independent of the record's existing source was found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-arwah-zouaghi",
