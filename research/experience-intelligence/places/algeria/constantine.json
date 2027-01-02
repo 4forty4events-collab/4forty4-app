@@ -6176,7 +6176,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; only the Evendo 'nightclub' listing. Likely a billiards/pool hall, unverified.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-playstation-imad",
@@ -6269,7 +6277,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; only the Evendo listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-nabeul-tunisien",
@@ -13060,7 +13076,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-paradis-shopping",
@@ -13148,7 +13172,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-place-de-la-breche",
@@ -13224,13 +13256,28 @@
      "title": "la place de la bréche Travel Guide (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://repository.univ-setif.dz/handle/123456789/820",
+     "title": "La requalification de la place de la brèche à Constantine (Université de Sétif)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://dspace.univ-constantine3.dz/jspui/bitstream/123456789/841/1/Pour%20un%20autre%20visage%20de%20l%e2%80%99urbanit%c3%a9%20dans%20la%20place%20DE%20LA%20BRECHE.pdf",
+     "title": "Pour un autre visage de l'urbanité dans la place de la Brèche (Université Constantine 3)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "price": {
@@ -13248,8 +13295,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "coordinates",
@@ -13257,7 +13304,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Two university theses on the Place de la Brèche in Constantine (titles seen in search results); Trip.com also has a 'Place du 1er novembre' point of interest in Constantine. Independent of the Evendo listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-statue-constantin",
@@ -13356,7 +13411,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Evendo listings found; not in the Ministry of Culture's protected-property list for Constantine. No independent source located in French or Arabic searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-sidi-lakhdar-mosque",
@@ -13554,13 +13617,20 @@
      "title": "La Medersa: A Beacon of Knowledge in Constantine (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.m-culture.gov.dz/images/DCRPC/LBCP_PDF/25-Constantine.pdf",
+     "title": "Ministère de la Culture: Liste générale des biens culturels protégés (25) Constantine, 2019",
+     "type": "government",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "official",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "price": {
@@ -13571,8 +13641,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
@@ -13581,7 +13651,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "The Ministry of Culture list of protected property for Constantine includes 'Partie de l'ancienne médersa qui renferme les tombeaux de Salah-Bey et de sa famille' (classified 1913). Caution: the Evendo 'La Médersa' listing may instead point to the early-20th-century médersa building in the city cent",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-institut-francais",
@@ -13780,7 +13858,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "programme",
@@ -13788,7 +13866,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Press found on Constantine culture venues (APS, Algérie360) names other houses of culture, not this one.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-souk-el-asr",
@@ -14082,20 +14168,26 @@
      "title": "Reconversion du marché et revitalisation à Rahbet Essouf - Université Sétif (search result)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/soirees-a-constantine-rush-sur-les-rotisseries",
+     "title": "Soirées à Constantine : rush sur les rôtisseries – Algérie360 (2017)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "coordinates",
@@ -14104,7 +14196,15 @@
      "coordinates"
     ]
    },
-   "notes": "Rahbet Essouf (wool market square) is a separate old-city square studied in the Sétif thesis; included as context only. [wave 2]"
+   "notes": "Rahbet Essouf (wool market square) is a separate old-city square studied in the Sétif thesis; included as context only. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Algérie360 (June 2017) names 'Rahbet Ledjmel' as the old-city quarter of Constantine where long-established grill sellers work (one opens the last 10 days of Ramadan). Independent of Al-Ain and the Sétif repository.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-aqueduc-romain",
@@ -14179,13 +14279,28 @@
      "title": "Verified Places in Constantine - Tripbase",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.m-culture.gov.dz/images/DCRPC/LBCP_PDF/25-Constantine.pdf",
+     "title": "Ministère de la Culture: Liste générale des biens culturels protégés (25) Constantine, 2019",
+     "type": "government",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://dspace.univ-constantine3.dz/jspui/bitstream/123456789/1840/1/la%20conservation%20int%c3%a9gr%c3%a9e%20dans%20un%20p%c3%a9rim%c3%a8tre%20de%20protection%20cas%20de%20l%27aqueduc%20romain%20de%20consatntine%20.pdf",
+     "title": "La conservation intégrée dans un périmètre de protection: cas de l'aqueduc romain de Constantine (Université Constantine 3)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "price": {
@@ -14196,8 +14311,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "high",
     "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
@@ -14206,7 +14321,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Ministry of Culture's list of protected cultural property for Constantine (2019) includes 'Aqueduc Romain', commune of Constantine, classified under the 1900 law; a Constantine 3 university thesis also studies its protection perimeter. Both independent of the Tripbase listing. Access/visiting arrang",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mosque-ibn-el-qayyim",
@@ -14293,7 +14416,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "visiting rules",
@@ -14301,7 +14424,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-amira-land",
@@ -14662,7 +14793,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "location",
      "whether this is the Blikaz project on Djebel Ouahch",
@@ -14671,7 +14802,15 @@
      "coordinates"
     ]
    },
-   "notes": "Algérie360 (2018) described a Blikaz amusement park with a 'Grand 8' and 50 m Ferris wheel planned at Djebel Ouahch; link to Mega Land not confirmed. [wave 2]"
+   "notes": "Algérie360 (2018) described a Blikaz amusement park with a 'Grand 8' and 50 m Ferris wheel planned at Djebel Ouahch; link to Mega Land not confirmed. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Only RCDB pages (the record's own sources) found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-koty-land",
@@ -14763,7 +14902,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-magic-land",
@@ -14856,7 +15003,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-amusement-park-pine",
@@ -14952,7 +15107,16 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "duplicate_of": "dz-constantine-snober-land",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-constantine-snober-land",
+     "note": "Evendo gives this park only the plus code 7M7Q+JC2, El Khroub, which decodes (8F887M7Q+JC2) to about 36.2640, 6.6885, roughly 90 m from the Snober Land record's coordinates (36.2636, 6.6893). 'Snober' is Arabic for pine (الصنوبر), so 'Amusement park pine' is very likely Snober Land listed twice.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-mila-old-town",
@@ -15290,14 +15454,20 @@
      "title": "Hamma Bouziane (town) - Wikipedia (search result)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://arabicpost.net/%d9%85%d9%86%d9%88%d8%b9%d8%a7%d8%aa/2023/05/07/%d8%aa%d9%82%d8%b7%d9%8a%d8%b1-%d8%a7%d9%84%d9%88%d8%b1%d8%af-%d9%81%d9%8a-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1/",
+     "title": "تاريخ عادة تقطير الورد في مدينة قسنطينة – Arabic Post (2023)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "season": {
@@ -15309,8 +15479,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "a named workshop open to visitors",
@@ -15319,7 +15489,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Arabic Post (May 2023) says Hamma Bouziane is the best-known area in Algeria for growing roses and orange blossom used by Constantine's rose-water distillers, independent of Algérie360 and Wikipedia. It is a seasonal craft tradition rather than a fixed venue with a named address.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-annexe-de-la-bibliotheque-nationale-d-algerie",
@@ -15628,13 +15806,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source beyond its Facebook page; search results were a Re-Play billiards hall in France.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-salle-de-jeux-ps4-zouaghi",
@@ -15726,13 +15912,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-association-algerienne-de-paintball-constantine",
@@ -15821,14 +16015,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "field location",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source beyond its Facebook page. It is an association, and no fixed playing field was found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-telepherique-de-constantine",
@@ -16226,13 +16428,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "current condition",
      "address"
     ]
    },
-   "notes": "Source is a TV news report (source type set official_social as it is the broadcaster's own page). [wave 3]"
+   "notes": "Source is a TV news report (source type set official_social as it is the broadcaster's own page). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for the club itself; APS covers a 'Cirta equestrian festival' but the club was not named in search results.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-spa-harim-sultan-constantine",
@@ -16324,13 +16534,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-bibliotheque-principale-de-lecture-publique-de-constantine",
@@ -16425,14 +16643,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "hours",
      "events"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Also a public library, not clearly a leisure destination.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-bibliotheque-malek-haddad",
@@ -16530,7 +16756,15 @@
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Note: an APS article (Dec 2026) names a 'Maison de la culture Malek Haddad' in Constantine hosting Dima Jazz events; whether that is the same building as the 'Bibliothèque Malek Hadd",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-kaadet-zman",
@@ -28840,7 +29074,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -28848,7 +29082,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group listings found (Hotels.com/Expedia/Travelocity), which are copies of the cited source. Expedia has two listings, 'Hocine Hotel Constantine' (h104043654, El Khroub) and 'Hotel Hocine' (h22012421); they may be the same or different properties.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-speleo-club-constantine",
@@ -29044,7 +29286,15 @@
      "whether active"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source beyond its Facebook page; searches returned French hiking clubs.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-restaurant-piscine-boulefkhad",
@@ -29315,7 +29565,15 @@
      "relation to Resto El Khayem Plus"
     ]
    },
-   "notes": "Possibly linked to the existing record Resto El Khayem Plus; not merged because the link is unconfirmed. Wave 5 ar-east stream. [wave 5]"
+   "notes": "Possibly linked to the existing record Resto El Khayem Plus; not merged because the link is unconfirmed. Wave 5 ar-east stream. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group listings (same property id h36166608) and a lastminute.com page, which probably draws on the same feed; not counted as independent. A separate record 'Resto El Khayem Plus' (El Khroub) exists.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-hotel-el-gariyoun",
@@ -29419,7 +29677,15 @@
      "exact location"
     ]
    },
-   "notes": "Latin transliteration of the name is the researcher's; only the Arabic name is sourced. Wave 5 ar-east stream. [wave 5]"
+   "notes": "Latin transliteration of the name is the researcher's; only the Arabic name is sourced. Wave 5 ar-east stream. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source beyond its Facebook page; not found in El Khroub hotel listings in search results.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-international-malouf-festival-constantine",
@@ -29627,13 +29893,28 @@
      "title": "قسنطينة: الطبعة الـ11 للمهرجان الدولي للإنشاد من الـ25 إلى الـ30 جوان - Radio Algérie (search result)",
      "type": "publication",
      "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.horizons.dz/2024/03/festival-international-de-linchad-la-10e-edition-du-1er-au-5-avril/",
+     "title": "Horizons (2024): Festival international de l'Inchad, la 10e édition du 1er au 5 avril",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://fr.allafrica.com/stories/202506260694.html",
+     "title": "AllAfrica/APS (2025): Ouverture du 11e festival international de l'Inchad",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -29648,19 +29929,33 @@
       "s1"
      ],
      "note": "commune centre only; venue position not established"
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
     "last_verified": "2027-01-01",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "confidence": "medium",
+    "operating_status": "seasonal",
     "needs_verification": [
      "year of the 11th edition",
      "venue",
      "whether still held"
     ]
    },
-   "notes": "Headline only. Wave 5 ar-east stream. [wave 5]"
+   "notes": "Headline only. Wave 5 ar-east stream. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Horizons says the 10th edition opened 1 April 2024 at the Théâtre régional Mohamed Tahar-Fergani de Constantine (1–5 April); AllAfrica reports the 11th edition opening in late June 2025. Independent of the Radio Algérie source. Dates vary by year.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-rahala-restaurant-cafe-lounge",
@@ -29754,7 +30049,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-djebel-chettaba",
@@ -29836,19 +30139,26 @@
      "title": "في ظل الطقس الربيعي.. اكتساح سياحي للمناطق الطبيعية (Echorouk, 11 May 2025)",
      "type": "publication",
      "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7a",
+     "url": "https://fac.umc.edu.dz/snv/bibliotheque/biblio/mmf/2021/Caract%c3%a9ristiques%20des%20Col%c3%a9opt%c3%a8res%20Carabid%c3%a9s%20dans%20un%20milieu%20ferm%c3%a9%20au%20niveau%20de%20la%20r%c3%a9gion%20de%20Constantine%20(For%c3%aat%20de%20Chettaba).pdf",
+     "title": "Caractéristiques des Coléoptères Carabidés ... région de Constantine (Forêt de Chettaba) – UMC (2021)",
+     "type": "other",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     }
    },
    "verification": {
     "last_verified": "2027-01-01",
-    "confidence": "low",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "coordinates",
@@ -29857,7 +30167,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "A University of Constantine 1 (UMC) master's thesis (2021) studies carabid beetles in the Chettaba forest in the Constantine region, independent of the Echorouk article. Confirms the forest exists; nothing on visitor facilities.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-el-mridj",
@@ -29946,7 +30264,7 @@
    "verification": {
     "last_verified": "2027-01-01",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "exact location",
@@ -29954,7 +30272,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. A 2021 UMC paper on Constantine's urban forests as leisure spaces does not name its three case-study forests in the abstract.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-chay-rimal-dhahabiya-timimoun-boualem",
@@ -30156,7 +30482,15 @@
      "current operation"
     ]
    },
-   "notes": "Evendo's description (live music some nights, happy hour) reads as generic template text and is not recorded as fact. No reviews or rating shown. [wave 6]"
+   "notes": "Evendo's description (live music some nights, happy hour) reads as generic template text and is not recorded as fact. No reviews or rating shown. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; only the Evendo listing, whose 'bar' category is auto-generated and unverified.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-bukayra",
@@ -30260,7 +30594,15 @@
      "current operation"
     ]
    },
-   "notes": "Directory page text (warm lighting, happy hour, live music) looks templated and is not recorded. No reviews shown. [wave 6]"
+   "notes": "Directory page text (warm lighting, happy hour, live music) looks templated and is not recorded. No reviews shown. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; only the Evendo listing, whose 'bar' category is auto-generated and unverified.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-constantine-oussama-pub-zouaghi",
@@ -30354,7 +30696,15 @@
      "current operation"
     ]
    },
-   "notes": "Only a name and 'Pub' tag seen. [wave 6]"
+   "notes": "Only a name and 'Pub' tag seen. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; only an Evendo page (which is the Arwah listing's page). 'Pub' unverified.",
+     "on": "2027-01-01"
+    }
+   ]
   }
  ],
  "waves": [

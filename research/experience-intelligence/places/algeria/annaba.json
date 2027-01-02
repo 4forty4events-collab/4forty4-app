@@ -850,9 +850,10 @@
    "neighbourhood": "Centre",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.8990262,
+    "lng": 7.7602235,
+    "precision": "exact",
+    "source_id": "w7a"
    },
    "primary_category": "religious_site",
    "secondary_categories": [
@@ -912,30 +913,47 @@
      "title": "Annaba - Wikivoyage",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Salah_Bey_Mosque",
+     "title": "Salah Bey Mosque – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
-     "status": "unknown",
-     "source_ids": []
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "location",
      "visiting rules"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Wikipedia: mosque in Annaba built 1791–1792, active; coordinates 36°53′56″N 7°45′37″E from the article.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-old-town",
@@ -2189,7 +2207,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "still operating",
      "prices",
@@ -2197,7 +2215,15 @@
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR/AR searches found nothing independent of Algérie Eco (2022) on the Aïn Achir treetop park; an Echaab forest-tourism feature (2024) does not mention it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-amusement-park",
@@ -2302,7 +2328,15 @@
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source independent of Wikivoyage found for an amusement park in Les Allemands; rcdb lists only Farouk Land for Annaba.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-sheraton-hotel",
@@ -3144,13 +3178,28 @@
      "title": "Sabri Hotel - Travelocity",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://au.trip.com/hotels/annaba-hotel-detail-15929011/sabri-hotel",
+     "title": "Sabri Hotel (Trip.com, Annaba)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.lastminute.com/hotels/algeria/annaba/sabri-hotel_hid-712726",
+     "title": "Sabri Hotel (lastminute, Annaba)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "nightclub": {
@@ -3166,8 +3215,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "whether the nightclub operates and its name",
@@ -3175,7 +3224,15 @@
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com, lastminute, Ostrovok and Traveloka list Sabri Hotel in Annaba (titles seen in search); independent of the Travelocity source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-hotel-el-mountazah",
@@ -3258,15 +3315,29 @@
      "title": "Hotel El Mountazah - Expedia",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.trip.com/hotels/annaba-hotel-detail-22117267/el-mountazah",
+     "title": "Hotel El Mountazah (Trip.com, Annaba)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.fr.lastminute.com/hotel/algerie/annaba/hotel-el-mountazah_hid-7578920",
+     "title": "Hotel El Mountazah (lastminute, Annaba)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "latest reviews 2020"
+      "w7a",
+      "w7b"
+     ]
     },
     "location": {
      "status": "unknown",
@@ -3274,16 +3345,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "possibly_closed",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "operating status",
      "restaurant open to non-guests",
      "coordinates"
     ]
    },
-   "notes": "Listing's 'nearby' section suggests a downtown position, conflicting with the Seraïdi address; verify."
+   "notes": "Listing's 'nearby' section suggests a downtown position, conflicting with the Seraïdi address; verify.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com and lastminute (not Expedia group) list Hotel El Mountazah under Annaba; listing titles seen in search only, Seraïdi location not re-checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-la-caravelle",
@@ -6236,7 +6315,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group listings (Expedia, Hotels.com, Travelocity) and Trip.com (already a source) found; no independent site.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-hotel-royal-elisa",
@@ -6336,7 +6423,15 @@
      "current operation"
     ]
    },
-   "notes": "Expedia lists several Royal Elisa entries (Royal Elisa Annaba, Hotel Royal Elisa Annaba); treated as one property pending verification. [wave 2]"
+   "notes": "Expedia lists several Royal Elisa entries (Royal Elisa Annaba, Hotel Royal Elisa Annaba); treated as one property pending verification. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group listings (Hotels.com, Expedia, Travelocity) found, some under 'Royal Elisa Annaba'; nothing independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-hotel-janet",
@@ -6406,21 +6501,35 @@
      "title": "All Annaba hotels - Expedia",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.fr.lastminute.com/hotel/algerie/annaba/hotel-janet_hid-102291934",
+     "title": "Hotel Janet (lastminute, Annaba)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.etstur.com/hotel-janet",
+     "title": "Hotel Janet (Etstur)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "address",
      "restaurant",
@@ -6428,7 +6537,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "lastminute lists Hotel Janet under Annaba and Etstur/Tatilsepeti list it in Algeria (titles seen in search); booking listings only, independent of the Expedia-group sources.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-sidi-brahim-hotel",
@@ -6498,21 +6615,27 @@
      "title": "All Annaba hotels - Expedia",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.fr.lastminute.com/hotel/algerie/annaba/sidi-brahim-hotel_hid-101801648",
+     "title": "Sidi Brahim Hotel (lastminute, Annaba)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "address",
      "restaurant",
@@ -6520,7 +6643,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "lastminute (not Expedia group) lists Sidi Brahim Hotel under Annaba (title and URL seen in search); booking listing only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-safsaf-hotel",
@@ -6590,21 +6721,35 @@
      "title": "All Annaba hotels - Expedia",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.etstur.com/Safsaf-Hotel",
+     "title": "Safsaf Hotel (Etstur)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.setur.com.tr/safsaf-hotel",
+     "title": "Safsaf Hotel (Setur)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "address",
      "restaurant",
@@ -6612,7 +6757,15 @@
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Etstur and Setur (Turkish agencies, not Expedia group) list a Safsaf Hotel; titles seen in search only, so the Annaba location rests on the existing Expedia source. Weak confirmation.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-hotel-telepherique",
@@ -6682,28 +6835,42 @@
      "title": "El Bouni travel guide - Trip.com",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.kayak.com/Annaba-Hotels-Complexe-Touristique-le-Telepherique.3649799.ksp",
+     "title": "Complexe Touristique le Téléphérique (Kayak, Annaba)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "address",
      "distance to cable car station",
      "current operation"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Kayak lists 'Complexe Touristique le Téléphérique' under Annaba (title seen in search), independent of the Hotels.com and Trip.com sources.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-hotel-hoggar",
@@ -6790,14 +6957,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "prices",
      "current operation"
     ]
    },
-   "notes": "Wikivoyage listing undated; treat prices as historical. [wave 2]"
+   "notes": "Wikivoyage listing undated; treat prices as historical. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source independent of Wikivoyage found for a Hotel Hoggar in Annaba (FR/EN searches returned only other Annaba hotels).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-hotel-al-hawa-seraidi",
@@ -6876,14 +7051,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "prices",
      "current operation"
     ]
    },
-   "notes": "Single undated guide mention; may refer to the same property as Hotel El Mountazah (existing record) — verify before ingest. [wave 2]"
+   "notes": "Single undated guide mention; may refer to the same property as Hotel El Mountazah (existing record) — verify before ingest. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention of a Hotel Al-Hawa in Seraïdi found; Seraïdi hotel lists on Expedia/Hotels.com surfaced without it in titles, and fr.wikipedia's Seraïdi article names other (historic) hotels only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-golden-beach-aqua-park",
@@ -6985,7 +7168,20 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "rejected": {
+    "reason": "The record itself places this resort in Ben M'Hidi, El Tarf wilaya (another province east of Annaba), and its sources are hotel listings filed under Ben M'Hidi; it does not belong in the Annaba city file.",
+    "wave": 7,
+    "on": "2027-01-01"
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "rejected",
+     "note": "The record itself places this resort in Ben M'Hidi, El Tarf wilaya (another province east of Annaba), and its sources are hotel listings filed under Ben M'Hidi; it does not belong in the Annaba city file.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-farouk-land",
@@ -7340,7 +7536,15 @@
      "address"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found; rcdb lists only Farouk Land for Annaba. May be linked to Viva Mall (unverified).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-stade-19-mai-1956",
@@ -7508,6 +7712,13 @@
      "title": "complexe sportif de seraidi annaba la perle de ledough renait de ses cendres (search result)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://lasentinelle.dz/index.php/2024/06/03/el-tarf-vers-la-relance-du-projet-de-complexe-sportif-de-zitouna/",
+     "title": "El Tarf : Vers la relance du projet de Complexe sportif de Zitouna (La Sentinelle, 2024)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
@@ -7528,7 +7739,20 @@
      "date of the article"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "rejected": {
+    "reason": "La Sentinelle (3 Jun 2024) describes the Seraïdi sports complex as the CREPS of Annaba (founded 1964): a regional sports training centre with 69 rooms, classrooms, an auditorium and a library used by teams in training. It is a training/education establishment, not a public leisure venue.",
+    "wave": 7,
+    "on": "2027-01-01"
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "rejected",
+     "note": "La Sentinelle (3 Jun 2024) describes the Seraïdi sports complex as the CREPS of Annaba (founded 1964): a regional sports training centre with 69 rooms, classrooms, an auditorium and a library used by teams in training. It is a training/education establishment, not a public leisure venue.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-djenen-el-bey-beach",
@@ -7892,14 +8116,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "lifeguard season",
      "access road",
      "parking"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Beachsearcher mirrors (same listing family as the existing source) found; no press or other independent mention.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-plage-du-belvedere",
@@ -8313,28 +8545,42 @@
      "title": "Province d'Annaba: 11 plages dans la zone - Beachsearcher",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Chetaibi",
+     "title": "Chetaibi – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "seasonal",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "lifeguard season",
      "access road",
      "parking"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Wikipedia's Chetaibi article names 'Sidi Akkacha' among Chetaibi's main beaches and describes the bay of Sidi Akacha.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-oued-el-gueb",
@@ -8421,14 +8667,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "lifeguard season",
      "access road",
      "parking"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Beachsearcher mirrors (existing source family) found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-ain-barbar-beach",
@@ -8620,14 +8874,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "lifeguard season",
      "access road",
      "parking"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the Sandee listing (existing source) found in FR/AR searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-oued-el-guessab",
@@ -8714,14 +8976,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "lifeguard season",
      "access road",
      "parking"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Sandee (existing source) and Beachsearcher listings found; nothing independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-west-bay-beach-chetaibi",
@@ -8802,28 +9072,42 @@
      "title": "Annaba - Wikipedia",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Chetaibi",
+     "title": "Chetaibi – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "seasonal",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "lifeguard season",
      "access road",
      "parking"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Wikipedia's Chetaibi article (a different article from the existing Annaba source) names 'La Baie Ouest' among Chetaibi's main beaches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-oued-el-ghanam-beach",
@@ -8904,28 +9188,42 @@
      "title": "Sandee - Oued Elghanam beach (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Chetaibi",
+     "title": "Chetaibi – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "seasonal",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "lifeguard season",
      "access road",
      "parking"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Wikipedia's Chetaibi article names 'Oued Leghnem' among Chetaibi's main beaches (another transliteration of the same name).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-plage-lever-de-l-aurore",
@@ -8933,7 +9231,7 @@
    "record_type": "natural_site",
    "city": "annaba",
    "wilaya": "Annaba",
-   "neighbourhood": null,
+   "neighbourhood": "Front de mer (Le Vedro)",
    "address": null,
    "location": {
     "lat": null,
@@ -8999,27 +9297,48 @@
      "title": "Plage du Lever de l'Aurore - Mapcarta (search result)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/front-de-mer-de-annaba-fenetre-sur-la-mediterranee",
+     "title": "Front de mer de Annaba, fenêtre sur la Méditerranée (Algérie360, 2018)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "seasonal",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "lifeguard season",
      "access road",
      "parking"
     ]
    },
-   "notes": "Location along the coast not confirmed from the search result. [wave 2]"
+   "notes": "Location along the coast not confirmed from the search result. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Algérie360 (Aug 2018) describes 'le Vedro appelé communément le Lever de l'aurore (ex-plage des Juifs)' on Annaba's seafront, towards Saint-Cloud and Chapuis.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-capfun-seraidi",
@@ -9221,13 +9540,20 @@
      "title": "Balcon panoramique Annaba - Real Journey Travels",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.trip.com/hotels/annaba-balcon-panoramique-annaba/hotels-c6575m30925945",
+     "title": "Hotels near Balcon panoramique Annaba (Trip.com)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -9238,15 +9564,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "parking",
      "safety after dark"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com has an Annaba landmark page 'Balcon panoramique Annaba' (title seen in search), independent of Real Journey Travels. Weak, directory only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-lac-fetzara",
@@ -9455,7 +9789,15 @@
      "whether it is a visitable garden"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the Mapcarta/OSM 'La Pépinière' pin (existing source) found; academic results are unrelated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-bone-war-cemetery",
@@ -9890,14 +10232,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "unknown",
+    "operating_status": "operating",
     "needs_verification": [
      "venue named in article text",
      "address",
      "opening hours"
     ]
    },
-   "notes": "Matched to the quoted name by search ranking only; titles do not show the venue name. Purday catalogue already has this row. [wave 2]"
+   "notes": "Matched to the quoted name by search ranking only; titles do not show the venue name. Purday catalogue already has this row. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "The existing APS source (read this wave) does say the 28 Apr 2026 exhibition was inaugurated 'dans le hall du Palais de la culture Mohamed-Boudiaf d'Annaba', which settles the venue match; but no source independent of the existing APS/Radio Algérie pair was found (the AllAfrica Djelfa cultural week ",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-marche-couvert",
@@ -10083,14 +10433,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention of a Laser Strike branch in Annaba found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-annexe-de-la-bibliotheque-nationale-d-algerie",
@@ -10278,14 +10636,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices",
      "confirm city"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention of an escape game in Annaba found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-hippone-sub-annaba",
@@ -10376,13 +10742,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "courses and prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR searches on Annaba diving clubs found nothing naming Hippone Sub beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-club-equestre-d-annaba",
@@ -10471,13 +10845,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention of an Annaba riding club found (FR searches returned national show-jumping news only).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-nhcfa-club-hippique-annaba",
@@ -10572,7 +10954,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-cinematheque-d-annaba",
@@ -10641,13 +11031,20 @@
      "title": "Cinémathèque Annaba - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://news.radioalgerie.dz/ar/node/12154",
+     "title": "الفيلم الوثائقي \"العودة\" لسعيد عولمي يعرض بسينماتيك عنابة (Radio Algérie, 2022)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -10662,15 +11059,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "address",
      "programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Radio Algérie headline (60th independence anniversary, 2022) reports the documentary 'Al-Awda' screened at the Annaba Cinémathèque; independent of the Facebook page. Headline only read.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-cinema-olympia-annaba",
@@ -10760,14 +11165,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "programme",
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR/AR searches found nothing on a Cinéma Olympia in Annaba beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-cinema-magma-annaba",
@@ -10775,7 +11188,7 @@
    "record_type": "permanent_venue",
    "city": "annaba",
    "wilaya": "Annaba",
-   "neighbourhood": null,
+   "neighbourhood": "El Hadjar",
    "address": null,
    "location": {
     "lat": 36.9,
@@ -10841,14 +11254,20 @@
      "title": "Magma Annaba - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://dspace.univ-guelma.dz/jspui/bitstream/123456789/2871/1/nasri%20taki%20eddine.pdf",
+     "title": "Master's thesis on cinema halls, Université de Guelma (June 2017)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -10860,18 +11279,38 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "possibly_closed",
     "needs_verification": [
      "address",
      "programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "closed",
+     "note": "A 2017 Guelma university thesis describes Ciné-Magma in El Hadjar (about 12 km from Annaba, facing the INSFP) and says the hall closed in February 2015 because of its poor state and falling attendance. Neighbourhood set to El Hadjar. A newer 'Magma Annaba' Facebook page (existing source s2) may mean",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-magic-land-annaba",
@@ -10961,14 +11400,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "rides",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found; searches return only Farouk Land.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-game-zone-annaba",
@@ -11057,13 +11504,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-les-jeux-de-annaba",
@@ -11152,13 +11607,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "what it offers",
      "address"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-bouna-ball-game",
@@ -11247,13 +11710,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "what it offers",
      "address"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond its Instagram account.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-viva-mall-annaba",
@@ -11351,13 +11822,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "Possibly linked to Viva Land park already in the city file; verify. [wave 3]"
+   "notes": "Possibly linked to Viva Land park already in the city file; verify. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR/AR searches found no press or directory mention beyond its own Facebook/Instagram.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-centre-commercial-marignan",
@@ -11446,13 +11925,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-centre-commercial-essalem",
@@ -11540,13 +12027,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-institut-francais-d-algerie-annaba",
@@ -11842,13 +12337,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-luxury-spa-annaba",
@@ -11939,13 +12442,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond its Instagram account.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-cinema-l-afrique-ifrikia",
@@ -12048,13 +12559,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No further independent source found. Caution: Algérie360's 2018 piece on the 'L'Afrique' cinema reopening is about the hall in Sidi M'hamed, Algiers, not Annaba; the existing s2 article should be re-read to check which city it describes.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-foire-el-bouni-ex-galerie-el-bouni",
@@ -12142,13 +12661,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the OSM/Mapcarta pin found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-jardin-du-champ-de-mars",
@@ -12216,13 +12743,20 @@
      "title": "Jardin du Champs de Mars - Parc - Annaba (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.trip.com/hotels/annaba-jardin-champs-de-mars/hotels-c6575m40019697",
+     "title": "Hotels near Jardin Champs de mars, Annaba (Trip.com)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -12237,15 +12771,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com has an Annaba landmark page 'Jardin Champs de mars' (title seen in search), independent of the OSM/Mapcarta pin. Weak, directory only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-bibliotheque-d-annaba",
@@ -12336,14 +12878,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "hours",
      "relation to BN annex"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the OSM pin; may be the same building as the record 'Annexe de la Bibliothèque nationale d'Algérie – Annaba', but no evidence either way.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-tennis-club-d-annaba",
@@ -12432,14 +12982,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "public access",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found; an ITF women's event in Annaba (2007) was played at 'Tennis Club de la Tabacoop', a different name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-game-force-dz",
@@ -12528,13 +13086,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "what it offers"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mtam-tbrqa",
@@ -20218,13 +20784,20 @@
      "title": "Hotel Touring Annaba - Facebook (search result)",
      "type": "official_social",
      "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www-lonelyplanet-com-57e2.imagizer.com/algeria/annaba/hotels/hotel-touring/a/poi-sle/1561058/355068",
+     "title": "Hotel Touring – Annaba (Lonely Planet POI, image-proxy copy)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -20243,7 +20816,7 @@
    },
    "verification": {
     "last_verified": "2027-01-01",
-    "confidence": "low",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "commune within Annaba agglomeration",
@@ -20252,7 +20825,15 @@
      "Arabic name"
     ]
    },
-   "notes": "Arabic name is a researcher transliteration. Wave 5 ar-east stream. [wave 5]"
+   "notes": "Arabic name is a researcher transliteration. Wave 5 ar-east stream. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "A Lonely Planet hotel POI page for Hotel Touring in Annaba appeared in search (via an image-proxy copy of lonelyplanet.com); independent of the Facebook page. Listing may be old; current operation not shown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-restaurant-abou-karam-annaba",
@@ -20474,7 +21055,15 @@
      "whether still active"
     ]
    },
-   "notes": "Category inferred from page names only (travel/eco family). Wave 5 ar-east stream. [wave 5]"
+   "notes": "Category inferred from page names only (travel/eco family). Wave 5 ar-east stream. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found; from its page names it may be a tour/outing organiser rather than a fixed place (not confirmed, so not rejected).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-mediterranean-garden-annaba",
@@ -20584,7 +21173,15 @@
      "current state (2021 report)"
     ]
    },
-   "notes": "Article page blocked to fetch; only the headline was read. Commune set to Annaba provisionally. Wave 5 ar-east stream. [wave 5]"
+   "notes": "Article page blocked to fetch; only the headline was read. Commune set to Annaba provisionally. Wave 5 ar-east stream. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR/AR searches found nothing beyond the An-Nasr headline already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-esplanade-de-sidi-salem",
@@ -20695,7 +21292,15 @@
      "current condition"
     ]
    },
-   "notes": "Headline only (article fetch blocked). Sits by the existing record Plage Sidi Salem. Wave 5 ar-east stream. [wave 5]"
+   "notes": "Headline only (article fetch blocked). Sits by the existing record Plage Sidi Salem. Wave 5 ar-east stream. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR/AR searches found nothing beyond the An-Nasr headline already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-national-festival-of-urban-music-and-song-annaba",
@@ -21816,7 +22421,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention of Bar es Safir at 2 Rue Aissaoui Amar found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-le-bamako-lounge",
@@ -21907,7 +22520,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond Evendo's nearby list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-casa-del-rio",
@@ -22196,7 +22817,15 @@
      "current operation"
     ]
    },
-   "notes": "Directory text (happy hour, live music nights) looks templated and is not recorded. No rating shown. [wave 6]"
+   "notes": "Directory text (happy hour, live music nights) looks templated and is not recorded. No rating shown. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond the Evendo page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-annaba-bar-maximes",
@@ -22290,7 +22919,15 @@
      "current operation"
     ]
    },
-   "notes": "Only name, 'Bar' tag and distance seen. [wave 6]"
+   "notes": "Only name, 'Bar' tag and distance seen. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing found beyond a name and 'Bar' tag in Evendo's nearby list; no address, so not checkable.",
+     "on": "2027-01-01"
+    }
+   ]
   }
  ],
  "waves": [

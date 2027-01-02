@@ -1245,13 +1245,20 @@
      "title": "TSA: Reportage, Blida la ville des roses (Jan 2021)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/imprimerie-mauguin-de-blida-laventure-continue/",
+     "title": "Algérie360 (2017): Imprimerie Mauguin de Blida, l'aventure continue",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "tsa_r"
+      "w7a"
      ]
     },
     "location": {
@@ -1293,11 +1300,17 @@
      "source_ids": [
       "tsa_r"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "whether still operating",
@@ -1307,7 +1320,15 @@
      "licensed images (none linked yet)"
     ]
    },
-   "notes": "Single source (TSA, 2021)."
+   "notes": "Single source (TSA, 2021).",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Algérie360 article (Oct 2017, updated 2019) describes the Mauguin printing house and bookshop at place du 1er-Novembre (place Ettout), Blida, founded 1857 by Alexandre Mauguin, restarting under new managers. Independent of the TSA reportage. It is a working printer/bookshop, not a museum; no visitin",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-blida-jardin-patrice-lumumba",
@@ -1396,13 +1417,20 @@
      "title": "Routard: Gorges de la Chiffa",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://gr.skyscanner.com/hotels/algeria/blida-hotels/konta-patrice-lumumba-garden/pl-214840110",
+     "title": "Skyscanner: hotels near Patrice Lumumba Garden, Blida",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "tsa_r"
+      "w7a"
      ]
     },
     "location": {
@@ -1441,8 +1469,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -1452,7 +1480,15 @@
      "licensed images (none linked yet)"
     ]
    },
-   "notes": "TSA 2021 lists it among leisure sites; Routard mentions Blida's public gardens generally."
+   "notes": "TSA 2021 lists it among leisure sites; Routard mentions Blida's public gardens generally.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Skyscanner has a 'Patrice Lumumba Garden' point of interest in Blida, independent of the TSA and Routard sources. Weak, map-style source; hours not found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-blida-mausolee-sidi-ahmed-el-kebir",
@@ -1694,13 +1730,28 @@
      "title": "Wikipedia: Hammam Melouane",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.horizons.dz/2025/06/horizons-dz-horizons-ete-hammam-melouane-la-promesse-dune-echappee-thermale-au-coeur-de-la-nature/",
+     "title": "Horizons (2025): Hammam Melouane, la promesse d'une échappée thermale au cœur de la nature",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://elwatan.dz/tourisme-thermal-hammam-melouane-au-carillon-de-lete/",
+     "title": "El Watan: Tourisme thermal, Hammam Melouane au carillon de l'été",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "zoom"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -1741,9 +1792,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "current facilities",
      "prices",
@@ -1753,7 +1804,15 @@
      "licensed images (none linked yet)"
     ]
    },
-   "notes": "Most detailed source dates from 2010; Zoom Algérie gives water at 39°C."
+   "notes": "Most detailed source dates from 2010; Zoom Algérie gives water at 39°C.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Horizons (June 2025) and El Watan features on thermal tourism at Hammam Melouane (titles seen in search); independent of the zoomalgerie/algerie360/Wikipedia sources.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-blida-pic-abdelkader-kef-chrea",
@@ -2148,7 +2207,15 @@
      "current operation"
     ]
    },
-   "notes": "Tripadvisor listing unclaimed, 4.5/5 from 2 reviews, no hours or review text; phone listed on the page. Trip.com page could not be fetched. [wave 6]"
+   "notes": "Tripadvisor listing unclaimed, 4.5/5 from 2 reviews, no hours or review text; phone listed on the page. Trip.com page could not be fetched. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the Trip.com entry already cited; a Wanderlog 'Blue Lounge' result is in Germany. No independent source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-blida-eight-club-b",
@@ -2252,7 +2319,15 @@
      "current operation"
     ]
    },
-   "notes": "Evendo: 5.0 from 1 Google review; no hours. [wave 6]"
+   "notes": "Evendo: 5.0 from 1 Google review; no hours. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; only the Evendo listing (filed under 'nightclub' in Chréa National Park). Activity type unverified.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-blida-bowling-promosim",
@@ -2345,14 +2420,20 @@
      "title": "Echorouk: مركب Promo Sim رياضة، راحة، متعة وتسلية (search result; page served unrelated content)",
      "type": "publication",
      "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.swimmersguide.com/locations/36409",
+     "title": "Swimmers Guide: Promosim Blida",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "category": {
@@ -2377,7 +2458,7 @@
    },
    "verification": {
     "last_verified": "2027-01-01",
-    "confidence": "low",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "whether bowling still operates (evidence dates from 2019)",
@@ -2387,7 +2468,15 @@
      "coordinates"
     ]
    },
-   "notes": "Single Tripadvisor review (Mohamed Baouch, 12 Dec 2019) mentions a restaurant, cafeteria and a 4D cinema in the Promosim building. An Echorouk article slug names a 'Promo Sim' sports-and-leisure complex, but the fetched page showed unrelated text, so nothing from it is used beyond the name. [wave 6]"
+   "notes": "Single Tripadvisor review (Mohamed Baouch, 12 Dec 2019) mentions a restaurant, cafeteria and a 4D cinema in the Promosim building. An Echorouk article slug names a 'Promo Sim' sports-and-leisure complex, but the fetched page showed unrelated text, so nothing from it is used beyond the name. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Swimmers Guide lists 'Promosim Blida' (the complex's pool), independent of the Tripadvisor and Echorouk sources; confirms the Promosim complex in Blida but says nothing about the bowling alley itself.",
+     "on": "2027-01-01"
+    }
+   ]
   }
  ],
  "waves": [

@@ -7895,7 +7895,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: brown sand, sandy seabed, good for swimming and paddleboard, facilities, busy in season. Beachsearcher distance 9.2 mi from Damous; commune not stated (likely the Gouraya side, unconfirmed). [wave 2]"
+   "notes": "Beachsearcher features: brown sand, sandy seabed, good for swimming and paddleboard, facilities, busy in season. Beachsearcher distance 9.2 mi from Damous; commune not stated (likely the Gouraya side, unconfirmed). [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Beachsearcher (the record's own source, in several language editions) lists it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-boucheral",
@@ -8009,7 +8017,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: beige pebbles, facilities, clear water, good for paddleboard, busy in season. Commune not stated. [wave 2]"
+   "notes": "Beachsearcher features: beige pebbles, facilities, clear water, good for paddleboard, busy in season. Commune not stated. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Beachsearcher (the record's own source) lists it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-guinguette-beach",
@@ -8123,7 +8139,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: beige sand and pebbles, facilities, clear water, public, busy in season. Commune not stated. [wave 2]"
+   "notes": "Beachsearcher features: beige sand and pebbles, facilities, clear water, public, busy in season. Commune not stated. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Beachsearcher (the record's own source) lists it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-tizirine-cherchell",
@@ -8621,7 +8645,7 @@
    "record_type": "natural_site",
    "city": "tipaza",
    "wilaya": "Tipaza",
-   "neighbourhood": null,
+   "neighbourhood": "Chenoua (north flank of Mont Chenoua)",
    "address": null,
    "location": {
     "lat": null,
@@ -8697,14 +8721,20 @@
      "title": "Damous: plages les plus proches - Beachsearcher (fetched)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/lete-a-tipasa-de-douaouda-a-damous-les-familles-trouveront-plage-a-leur-pied/",
+     "title": "L'été à Tipasa, de Douaouda à Damous : les familles trouveront « plage à leur pied » (Algérie360, Aug 2013)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -8716,11 +8746,17 @@
       "s1",
       "s2"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -8728,7 +8764,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Beachsearcher features: small beige pebbles, boat and water-sport rentals, good for paddleboard, busy in season. About 58 km from Damous, which puts it between Cherchell and Chenoua; commune not stated. [wave 2]"
+   "notes": "Beachsearcher features: small beige pebbles, boat and water-sport rentals, good for paddleboard, busy in season. About 58 km from Damous, which puts it between Cherchell and Chenoua; commune not stated. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Algérie360 names 'Plage Bleue et son rocher Barbar' among the beaches on the north flank of Mont Chenoua, independent of Beachsearcher. Neighbourhood set to Chenoua accordingly. Article dated 2013 (updated 2017).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-plage-beldj-tipaza",
@@ -10118,13 +10162,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the venue's Instagram and Facebook pages found; Tipaza activity guides name no horse-riding club.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-tipaza-equestrian",
@@ -10216,13 +10268,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-club-de-plongee-sous-marine-sec-17",
@@ -10313,13 +10373,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page found; Generation Voyage says Tipaza has several dive clubs near the port or Chenoua but names none.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-foret-recreative-de-saidia",
@@ -11350,14 +11418,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "base",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-tipaza-numidia-land",

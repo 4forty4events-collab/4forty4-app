@@ -714,6 +714,27 @@
         }
       },
       "description": "Each enrichment pass that looked at this record, including passes that found nothing"
+    },
+    "rejected": {
+      "type": "object",
+      "description": "Set when an investigation shows the record is not a usable place (does not exist, wrong city, not a leisure destination, permanently closed). The record is kept for provenance but excluded from every derived output and from ingest.",
+      "required": [
+        "reason",
+        "wave",
+        "on"
+      ],
+      "properties": {
+        "reason": {
+          "type": "string"
+        },
+        "wave": {
+          "type": "integer"
+        },
+        "on": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
     }
   }
 }

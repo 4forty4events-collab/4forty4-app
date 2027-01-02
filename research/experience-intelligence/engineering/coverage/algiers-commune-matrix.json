@@ -1,7 +1,7 @@
 {
  "generated": "2027-01-01",
  "method": "Commune from the record's neighbourhood, address or name (names and known neighbourhood aliases); searches from research logs whose district names a commune.",
- "records_without_commune": 199,
+ "records_without_commune": 197,
  "communes": [
   {
    "commune": "Alger Centre",
@@ -9,22 +9,22 @@
    "searches_by_language": {
     "fr": 1
    },
-   "records": 63,
-   "verified_medium_or_high": 17,
+   "records": 62,
+   "verified_medium_or_high": 23,
    "by_category_group": {
     "nightlife": 2,
     "culture": 9,
     "dining": 32,
-    "outdoors": 6,
+    "outdoors": 5,
     "cafes": 10,
     "activities": 3,
     "stays": 1
    },
    "verified_by_category_group": {
     "nightlife": 2,
-    "culture": 5,
+    "culture": 8,
     "dining": 5,
-    "outdoors": 1,
+    "outdoors": 4,
     "cafes": 3,
     "stays": 1
    },
@@ -39,7 +39,7 @@
     "fr": 1
    },
    "records": 39,
-   "verified_medium_or_high": 9,
+   "verified_medium_or_high": 13,
    "by_category_group": {
     "dining": 27,
     "nightlife": 3,
@@ -49,7 +49,8 @@
    },
    "verified_by_category_group": {
     "dining": 6,
-    "culture": 2,
+    "culture": 5,
+    "outdoors": 1,
     "cafes": 1
    },
    "missing_groups": [
@@ -65,25 +66,26 @@
     "ar": 7,
     "fr": 4
    },
-   "records": 31,
-   "verified_medium_or_high": 20,
+   "records": 32,
+   "verified_medium_or_high": 22,
    "by_category_group": {
     "nightlife": 6,
     "culture": 9,
     "outdoors": 2,
+    "activities": 1,
     "dining": 12,
     "cafes": 2
    },
    "verified_by_category_group": {
     "nightlife": 5,
     "culture": 7,
-    "outdoors": 1,
+    "outdoors": 2,
+    "activities": 1,
     "dining": 6,
     "cafes": 1
    },
    "missing_groups": [
-    "stays",
-    "activities"
+    "stays"
    ]
   },
   {
@@ -93,7 +95,7 @@
     "fr": 1
    },
    "records": 14,
-   "verified_medium_or_high": 10,
+   "verified_medium_or_high": 11,
    "by_category_group": {
     "nightlife": 3,
     "dining": 4,
@@ -106,7 +108,7 @@
     "nightlife": 3,
     "dining": 1,
     "outdoors": 1,
-    "culture": 2,
+    "culture": 3,
     "activities": 2,
     "stays": 1
    },
@@ -121,7 +123,7 @@
     "fr": 1
    },
    "records": 29,
-   "verified_medium_or_high": 10,
+   "verified_medium_or_high": 11,
    "by_category_group": {
     "outdoors": 2,
     "culture": 1,
@@ -129,7 +131,7 @@
     "cafes": 2
    },
    "verified_by_category_group": {
-    "outdoors": 1,
+    "outdoors": 2,
     "culture": 1,
     "dining": 7,
     "cafes": 1
@@ -176,24 +178,24 @@
     "fr": 9,
     "en": 5
    },
-   "records": 43,
-   "verified_medium_or_high": 23,
+   "records": 42,
+   "verified_medium_or_high": 25,
    "by_category_group": {
     "dining": 16,
     "culture": 20,
     "cafes": 4,
-    "outdoors": 1,
     "stays": 1,
     "activities": 1
    },
    "verified_by_category_group": {
     "dining": 4,
-    "culture": 16,
+    "culture": 18,
     "cafes": 2,
     "stays": 1
    },
    "missing_groups": [
-    "nightlife"
+    "nightlife",
+    "outdoors"
    ]
   },
   {
@@ -205,15 +207,16 @@
     "ar": 1
    },
    "records": 8,
-   "verified_medium_or_high": 3,
+   "verified_medium_or_high": 7,
    "by_category_group": {
     "outdoors": 2,
     "culture": 5,
     "dining": 1
    },
    "verified_by_category_group": {
-    "dining": 1,
-    "culture": 2
+    "outdoors": 2,
+    "culture": 4,
+    "dining": 1
    },
    "missing_groups": [
     "nightlife",
@@ -431,7 +434,7 @@
     "en": 1
    },
    "records": 9,
-   "verified_medium_or_high": 3,
+   "verified_medium_or_high": 4,
    "by_category_group": {
     "outdoors": 1,
     "cafes": 2,
@@ -442,7 +445,8 @@
    "verified_by_category_group": {
     "outdoors": 1,
     "cafes": 1,
-    "activities": 1
+    "activities": 1,
+    "culture": 1
    },
    "missing_groups": [
     "nightlife",
@@ -456,7 +460,7 @@
     "en": 1
    },
    "records": 71,
-   "verified_medium_or_high": 9,
+   "verified_medium_or_high": 10,
    "by_category_group": {
     "dining": 62,
     "nightlife": 1,
@@ -472,8 +476,8 @@
     "cafes": 1,
     "culture": 1,
     "outdoors": 1,
-    "stays": 1,
-    "activities": 1
+    "activities": 2,
+    "stays": 1
    },
    "missing_groups": []
   },
@@ -535,7 +539,7 @@
     "en": 1
    },
    "records": 66,
-   "verified_medium_or_high": 27,
+   "verified_medium_or_high": 28,
    "by_category_group": {
     "nightlife": 4,
     "dining": 51,
@@ -548,7 +552,7 @@
     "dining": 17,
     "activities": 2,
     "cafes": 1,
-    "stays": 3
+    "stays": 4
    },
    "missing_groups": [
     "culture",
@@ -562,7 +566,7 @@
     "fr": 1
    },
    "records": 39,
-   "verified_medium_or_high": 11,
+   "verified_medium_or_high": 14,
    "by_category_group": {
     "activities": 2,
     "dining": 31,
@@ -570,7 +574,9 @@
     "outdoors": 2
    },
    "verified_by_category_group": {
-    "dining": 11
+    "activities": 2,
+    "dining": 11,
+    "outdoors": 1
    },
    "missing_groups": [
     "nightlife",
@@ -585,7 +591,7 @@
     "en": 1
    },
    "records": 70,
-   "verified_medium_or_high": 5,
+   "verified_medium_or_high": 6,
    "by_category_group": {
     "nightlife": 2,
     "dining": 61,
@@ -597,7 +603,7 @@
     "nightlife": 1,
     "dining": 2,
     "outdoors": 1,
-    "activities": 1
+    "activities": 2
    },
    "missing_groups": [
     "stays",
@@ -613,13 +619,15 @@
     "en": 2
    },
    "records": 5,
-   "verified_medium_or_high": 0,
+   "verified_medium_or_high": 1,
    "by_category_group": {
     "dining": 3,
     "outdoors": 1,
     "stays": 1
    },
-   "verified_by_category_group": {},
+   "verified_by_category_group": {
+    "stays": 1
+   },
    "missing_groups": [
     "nightlife",
     "cafes",
@@ -682,7 +690,7 @@
     "en": 6
    },
    "records": 14,
-   "verified_medium_or_high": 5,
+   "verified_medium_or_high": 6,
    "by_category_group": {
     "nightlife": 2,
     "dining": 7,
@@ -691,7 +699,7 @@
    },
    "verified_by_category_group": {
     "nightlife": 2,
-    "stays": 2,
+    "stays": 3,
     "dining": 1
    },
    "missing_groups": [
@@ -736,7 +744,7 @@
     "en": 1
    },
    "records": 54,
-   "verified_medium_or_high": 5,
+   "verified_medium_or_high": 7,
    "by_category_group": {
     "culture": 2,
     "nightlife": 3,
@@ -749,6 +757,7 @@
     "culture": 1,
     "nightlife": 1,
     "dining": 2,
+    "activities": 2,
     "stays": 1
    },
    "missing_groups": [
@@ -762,7 +771,7 @@
     "fr": 1
    },
    "records": 51,
-   "verified_medium_or_high": 6,
+   "verified_medium_or_high": 8,
    "by_category_group": {
     "activities": 4,
     "nightlife": 2,
@@ -772,10 +781,10 @@
     "outdoors": 3
    },
    "verified_by_category_group": {
-    "activities": 2,
+    "activities": 3,
     "nightlife": 1,
     "dining": 2,
-    "outdoors": 1
+    "outdoors": 2
    },
    "missing_groups": [
     "stays"
@@ -813,14 +822,16 @@
     "ar": 5
    },
    "records": 6,
-   "verified_medium_or_high": 0,
+   "verified_medium_or_high": 1,
    "by_category_group": {
     "activities": 2,
     "dining": 1,
     "cafes": 2,
     "culture": 1
    },
-   "verified_by_category_group": {},
+   "verified_by_category_group": {
+    "activities": 1
+   },
    "missing_groups": [
     "nightlife",
     "stays",
@@ -982,14 +993,15 @@
     "fr": 1
    },
    "records": 6,
-   "verified_medium_or_high": 1,
+   "verified_medium_or_high": 2,
    "by_category_group": {
     "activities": 2,
     "outdoors": 2,
     "dining": 2
    },
    "verified_by_category_group": {
-    "activities": 1
+    "activities": 1,
+    "outdoors": 1
    },
    "missing_groups": [
     "nightlife",
@@ -1084,14 +1096,14 @@
     "en": 2
    },
    "records": 11,
-   "verified_medium_or_high": 1,
+   "verified_medium_or_high": 2,
    "by_category_group": {
     "cafes": 1,
     "dining": 8,
     "outdoors": 2
    },
    "verified_by_category_group": {
-    "outdoors": 1
+    "outdoors": 2
    },
    "missing_groups": [
     "nightlife",
@@ -1107,7 +1119,7 @@
     "fr": 1
    },
    "records": 61,
-   "verified_medium_or_high": 23,
+   "verified_medium_or_high": 29,
    "by_category_group": {
     "nightlife": 1,
     "dining": 39,
@@ -1121,7 +1133,8 @@
     "dining": 15,
     "cafes": 2,
     "activities": 2,
-    "outdoors": 3
+    "outdoors": 6,
+    "stays": 3
    },
    "missing_groups": [
     "culture"
@@ -1134,12 +1147,12 @@
     "fr": 2
    },
    "records": 76,
-   "verified_medium_or_high": 18,
+   "verified_medium_or_high": 24,
    "by_category_group": {
     "nightlife": 6,
     "dining": 46,
-    "activities": 6,
-    "outdoors": 7,
+    "activities": 7,
+    "outdoors": 6,
     "stays": 4,
     "culture": 2,
     "cafes": 5
@@ -1147,10 +1160,11 @@
    "verified_by_category_group": {
     "nightlife": 5,
     "dining": 4,
-    "outdoors": 2,
+    "outdoors": 5,
+    "stays": 4,
+    "culture": 1,
     "cafes": 2,
-    "stays": 3,
-    "activities": 2
+    "activities": 3
    },
    "missing_groups": []
   },
@@ -1161,7 +1175,7 @@
     "en": 1
    },
    "records": 14,
-   "verified_medium_or_high": 3,
+   "verified_medium_or_high": 8,
    "by_category_group": {
     "dining": 5,
     "activities": 1,
@@ -1170,7 +1184,8 @@
    },
    "verified_by_category_group": {
     "dining": 1,
-    "outdoors": 2
+    "outdoors": 6,
+    "stays": 1
    },
    "missing_groups": [
     "nightlife",
@@ -1261,7 +1276,7 @@
     "fr": 1
    },
    "records": 80,
-   "verified_medium_or_high": 12,
+   "verified_medium_or_high": 14,
    "by_category_group": {
     "nightlife": 4,
     "dining": 58,
@@ -1273,8 +1288,8 @@
    "verified_by_category_group": {
     "nightlife": 3,
     "dining": 4,
-    "culture": 1,
-    "activities": 2,
+    "culture": 2,
+    "activities": 3,
     "stays": 2
    },
    "missing_groups": [

@@ -38,6 +38,7 @@ for f in sorted(glob.glob(P('combinations/cities/*.json'))):
             r = pl.get(s['place_id'])
             if not r: issues.append(f"stop {s['order']}: record missing"); bad = True; continue
             v = r['verification']
+            if r.get('rejected'): issues.append(f"stop {s['order']} {r['name']}: rejected ({r['rejected']['reason'][:60]})"); bad = True
             if r.get('duplicate_of'): issues.append(f"stop {s['order']} {r['name']}: duplicate of {r['duplicate_of']}"); bad = True
             if v.get('operating_status') == 'possibly_closed': issues.append(f"stop {s['order']} {r['name']}: possibly closed"); bad = True
             if v['confidence'] == 'low': issues.append(f"stop {s['order']} {r['name']}: low confidence"); bad = True

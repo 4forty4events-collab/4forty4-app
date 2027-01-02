@@ -5494,14 +5494,20 @@
      "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
      "type": "other",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://algerie-eco.com/?p=146035",
+     "title": "Oran : relance d'un projet de réhabilitation du téléphérique – Algérie-Eco (2022-01-04)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -5521,7 +5527,15 @@
      "hours"
     ]
    },
-   "notes": "Stopped in Dec 2012 (Algérie360); a 2026 guide only says 'when operational'."
+   "notes": "Stopped in Dec 2012 (Algérie360); a 2026 guide only says 'when operational'.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "closed",
+     "note": "Algérie-Eco (4 Jan 2022) reports the Oran cable car had been stopped for nearly nine years, with rehabilitation of its three stations (main station Haï Ennasr/ex-Derb to Haï Es-Sanaouber/ex-Planteurs, 1,900 m, 36 cabins) 55% done and handover targeted for mid-2022. No source found confirming it reop",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-murdjadjo",
@@ -6474,7 +6488,7 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Centre-ville",
-   "address": null,
+   "address": "Rue Larbi-Ben-M'hidi, Oran",
    "location": {
     "lat": 35.7058,
     "lng": -0.6494,
@@ -6539,13 +6553,36 @@
      "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
      "type": "other",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.petitfute.com/v41760-oran/c1173-visites-points-d-interet/c976-archeologie-artisanat-science-et-technique",
+     "title": "Archéologie, artisanat et science et technique – Oran (Petit Futé)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.algerie360.com/40-artistes-a-lexposition-inaugurale-du-musee-dart-moderne-doran/",
+     "title": "40 artistes à l'exposition inaugurale du musée d'art moderne d'Oran (Algérie360, search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7c",
+     "url": "https://news.radioalgerie.dz/en/node/83560",
+     "title": "Oran: Rich and Diverse Program for Heritage Month at the Museum of Modern and Contemporary Art (Radio Algérie, search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b",
+      "w7c"
      ]
     },
     "location": {
@@ -6553,19 +6590,33 @@
      "source_ids": [
       "s2"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "opening status",
      "hours",
      "exhibitions"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Petit Futé lists the Musée d'art moderne d'Oran (MAMO) on Rue Larbi-Ben-M'hidi, opened late March 2017; Algérie360 reports 40 artists at its inaugural exhibition, and Radio Algérie (EN) reports recent programmes at the Oran Museum of Modern and Contemporary Art.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-railway-station",
@@ -6946,14 +6997,36 @@
      "title": "Wanderlog: Disco Maghreb (Google listing data)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.africanews.com/2022/08/26/algeria-iconic-record-stores-fortunes-revived-by-dj-snake/",
+     "title": "Algeria: iconic record store's fortunes revived by DJ Snake (Africanews, Aug 2022, search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.algerie360.com/oran-un-incendie-a-disco-maghreb-rapidement-maitrise-video",
+     "title": "Oran : un incendie à Disco Maghreb rapidement maîtrisé (Algérie360, search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7c",
+     "url": "https://www.petitfute.com/v41760-oran/c1173-visites-points-d-interet/c976-archeologie-artisanat-science-et-technique",
+     "title": "Archéologie, artisanat et science et technique – Oran (Petit Futé)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a",
+      "w7b",
+      "w7c"
      ]
     },
     "location": {
@@ -6964,15 +7037,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "possibly_closed",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "reopening",
      "hours"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "AFP stories (Africanews, Aug 2022) describe the Disco Maghreb record shop in Oran revived by DJ Snake; Algérie360 reports a fire there 'rapidement maîtrisé'; Petit Futé lists it as a black-and-yellow downtown building. The record's 'temporarily closed' status is not re-checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-jardin-mediterraneen-akid-lotfi",
@@ -20179,7 +20260,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for a public garden in Seddikia; Algérie360 articles on Oran's green spaces do not name it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-sidi-mhamed-garden",
@@ -20292,7 +20381,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the record's own sources (Algérie360 article, Evendo) found; no further independent page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-theatre-de-verdure",
@@ -20649,14 +20746,20 @@
      "title": "Cap Blanc Beach (Beachsearcher) (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tsa-algerie.com/escapade-a-cap-blanc-une-tres-belle-plage-pres-doran/",
+     "title": "Escapade à Cap Blanc, une très belle plage près d'Oran – TSA",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "category": {
@@ -20678,9 +20781,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "seasonal",
     "needs_verification": [
      "address",
      "current operating status",
@@ -20688,7 +20791,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "TSA published an outing piece on Cap Blanc as a beach near Oran (title: 'Escapade à Cap Blanc, une très belle plage près d'Oran'), independent of Sandee/Beachsearcher.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-beau-sejour-beach",
@@ -20874,15 +20985,21 @@
      "title": "Saint Germain Beach - ALL You Need To Know (Sandee) (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.trip.com/hotels/ain-el-turk-saint-germain-plage/hotels-c647654m31805695",
+     "title": "Hotels near Saint Germain Beach, Ain El Turk – Trip.com",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "Search-result title only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -20903,9 +21020,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "seasonal",
     "needs_verification": [
      "address",
      "current operating status",
@@ -20913,7 +21030,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com has a landmark page 'Hotels near Saint Germain Beach' under Aïn El Turk, independent of Sandee.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-les-dunes-ain-el-turk",
@@ -20983,15 +21108,29 @@
      "title": "The Dunes - ALL You Need To Know (Sandee) (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://beaches-searcher.com/en/beach/12201037/les-dunes-plage",
+     "title": "Les Dunes Plage – Beachsearcher",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://ph.trip.com/hotels/ain-el-turk-les-dunes/hotels-c647654m62462693",
+     "title": "Hotels near Les Dunes, Ain El Turk – Trip.com",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "Search-result title only"
+      "w7a",
+      "w7b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -21012,9 +21151,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "seasonal",
     "needs_verification": [
      "address",
      "current operating status",
@@ -21022,7 +21161,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Beachsearcher lists 'Les Dunes Plage' and Trip.com has a landmark page 'Hotels near Les Dunes' under Aïn El Turk, both independent of Sandee.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-bousfer-grande-plage",
@@ -21101,16 +21248,21 @@
      "title": "Beau Rivage Beach (Beachsearcher) (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://sandee.com/algeria/oran/bou-sfer/bou-sfer-beach",
+     "title": "Bou Sfer Beach – Sandee",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
-     ],
-     "note": "Search-result title only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -21131,9 +21283,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "seasonal",
     "needs_verification": [
      "address",
      "current operating status",
@@ -21141,7 +21293,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Sandee lists a 'Bou Sfer Beach' under Bou Sfer, independent of Beachsearcher (record's sources). Modest corroboration from a second aggregator.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-cap-carbon-arzew",
@@ -21214,15 +21374,21 @@
      "title": "Cap Carbon Beach (Sandee) (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://marine.meteoconsult.fr/meteo-marine/bulletin-detaille/plage-2944/previsions-meteo-cap-carbon-aujourdhui",
+     "title": "Météo plage Cap Carbon – Meteo Consult Marine",
+     "type": "other",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "Search-result title only"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -21243,9 +21409,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "seasonal",
     "needs_verification": [
      "address",
      "current operating status",
@@ -21253,7 +21419,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Independent marine-weather service lists a beach forecast point named Cap Carbon (separate from Sandee). Location in Arzew commune not restated there; headland is the known Arzew cape.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-kristel",
@@ -21335,14 +21509,28 @@
      "title": "Kristel (aroundus) (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.afrik.com/kristel-une-histoire-d-eau",
+     "title": "Kristel, une histoire d'eau (Afrik.com, search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.algerie360.com/oran-des-recherches-en-cours-pour-percer-les-secrets-de-la-citadelle-de-tebbana-de-kristel/",
+     "title": "Oran : des recherches en cours pour percer les secrets de la citadelle de Tebbana de Kristel (Algérie360, search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -21364,8 +21552,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -21374,7 +21562,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Afrik.com ('Kristel, une histoire d'eau') and Algérie360 (research on the Tebbana citadel of Kristel) document Kristel as a coastal village in Oran wilaya, independent of the trail/OSM pages. The coastal trail itself is only on trail apps.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-oran-arena",
@@ -21811,13 +22007,20 @@
      "title": "Wanderlog: top things to do and attractions in Oran",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.elindependiente.com/internacional/2026/04/03/la-agonia-de-la-huella-espanola-de-oran/amp/",
+     "title": "La agonía de la huella española de Orán (El Independiente, 3 Apr 2026)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -21835,8 +22038,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -21846,7 +22049,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "El Independiente (Apr 2026) names the church of San Luis in the Marina (lower Sidi El Houari) and says it is in ruins; a heritage exterior, not an operating venue.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-cathedrale-sainte-marie-claverie",
@@ -22154,14 +22365,28 @@
      "title": "Wanderlog: top things to do and attractions in Oran",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/oran-nouvelle-decouverte-de-tunnels-au-fort-rosalcazar-de-sidi-el-houari/",
+     "title": "Oran : Nouvelle découverte de tunnels au fort « Rosalcazar » de Sidi El Houari (Algérie360, search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.elindependiente.com/internacional/2026/04/03/la-agonia-de-la-huella-espanola-de-oran/amp/",
+     "title": "La agonía de la huella española de Orán (El Independiente, 3 Apr 2026)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -22185,8 +22410,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "current operating status",
@@ -22195,7 +22420,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Algérie360 headline reports newly found tunnels at the Rosalcazar fort in Sidi El Houari, and El Independiente (Apr 2026) describes the Tambor de San José as an 18th-century Spanish underground network. Whether the galleries are open to visitors is not shown. Overlaps with dz-oran-tambour-san-jose (",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-fort-lamoune",
@@ -22267,13 +22500,20 @@
      "title": "Petit Futé Oran: monuments à visiter",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.afrik.com/les-forts-d-oran-a-l-abandon",
+     "title": "Les forts d'Oran à l'abandon (Afrik.com, May 2001)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -22291,8 +22531,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -22302,7 +22542,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Afrik.com names Fort Lamoune on the corniche road just outside Oran, once turned into a cabaret; the article is from 2001 and says the army took back the site (gendarmerie use), so public access is doubtful. Old source: needs a current check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-palais-culture-arts",
@@ -22372,15 +22620,29 @@
      "title": "Palais de la culture et des arts, Oran Travel Guide (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.expedia.com/Palais-De-La-Culture-Oran.d6097500.Vacation-Attraction",
+     "title": "Palais de la Culture, Oran – Expedia",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://vi.hotels.com/de1682452/khach-san-gan-palais-de-la-culture-hai-emir-algeria",
+     "title": "Hotels near Palais de la Culture, Haï Emir – Hotels.com",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "Search-result title only"
+      "w7a",
+      "w7b"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -22396,9 +22658,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "address",
      "current operating status",
@@ -22407,7 +22669,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Expedia has its own attraction page 'Palais de la Culture, Oran' (City Center), and Hotels.com a landmark page for it (Haï Emir), independent of Evendo. Directory-level corroboration only; no official page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-az-grand-cine",
@@ -22935,13 +23205,20 @@
      "title": "Petit Futé Oran: centres commerciaux",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Ardis_(retailer)",
+     "title": "Ardis (retailer) – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "category": {
@@ -22959,8 +23236,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "address",
@@ -22970,7 +23247,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Wikipedia's Ardis (retailer) article says the chain's second hypermarket opened in Bir El Djir, Oran in 2016; independent of Petit Futé. It is a hypermarket rather than a leisure mall.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-centre-commercial-el-menzah",
@@ -23077,7 +23362,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Petit Futé (the record's own source) lists it; no independent page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-djanat-el-ahlam-park",
@@ -24039,7 +24332,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Petit Futé (the record's own source family) lists it; no independent page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-manege-miramar",
@@ -24146,7 +24447,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Evendo listing found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-game-land-dz",
@@ -24236,14 +24545,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Tripadvisor Algeria list found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-lazer-game-oran",
@@ -24335,14 +24652,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Searches return only French laser-game venues (Orléans etc.).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-youthopia",
@@ -24432,13 +24757,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "what it offers"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. 'Youthopia' appears in results as a youth organisation name, not as a game venue in Oran; may not be a leisure venue.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-avr-coffee-and-gaming",
@@ -24530,13 +24863,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-la-salle-maghreb-le-regent",
@@ -24607,13 +24948,20 @@
      "title": "La Salle Maghreb - Le Régent - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/8eme-fiofa-des-salles-renovees-pour-accueillir-les-visionnages-des-films/",
+     "title": "8ème FIOFA: des salles rénovées pour accueillir les visionnages des films – Algérie360 (2015)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -24628,8 +24976,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "address",
@@ -24637,7 +24985,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Algérie360 (June 2015, FIOFA coverage) names the El-Maghreb cinema (ex-Régent) in Oran among halls that received major rehabilitation and host festival screenings. Independent of the record's Facebook page. Address not stated there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-salle-es-saada-le-colisee",
@@ -24708,13 +25064,20 @@
      "title": "La salle Es-Saàda - le Colisée - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/8eme-fiofa-des-salles-renovees-pour-accueillir-les-visionnages-des-films/",
+     "title": "8ème FIOFA: des salles rénovées pour accueillir les visionnages des films – Algérie360 (2015)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -24729,8 +25092,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "address",
@@ -24738,7 +25101,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Algérie360 (June 2015, FIOFA coverage) names the Es-Saada cinema (ex-Colisée) in Oran among rehabilitated halls used for festival screenings. Independent of the record's Facebook page. Address not stated there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-az-aquapark",
@@ -24832,7 +25203,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "season",
@@ -24840,7 +25211,16 @@
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "duplicate_of": "dz-oran-az-grand-oran-aquapark",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-oran-az-grand-oran-aquapark",
+     "note": "The record's own address (Centre Commercial AZ Grand Oran) is the AZ Hotels Grand Oran aquapark already in the file as dz-oran-az-grand-oran-aquapark.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-mystery-loft-escape-room",
@@ -24938,7 +25318,15 @@
      "hours"
     ]
    },
-   "notes": "Source is a third-party Facebook listing page (Oran Adresses & Evénements); post is old. [wave 3]"
+   "notes": "Source is a third-party Facebook listing page (Oran Adresses & Evénements); post is old. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Searches for 'Mystery Loft' Oran return only unrelated online games.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-ritaj-mall-oran",
@@ -25028,14 +25416,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "leisure offer (bowling?)",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "The only Ritaj Mall found in directories (getoccupi) is Ritaj Mall Centre Commercial & Loisirs at Le Khroub, Constantine, built 2016. No independent source shows a Ritaj Mall in Oran; the record rests on a Facebook page named 'ritajmalloran'. Check whether this is a mis-filed Constantine venue.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-kart-live-es-senia",
@@ -25133,14 +25529,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only a generic, undated blog page (no address or specifics, likely filler) mentions 'Kart Live Karting Oran'; not counted as independent evidence.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-kimo-karting",
@@ -25234,7 +25638,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-centre-equestre-l-etrier-oranais",
@@ -25326,13 +25738,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "lesson prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed. Oran show-jumping news (APS/AllAfrica 2025) names the Monté Cristo club at Es-Senia instead, not l'Étrier Oranais.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-club-equestre-des-andalouses",
@@ -25425,13 +25845,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-les-ecuries-oranaises",
@@ -25520,13 +25948,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-csauo-plongee-sous-marine-oran",
@@ -25617,13 +26053,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "courses and prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed. Petit Futé's Algeria diving list has no Oran-city club (only Club Aqua Paloma at Bousfer).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-cap-plongee-oran",
@@ -25715,13 +26159,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-habibas-club-nautique-oran",
@@ -25823,14 +26275,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices",
      "season"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-les-amis-de-plongee-oran",
@@ -25921,13 +26381,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "membership"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-scuba-oran-plongee",
@@ -26019,13 +26487,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-team-pelagic-oran",
@@ -26116,13 +26592,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "what it offers",
      "address"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-aventure-oran-paintball",
@@ -26222,13 +26706,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-khaled-space-kids",
@@ -26322,13 +26814,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-location-jet-ski-la-corniche",
@@ -26430,7 +26930,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "base location",
@@ -26438,7 +26938,15 @@
      "season"
     ]
    },
-   "notes": "Two accounts may be distinct operators; merged as jet-ski rental in Oran. [wave 3]"
+   "notes": "Two accounts may be distinct operators; merged as jet-ski rental in Oran. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed. dz-oran-location-jetski-oran-instagram has been flagged as a duplicate of this record.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-club-bahia-nautique-d-oran",
@@ -26529,13 +27037,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "activities",
      "address"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-ligue-oranaise-de-voile",
@@ -26626,14 +27142,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "public courses",
      "base location"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed. Also note it is a sports federation body rather than a venue; consider whether it belongs in the catalogue.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-galerie-civoeil",
@@ -26725,13 +27249,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-art-gallery-kour",
@@ -26825,13 +27357,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Press results concern the calligrapher Kour Noureddine as an artist; none describes a gallery venue open to visitors.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-dar-d-art",
@@ -26922,13 +27462,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "confirm city",
      "address"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. The 'Galerie Dar d'Art' found in searches is in Tangier, Morocco, not Oran; check the record's Facebook page is not that gallery.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-palais-des-expositions-d-oran-emec",
@@ -27007,14 +27555,20 @@
      "title": "Palais des expositions Oran - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.showsbee.com/company-2057-Palais-des-Expositions-d'Oran.html",
+     "title": "Palais des Expositions d'Oran – Showsbee (search result title)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -27029,15 +27583,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "event calendar"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Showsbee lists 'Palais des Expositions d'Oran' as a trade-fair venue; independent of the Facebook pages. It is mainly a trade-show hall (useful only for public fairs), so leisure value is limited. Search result title only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-galerie-artkos",
@@ -27128,13 +27690,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "confirm city",
      "address"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-instituto-cervantes-de-oran",
@@ -27882,14 +28452,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "base",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-harmonie-spa-oran",
@@ -27980,13 +28558,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-relax-time-spa-oran",
@@ -28078,13 +28664,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Instagram account found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-sweet-city-oran",
@@ -28179,13 +28773,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the venue's own Facebook page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-cinema-mardjadjou",
@@ -28284,7 +28886,15 @@
      "programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Press pieces on Oran cinema halls found (Algérie360 FIOFA 2015) do not mention it; operating status unknown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-bibliotheque-aubert-oran",
@@ -28354,13 +28964,20 @@
      "title": "Aubert Library of Oran - Commune d'Oran (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Aubert_Library_of_Oran",
+     "title": "Aubert Library of Oran – Wikipedia (search result)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -28375,16 +28992,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "access",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Wikipedia has an article 'Aubert Library of Oran' (a library in Oran holding about 26,000 volumes), independent of the Mapcarta polygon. A library rather than a leisure venue.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-palais-d-or-bir-el-djir",
@@ -28473,13 +29098,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for a Palais d'Or shopping centre; the only match is the Rond-point Palais d'Or used as a landmark (e.g. dz-oran-bekhchi-restaurant).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-hippodrome-d-oran-es-senia",
@@ -28569,14 +29202,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "race calendar",
      "public access"
     ]
    },
-   "notes": "A 2025 Facebook post mentioned a karting circuit opening next to the Es-Senia equestrian centre. [wave 3]"
+   "notes": "A 2025 Facebook post mentioned a karting circuit opening next to the Es-Senia equestrian centre. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "French and Arabic searches found no independent page on a racecourse at Es-Senia / El Kerma.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-kristel-park-gdyel",
@@ -28670,7 +29311,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "season",
@@ -28678,7 +29319,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only OSM-derived pages (Mapcarta, aroundus) found; no independent source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-centre-des-loisirs-scientifiques-d-oran",
@@ -28773,14 +29422,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "programme",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found no page for a Centre des Loisirs Scientifiques in Oran beyond the Mapcarta entry.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-lawn-tennis-club-d-oran",
@@ -28869,14 +29526,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "public access",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found (searches returned only unrelated tennis tournaments and Oran football clubs).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-foret-moulay-ismail",
@@ -28968,7 +29633,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "commune",
@@ -28976,7 +29641,15 @@
      "access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches in French and Arabic found only Wikipedia pages on the 1707 Oran expedition (Moulay Ismail the sultan), nothing on a forest of that name in Oran.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-oran-trampoline",
@@ -29071,13 +29744,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found for a trampoline park in Oran beyond the Instagram account.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-school-of-pool-oran",
@@ -29168,13 +29849,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page found in French or Arabic searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-cp-chill-billard-oran",
@@ -29265,13 +29954,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-billard-club-cafe-oran",
@@ -29362,13 +30059,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page (auxbonsamis31) found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-parapente-oran",
@@ -29459,7 +30164,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "take-off site",
@@ -29467,7 +30172,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English (and Arabic where useful); nothing found beyond the record's own social-media account, so not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-moli-park-el-boukaa-beach",
@@ -29564,14 +30277,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "season",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Tripadvisor list found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-hirfa-concept-store",
@@ -29641,13 +30362,28 @@
      "title": "Places to Go Shopping in Oran - Tripadvisor",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://evendo.com/locations/algeria/oran-region/shop/hirfa-concept-store",
+     "title": "Hirfa concept store – Evendo (search result title)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://sa.trip.com/hotels/oran-hirfa-concept-store/hotels-c5511m27142377",
+     "title": "Hotels near Hirfa concept store – Trip.com (search result title)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -29662,15 +30398,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed as a point of interest in Oran by Evendo, Skyscanner and Trip.com, separate sites from the Tripadvisor list. These are directory listings only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-conservatoire-ahmed-wahbi",
@@ -29765,13 +30509,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "concert programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found pages about the singer Ahmed Wahbi and a festival held at the Théâtre Abdelkader Alloula, but none naming a conservatoire of that name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-association-sante-sidi-el-houari-sdh",
@@ -29843,13 +30595,28 @@
      "title": "Association Santé Sidi El Houari (SDH) 'L'école de la citoyenneté' - Arts center - Oran (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://arab.org/fr/annuaire/association-sante-sidi-el-houari-oran/",
+     "title": "Association Santé Sidi El Houari – Oran (arab.org)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://issuu.com/santesidielhouari/docs/pr__sentation_of_sdh_ngo",
+     "title": "Presentation of SDH NGO (Issuu)",
+     "type": "official_site",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -29864,15 +30631,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "visit/tour schedule"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Arab.org directory lists Association Santé Sidi El Houari in Oran, and SDH publishes a presentation on Issuu; independent of the Mapcarta entry. An NGO base, useful only for its heritage walks and events.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-jardin-de-la-roseraie",
@@ -29965,13 +30740,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches for a Roseraie garden in Oran returned only French gardens of that name; nothing independent of the Mapcarta polygon.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-jardin-de-la-place-d-armes",
@@ -30041,6 +30824,13 @@
      "title": "Jardin Place d'armes - Garden - Oran Province (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/reamenagement-de-la-place-darmes-a-oran-le-projet-ne-sera-pas-livre-aujourdhui",
+     "title": "Réaménagement de la place d'Armes à Oran (Algérie360, search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
@@ -30064,13 +30854,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "duplicate_of": "dz-oran-place-du-1er-novembre",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-oran-place-du-1er-novembre",
+     "note": "The Mapcarta garden polygon is the planted part of Place du 1er Novembre (Place d'Armes), already in the file as dz-oran-place-du-1er-novembre; Algérie360 reports the square's redevelopment ('Réaménagement de la place d'Armes à Oran'). Better merged into that record than kept as a separate venue.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-shykn-sbwt",
@@ -54959,13 +55758,28 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.archnet.org/sites/10567",
+     "title": "Jami' Sidi al-Houari – Archnet",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://en.wikipedia.org/wiki/Imam_al-Houari_Mosque",
+     "title": "Imam al-Houari Mosque – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -54992,7 +55806,16 @@
      "entry price"
     ]
    },
-   "notes": "Ministry entry 31-007. [wave 3]"
+   "notes": "Ministry entry 31-007. [wave 3]",
+   "duplicate_of": "dz-oran-imam-al-houari-mosque",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-oran-imam-al-houari-mosque",
+     "note": "Archnet and the Wikipedia article on the Imam al-Houari Mosque both say its 1793 minaret was listed as a historic monument in 1889 under the name 'Minaret du Campement'. Same place as dz-oran-imam-al-houari-mosque. Archnet gives coordinates 35.704567, -0.654488 for the mosque.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-chateau-neuf",
@@ -55070,13 +55893,36 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/oran-nouvelle-decouverte-de-tunnels-au-fort-rosalcazar-de-sidi-el-houari/",
+     "title": "Oran : Nouvelle découverte de tunnels au fort « Rosalcazar » de Sidi El Houari (Algérie360, search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.algeria.com/blog/chateau-neuf-in-oran",
+     "title": "Chateau Neuf in Oran (Algeria.com, search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7c",
+     "url": "https://www.afrik.com/les-forts-d-oran-a-l-abandon",
+     "title": "Les forts d'Oran à l'abandon (Afrik.com, May 2001)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a",
+      "w7b",
+      "w7c"
      ]
     },
     "category": {
@@ -55094,8 +55940,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -55103,7 +55949,15 @@
      "entry price"
     ]
    },
-   "notes": "Ministry entries 31-015, 31-020, 31-024; coordinates are those of the entrance gate. [wave 3]"
+   "notes": "Ministry entries 31-015, 31-020, 31-024; coordinates are those of the entrance gate. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Independent sources: Algérie360 headline on newly found tunnels at the Rosalcazar fort in Sidi El Houari, Algeria.com blog page on Château Neuf, and Afrik.com (2001) describing the Château-neuf precinct near the Casbah as occupied and partly ruined. Access to the interior is not shown to be public.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-posada-espagnole",
@@ -55214,7 +56068,15 @@
      "entry price"
     ]
    },
-   "notes": "Ministry entry 31-021. [wave 3]"
+   "notes": "Ministry entry 31-021. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches in French, Spanish and Arabic found only Wikipedia-derived pages (the record's own source family); no independent page describing the Posada in Sidi El Houari.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-tambour-san-jose",
@@ -55292,13 +56154,20 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.elindependiente.com/internacional/2026/04/03/la-agonia-de-la-huella-espanola-de-oran/amp/",
+     "title": "La agonía de la huella española de Orán (El Independiente, 3 Apr 2026)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a"
      ]
     },
     "category": {
@@ -55316,8 +56185,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -55325,7 +56194,15 @@
      "entry price"
     ]
    },
-   "notes": "Ministry entry 31-016. [wave 3]"
+   "notes": "Ministry entry 31-016. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "El Independiente (Apr 2026) photo caption places the Tambor de San José in Sidi El Houari and describes it as an 18th-century Spanish underground network.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-porte-de-castel",
@@ -55403,13 +56280,20 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.elindependiente.com/internacional/2026/04/03/la-agonia-de-la-huella-espanola-de-oran/amp/",
+     "title": "La agonía de la huella española de Orán (El Independiente, 3 Apr 2026)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a"
      ]
     },
     "category": {
@@ -55427,8 +56311,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -55436,7 +56320,15 @@
      "entry price"
     ]
    },
-   "notes": "Ministry entry 31-019. [wave 3]"
+   "notes": "Ministry entry 31-019. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "El Independiente (Apr 2026) describes the Puerta de Canastel (Porte de Castel) with its arch and Spanish escutcheon among Oran's Spanish-era remains; independent of the Wikipedia list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-fontaine-place-emerat",
@@ -55547,7 +56439,15 @@
      "entry price"
     ]
    },
-   "notes": "Ministry entry 31-017. [wave 3]"
+   "notes": "Ministry entry 31-017. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found only Wikipedia and its mirrors for the fountain of Place Emerat; no independent source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-grottes-el-cuartel",
@@ -55655,7 +56555,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 31-004. [wave 3]"
+   "notes": "Ministry entry 31-004. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches in French, Spanish and Arabic found no independent page naming the El Cuartel caves in Oran (Algérie360 pages on other caves at Boutlélis and troglodyte caves do not name them).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-abri-alain",
@@ -55732,13 +56640,28 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/deux-appels-doffres-pour-proteger-les-sites-portus-magnus-et-abri-alain-doran",
+     "title": "Deux appels d'offres pour protéger les sites Portus Magnus et Abri Alain d'Oran (Echorouk, search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://archives.mshmondes.cnrs.fr/index.php/etude-de-labri-alain-oran-algerie/informationobject/reports",
+     "title": "Étude de l'Abri Alain (Oran, Algérie) – Fonds Jacques Tixier, MSH Mondes (search result title)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -55753,8 +56676,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -55763,7 +56686,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 31-003. [wave 3]"
+   "notes": "Ministry entry 31-003. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk (FR) reports two calls for tender to protect the Portus Magnus and Abri Alain sites of Oran, and the CNRS/MSH Mondes archive holds Jacques Tixier's study of the Abri Alain (Oran). An archaeological site, not a visitor venue; access not shown. Search result titles only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-plage-corales-beach",
@@ -56234,14 +57165,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beachsearcher lists a 'Plage El Mordjane' but the location is not shown in the result and Sandee places an El Mordjene beach in Aïn Témouchent wilaya, so a match to Aïn El Turk is not established.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-plage-new-beach",
@@ -56340,14 +57279,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches surface 'New Beach' only as an accommodation name in Oran (Kayak, Traveloka, Ostrovok hotel listings), not as a beach. The record may be a hotel/complex name; needs local check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-plage-eden-beach",
@@ -56446,14 +57393,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for an 'Eden beach'. Sandee lists an 'Eden Palace Beach' in Aïn El Turk, which may be the same stretch (in front of the Eden hotels), but the name differs, so not confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-plage-coste-beach",
@@ -56555,14 +57510,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "Named in the 2025 Oran beach concession tender (Awras). [wave 3]"
+   "notes": "Named in the 2025 Oran beach concession tender (Awras). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention of a 'Coste' beach found in French, Arabic or English searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-plage-saint-roch-beach",
@@ -56638,13 +57601,20 @@
      "title": "وهران تفتح مزايدة لاستغلال 66 شاطئًا (Awras, 1 May 2025)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://bookitbutton.booking.com/hotel/dz/magnifique-villa-en-bord-de-mer-a-saint-rock-ain-el-turk-oran.html",
+     "title": "Magnifique Villa à 2 min de la plage Saint-Rock, Ain El Turk, Oran – Booking.com",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -56662,8 +57632,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -56671,7 +57641,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Named in the 2025 Oran beach concession tender (Awras). [wave 3]"
+   "notes": "Named in the 2025 Oran beach concession tender (Awras). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "A Booking.com rental is titled as 2 min from 'la plage Saint-Rock, Ain El Turk, Oran', independent of the Awras tender article. Spelling Saint-Rock/Saint-Roch varies.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-plage-trouville-beach",
@@ -56773,14 +57751,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "Named in the 2025 Oran beach concession tender (Awras). [wave 3]"
+   "notes": "Named in the 2025 Oran beach concession tender (Awras). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found for a Trouville beach in Aïn El Turk (results are about Trouville-sur-Mer in France).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-plage-bouisseville-beach",
@@ -56856,13 +57842,28 @@
      "title": "وهران تفتح مزايدة لاستغلال 66 شاطئًا (Awras, 1 May 2025)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.travelocity.com/Ain-El-Turk-Hotels-Bouisseville-Beach.h53992306.Hotel-Information",
+     "title": "Ain El Turk Hotels – Bouisseville Beach – Travelocity",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://expedia.com.sg/Bouisseville.dx553248635976389665",
+     "title": "Bouisseville – Expedia",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -56880,8 +57881,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -56889,7 +57890,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Named in the 2025 Oran beach concession tender (Awras) as بوزفيل. [wave 3]"
+   "notes": "Named in the 2025 Oran beach concession tender (Awras) as بوزفيل. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Travel sites name Bouisseville as a locality of Aïn El Turk with a beach: Travelocity lists a rental titled 'Ain El Turk Hotels – Bouisseville Beach' and Expedia has a Bouisseville destination page. Independent of the Awras article.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-plage-plage-saint-michel-arzew",
@@ -56962,13 +57971,20 @@
      "title": "Province d'Oran: 12 plages (Beachsearcher)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://sandee.com/algeria/oran/arzew/saint-michel-beach",
+     "title": "Saint-Michel Beach, Arzew – Sandee",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -56986,8 +58002,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -56995,7 +58011,15 @@
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Sandee has its own listing for Saint-Michel Beach under Arzew (record's source is Beachsearcher). Both are beach aggregators, likely built from map data, so this is modest corroboration.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-plage-beau-rivage-beach",
@@ -57094,14 +58118,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Beachsearcher pages found (same site as the record's source); no independent mention of a Beau Rivage beach at Bousfer. Note dz-oran-bousfer-grande-plage already says Beau Rivage is next to the Grande Plage.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-le-meridien-oran-hotel",
@@ -57863,13 +58895,28 @@
      "title": "Oran beach hotels (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.booking.com/hotel/dz/gardenia-oran-ain-el-turk.html",
+     "title": "Gardenia Hotel Oran, Aïn El Turk – Booking.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://ph.trip.com/hotels/ain-el-turk-hotel-detail-100813856/gardenia-hotel-oran",
+     "title": "Gardenia Hotel Oran – Trip.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -57887,9 +58934,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -57897,7 +58944,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "Pool and beach views inferred only from listing photo captions. [wave 3]"
+   "notes": "Pool and beach views inferred only from listing photo captions. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Booking.com and Trip.com as Gardenia Hotel Oran in Aïn El Turk, independent of the Expedia listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-village-new-beach",
@@ -57972,13 +59027,28 @@
      "title": "Oran beach hotels (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://nz.trip.com/hotels/oran-hotel-detail-39425115/new-beach",
+     "title": "New Beach – Trip.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.kayak.com/Oran-Hotels-New-Beach.622060.ksp",
+     "title": "New Beach, Oran – Kayak (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -57996,9 +59066,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -58006,7 +59076,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Trip.com ('New Beach', Oran) and Kayak; Expedia-group sites place it in El Ansser (El Ançor). Pool/view details not re-checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-grand-hotel-oran",
@@ -58081,13 +59159,28 @@
      "title": "Oran beach hotels (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.fr.lastminute.com/hotel/algerie/oran/grand-hotel-oran_hid-100648896",
+     "title": "Grand Hôtel Oran – lastminute.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.tripmasters.com/europe/algeria/oran/grand_hotel_oran/hotel-946092",
+     "title": "Grand Hotel Oran – Tripmasters (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -58105,9 +59198,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -58115,7 +59208,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on lastminute.com (FR) and Tripmasters as Grand Hôtel Oran; Expedia-group sites (Hotels.com, Travelocity) not counted.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-hotel-plaza-oran",
@@ -58190,13 +59291,28 @@
      "title": "Hotels with pool in Oran (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.trip.com/hotels/oran-hotel-detail-47039077/hotel-plaza-oran",
+     "title": "Hotel Plaza Oran – Trip.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.traveloka.com/en-ph/hotel/algeria/hotel-plaza-oran-9000000760380",
+     "title": "Hotel Plaza Oran – Traveloka (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -58214,9 +59330,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -58224,7 +59340,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Trip.com, Traveloka and tiket.com as Hotel Plaza Oran.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-rodina-hotel-oran",
@@ -58298,13 +59422,20 @@
      "title": "Hotels with pool in Oran (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.fr.lastminute.com/hotel/algerie/oran/rodina-hotel_hid-11092194",
+     "title": "Rodina Hotel, Oran – lastminute.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -58322,9 +59453,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -58332,7 +59463,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on lastminute.com (FR) as Rodina Hotel, Oran; Expedia also has 'Rodina Hotel Spa & Conferences'. Maraval neighbourhood not re-checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-le-zenith-hotel-oran",
@@ -58406,13 +59545,28 @@
      "title": "Hotels with pool in Oran (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.booking.com/hotel/dz/le-zenith-oran.html",
+     "title": "Le Zenith Oran – Booking.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://uk.trip.com/hotels/oran-hotel-detail-13684461/le-zenith-hotel-oran",
+     "title": "Le Zenith Hotel Oran – Trip.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -58429,9 +59583,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -58439,7 +59593,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Booking.com, Trip.com and HalalBooking as Le Zénith Hotel Oran.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-lb-suites-hotel",
@@ -58513,13 +59675,28 @@
      "title": "Hotels with pool in Oran (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.trip.com/hotels/oran-hotel-detail-99179690/lb-suite-hotel",
+     "title": "LB Suites Hotel – Trip.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.fr.lastminute.com/hotel/algerie/bir-el-djir/lb-suites-hotel_hid-10269085",
+     "title": "LB Suites Hotel, Bir El Djir – lastminute.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -58537,9 +59714,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -58547,7 +59724,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Trip.com and lastminute.com (Bir El Djir commune, which includes USTO).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-hotel-timgad-oran",
@@ -58556,7 +59741,7 @@
    "city": "oran",
    "wilaya": "Oran",
    "neighbourhood": "Centre-ville",
-   "address": null,
+   "address": "22 Boulevard Emir Abdelkader, Oran",
    "location": {
     "lat": 35.697,
     "lng": -0.637,
@@ -58622,13 +59807,20 @@
      "title": "Hotels with pool in Oran (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikivoyage.org/wiki/Oran",
+     "title": "Oran – Wikivoyage",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -58643,12 +59835,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -58656,7 +59854,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Wikivoyage Oran lists Hotel Residence Le Timgad at 22 Bd Emir Abdelkader, city centre.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-liberte-hotels-oran",
@@ -58730,13 +59936,20 @@
      "title": "Hotels with pool in Oran (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://hotels.easyjet.com/hotel/dz/liberte-hotels-oran.en-gb.html",
+     "title": "Liberté Hotels Oran – easyJet Hotels (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -58754,9 +59967,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -58764,7 +59977,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on easyJet Hotels (Booking.com-powered), independent of the Expedia listing. Same hotel as the Sky Lounge and Havana Club records.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-le-privilege-hotel",
@@ -58838,13 +60059,28 @@
      "title": "Hotels with pool in Oran (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ae.trip.com/hotels/oran-hotel-detail-9934141/hotel-privilege",
+     "title": "Le Privilege Hotel – Trip.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.fr.lastminute.com/hotel/algerie/bir-el-djir/le-privilege-hotel_hid-4993008",
+     "title": "Le Privilege Hotel, Bir El Djir – lastminute.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -58862,9 +60098,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -58872,7 +60108,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Trip.com and lastminute.com (which places it in Bir El Djir commune, consistent with Hai Seddikia).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-evasion-by-liberte",
@@ -58972,7 +60216,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -58980,7 +60224,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group listings (Expedia, Hotels.com/Hoteles.com) found; no independent source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-2h-hotel-oran",
@@ -59054,13 +60306,28 @@
      "title": "Hotels with pool in Oran (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.booking.com/hotel/dz/2h.html",
+     "title": "2H Hotel – Booking.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.skyscanner.co.in/hotels/algeria/oran-hotels/2h-hotel/ht-218585664",
+     "title": "2H Hotel – Skyscanner (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -59078,9 +60345,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -59088,7 +60355,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Booking.com and Skyscanner as 2H Hotel, Oran.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-oran-nautique",
@@ -59288,7 +60563,16 @@
      "whether active"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "duplicate_of": "dz-oran-location-jet-ski-la-corniche",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-oran-location-jet-ski-la-corniche",
+     "note": "Same Instagram account (instagram.com/location_jetski_oran) is already one of the two sources of dz-oran-location-jet-ski-la-corniche, which merges the Oran jet-ski rental accounts. No independent source found for either.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-bleu-beach-nautic-oran",
@@ -59374,7 +60658,15 @@
      "contact"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the Oran business-directory entry; no independent web mention found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-location-bateaux-oran",
@@ -59481,14 +60773,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "operator name",
      "departure port",
      "prices"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source independent of the Tahwissa listings found (searches return only foreign boat-hire sites).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-rooftop-santa-cruz-lounis-hotel",
@@ -59694,7 +60994,15 @@
      "second source"
     ]
    },
-   "notes": "Single directory, rating 3.3 (3). [wave 4, night stream] [wave 4]"
+   "notes": "Single directory, rating 3.3 (3). [wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Winrouh listing found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-azure-beach-hotel-restaurant-miramar",
@@ -59808,7 +61116,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "official site",
@@ -59816,7 +61124,15 @@
      "coordinates"
     ]
    },
-   "notes": "Only event listings found; possible overlap with the existing 'Restaurant Miramar' record in Oran (dz-oran-restaurant-miramar). [wave 4, night stream] [wave 4]"
+   "notes": "Only event listings found; possible overlap with the existing 'Restaurant Miramar' record in Oran (dz-oran-restaurant-miramar). [wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Hotel directories for Aïn El Turk (Booking, lastminute, Hotels.com) found no 'Azure Beach' hotel; only the ticketster event pages. Possible overlap with dz-oran-restaurant-miramar remains unresolved.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-cabaret-mezghena",
@@ -59946,7 +61262,15 @@
      "coordinates"
     ]
    },
-   "notes": "Raï cabarets are adult venues; photography usually not welcome (per blog on Oran nightlife). [wave 4, night stream] [wave 4]"
+   "notes": "Raï cabarets are adult venues; photography usually not welcome (per blog on Oran nightlife). [wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Only the Petit Futé listing (record's source) names it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-cabaret-manara",
@@ -60049,7 +61373,15 @@
      "second source"
     ]
    },
-   "notes": "Blog gives phone +213 550 40 94 51. Undated single source. [wave 4, night stream] [wave 4]"
+   "notes": "Blog gives phone +213 550 40 94 51. Undated single source. [wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Oran cabaret press pieces (Ennahar 2008, Algérie360) found do not name Manara.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-cabaret-el-djawhara-rue-frih-mohammed",
@@ -60150,7 +61482,15 @@
      "operating status"
     ]
    },
-   "notes": "Blog gives phone +213 796 59 99 94. May be the same name family as the Aïn El Turk 'Djawhara' club; kept separate because the addresses differ. [wave 4, night stream] [wave 4]"
+   "notes": "Blog gives phone +213 796 59 99 94. May be the same name family as the Aïn El Turk 'Djawhara' club; kept separate because the addresses differ. [wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Ennahar's 2008 piece on Oran cabarets names other venues, not El Djawhara.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-oran-grilled-arzew-chez-majid",

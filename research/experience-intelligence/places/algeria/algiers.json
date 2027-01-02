@@ -8533,13 +8533,28 @@
      "title": "Algérie Eco – Ben Aknoun: parc safari et nouveaux espaces de loisirs en préparation (8 Sep 2025)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://fr.allafrica.com/stories/202408080319.html",
+     "title": "Le wali inspecte les travaux de réaménagement du parc zoologique et de loisirs de Ben Aknoun (AllAfrica/APS, Aug 2024)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.tsa-algerie.com/un-parc-safari-en-plein-coeur-dalger/",
+     "title": "Un parc safari en plein cœur d'Alger (TSA)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -8557,8 +8572,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "which parts are open during works",
@@ -8567,7 +8582,15 @@
      "images (none licensed found)"
     ]
    },
-   "notes": "Under renovation as of Sept 2025."
+   "notes": "Under renovation as of Sept 2025.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "AllAfrica/APS (Aug 2024) reports the wali inspecting redevelopment works at the Ben Aknoun zoological and leisure park; TSA and Algérie360 report a safari park planned there. Independent of Algérie Eco. Works under way, so opening status unknown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-megakart-cheraga",
@@ -8692,7 +8715,15 @@
      "images (none licensed found)"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the record's own sources (Motorsactu article, hotels.com 'near Course de MégaKart de Chéraga' page) came up; nothing new and independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-karting-evasion",
@@ -11286,7 +11317,7 @@
    "record_type": "permanent_venue",
    "city": "algiers",
    "wilaya": "Algiers",
-   "neighbourhood": null,
+   "neighbourhood": "El Madania (Djenane Lakhdar, near Maqam Echahid)",
    "address": null,
    "location": {
     "lat": 36.76,
@@ -11355,13 +11386,20 @@
      "title": "Algiers nightlife (TripBase)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/ete-2022-top-3-des-meilleures-piscines-sur-alger/",
+     "title": "Été 2022 : Top 3 des meilleures piscines sur Alger (Algérie360, 22 July 2022)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -11382,11 +11420,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "location",
@@ -11396,7 +11440,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "TripBase rating 8.7/10 (546 reviews); phone +213 555 58 93 11. [wave 2]"
+   "notes": "TripBase rating 8.7/10 (546 reviews); phone +213 555 58 93 11. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Algérie360 (2022, independent of TripBase) describes Green Club as a pool and leisure complex at the Djenane Lakhdar site near Maqam Echahid, El Madania, with adult and children's pools and a restaurant. Neighbourhood set. Its 2022 hours (10:00–19:00) are not set because they are dated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-kiffan-club",
@@ -22453,13 +22505,27 @@
      "title": "Top things to do and attractions in Algiers (Wanderlog)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.gpsmycity.com/attractions/grotte-de-cervantes-(cervantes-cave)-43817.html",
+     "title": "Grotte de Cervantes (Cervantes Cave), Algiers - GPSmyCity",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://blogs.cervantes.es/argel/files/2013/04/CARTELVisitaGuiadaCervantes_24abril2013.pdf",
+     "title": "Instituto Cervantes Argel: poster for a guided visit (2013)",
+     "type": "official_site",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -22490,8 +22556,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "access",
@@ -22500,7 +22566,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "GPSmyCity attraction page and Expedia attraction listing (Belouizdad) name the cave in Algiers, independent of Wanderlog. From search result titles.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-djemaa-el-djedid",
@@ -23252,7 +23326,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Modernism.ro (2016) says Al Marhoon Art is a contemporary gallery in Algeria that opened in 2016, and Art Dubai 2017 lists Al Marhoon Gallery, but neither names the city or an address, so the Algiers location is not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-artgiers-ceramique",
@@ -23362,7 +23444,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "workshop schedule",
@@ -23371,7 +23453,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found (FR searches on Algiers ceramics studios).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-studio-pottery-algerie",
@@ -23480,7 +23570,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "class schedule",
@@ -23489,7 +23579,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-tmv-cinemas-garden-city",
@@ -23709,7 +23807,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "Location from general knowledge (Cosmos at Riadh El Feth); verify. [wave 2]"
+   "notes": "Location from general knowledge (Cosmos at Riadh El Feth); verify. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "An elcinema.com page for a 'Cosmos Cinema' does not show which city it is in. No independent page found for the Riadh El Feth hall.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-rue-didouche-mourad",
@@ -24223,14 +24329,20 @@
      "title": "Aqua Fortland (Tripadvisor) (search result)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/aquafortland-ferme-apres-la-noyade-dun-bambin-de-7-ans/",
+     "title": "Aquafortland fermé après la noyade d'un bambin de 7 ans (Algérie360, 2009)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -24260,9 +24372,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "possibly_closed",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "operating status (temporarily closed per Wanderlog)",
      "season dates",
@@ -24270,7 +24382,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Algérie360 (31 Aug 2009) places the private 'Aqua Ford Land' pool complex in Bordj El Kiffan and says the authorities closed it after a child drowned; later Tripadvisor/Wanderlog listings suggest it reopened, but no recent source read. Expedia files it under Dar El Beïda.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-laser-strike-dz",
@@ -24513,7 +24633,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "booking",
      "prices",
@@ -24522,7 +24642,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "Coordinates from Purday catalogue row. [wave 2]"
+   "notes": "Coordinates from Purday catalogue row. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "An Algérie360 article on the Baïnem forest lists horse rides, kiosks and play areas but no paintball; nothing else independent found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-invent-escape-games",
@@ -24638,7 +24766,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for INVENT escape games in Algiers.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-grande-roue-dalger",
@@ -24878,7 +25014,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
@@ -24886,7 +25022,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found; rcdb lists a different park (Dino Parc) in Bordj El Kiffan.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-dream-park-mohammadia",
@@ -24895,7 +25039,7 @@
    "city": "algiers",
    "wilaya": "Algiers",
    "neighbourhood": "Mohammadia",
-   "address": null,
+   "address": "P5P6+84F, Mohammadia",
    "location": {
     "lat": 36.735,
     "lng": 3.145,
@@ -24961,21 +25105,27 @@
      "title": "Dream Park: A Mohammadia Escape (Evendo) (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://aroundus.com/p/172797899-dream-park",
+     "title": "Dream Park (AroundUs)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
-     "status": "inference",
+     "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "Pin placed at neighbourhood level from the listed address/area; not surveyed"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -24988,11 +25138,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "address",
@@ -25001,7 +25157,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "AroundUs lists Dream Park, a theme park in Mohammadia operated by SAFEX, at plus code P5P6+84F with coordinates 36.73531, 3.16027 and rides (pirate ship, Ferris wheel, bumper cars); independent of the Evendo source. Hours on that page not recorded (directory-templated).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-haras-ain-taya",
@@ -25468,7 +25632,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "operating status",
      "courses",
@@ -25477,7 +25641,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found only the Petit Futé diving pages (the record's own source) and PADI/SSI listings that do not name it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-foret-de-bainem",
@@ -25837,7 +26009,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "seasonal",
     "needs_verification": [
      "facilities",
      "supervised season",
@@ -25845,7 +26017,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. Algérie Nomades (2025) and Algérie360 (2014) describe Alger Plage in Bordj El Bahri, but neither names a 'La Frégate' beach.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-la-cigogne-alger-plage",
@@ -25921,21 +26101,27 @@
      "title": "THE BEST Algiers Province Beaches (Tripadvisor)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://beachsearcher.fr/fr/beach/12201091/la-cigogne-beach",
+     "title": "La Cigogne beach, Bordj El Bahri (Beachsearcher)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
-     "status": "inference",
+     "status": "secondary",
      "source_ids": [
-      "s1"
-     ],
-     "note": "Pin placed at neighbourhood level from the listed address/area; not surveyed"
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -25951,16 +26137,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "facilities",
      "opening hours",
      "exact coordinates"
     ]
    },
-   "notes": "Tripadvisor spells it \"Lacigone Beach\"; catalogue restaurant row f1d4d7bf-ff7c-445f-bac6-dad7aabc9770. [wave 2]"
+   "notes": "Tripadvisor spells it \"Lacigone Beach\"; catalogue restaurant row f1d4d7bf-ff7c-445f-bac6-dad7aabc9770. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Beachsearcher (independent of Tripadvisor) lists La Cigogne beach in Bordj El Bahri, about 1.2 km from the centre: a small beach of about 80 m with fine gravel and no facilities. Coordinates come from the page's Google Maps link.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-port-de-sidi-fredj",
@@ -26519,7 +26713,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "prices",
@@ -26527,7 +26721,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Météo Consult lists 'Decapalm' as a dive spot, but that names a site, not the diving centre. No independent page for the centre itself.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-club-de-plongee-kalypso",
@@ -26618,14 +26820,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "prices",
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found only Petit Futé (the record's source) and Kalypso/Calypso dive centres in other countries.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-club-de-voile-de-sidi-fredj",
@@ -26726,14 +26936,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "courses and prices",
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found the Sidi Fredj marina (PredictWind) and Petit Futé, but no independent page for a sailing club there.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-icosium-jeux-de-societe",
@@ -26824,14 +27042,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches show 'Icosium' (2016) is the name of a board game; no page shows a board-game venue of this name in Algiers. The Petit Futé entry may be a publisher or association rather than a place people visit. Check before showing it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-tennis-club-de-ben-aknoun",
@@ -26897,13 +27123,20 @@
      "title": "Loisirs et sports individuels à Alger - Petit Futé",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.coretennis.net/majic/pageServer/0t0100000d/en/tid/80812/Tournament-Info.html",
+     "title": "J4 Algiers – ITF Junior Ben Aknoun 2020, tournament info (ITF/Coretennis)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -26918,16 +27151,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "public access",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "ITF junior tournament page (March 2020) gives the venue as Tennis Club Les Palmiers, Avenue Abdelkader, Ben Aknoun (clay courts) — same avenue as the Petit Futé address, so treated as the same club; the club's other name 'Les Palmiers' should be checked locally. Status after 2020 not confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-the-table-of-8",
@@ -27016,14 +27257,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "what it offers",
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches for 'The Table of 8' Zéralda returned only furniture results; the Tripadvisor country-list entry is not confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-aire-de-detente-et-de-jeux-el",
@@ -27117,13 +27366,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page names this play area in El Marsa.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-l-escape-escape-game",
@@ -27339,14 +27596,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR/AR searches return only Strike Bowling venues abroad; nothing independent for Algiers.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-rolling-bowl-bab-ezzouar",
@@ -27679,13 +27944,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for a riding farm in Ouled Fayet (FR searches).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-centre-equestre-du-caroubier-opla",
@@ -27774,14 +28047,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found the Caroubier racecourse (Hussein Dey) but no independent page for the OPLA riding centre.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-institut-francais-d-algerie-alger",
@@ -28171,13 +28452,28 @@
      "title": "Sources thermales en Algérie : bien-être, eaux à 98°C et soins dès 200 DA - Algérie360",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/le-centre-de-thalassotherapie-de-sidi-fredj-sera-bientot-renove/",
+     "title": "Le centre de thalassothérapie de Sidi Fredj sera bientôt rénové (Algérie360)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.expedia.co.in/Algiers-Hotels-Hotel-Bien-Etre-By-THALASSO-SIDI-FREDJ.h134199696.Hotel-Information",
+     "title": "Hôtel bien être by THALASSO SIDI FREDJ (Expedia)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -28192,9 +28488,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "prices",
@@ -28202,7 +28498,15 @@
      "booking"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Algérie360 (and Echorouk) headline says the Sidi Fredj thalassotherapy centre will soon be renovated (date not read); Expedia lists a 'Hôtel bien être by Thalasso Sidi Fredj'. Exists; current opening status after renovation unconfirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-salle-ibn-khaldoun",
@@ -28497,13 +28801,20 @@
      "title": "Ezzou' Art Galerie - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/dix-peintres-exposent-a-la-galerie-ezzouaart-une-exuberance-de-couleurs/",
+     "title": "Dix peintres exposent à la galerie Ezzou'Art (Algérie360)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -28518,8 +28829,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "address",
@@ -28527,7 +28838,15 @@
      "current exhibition"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Algérie360 (independent of the Facebook page) reports group and solo exhibitions at the Ezzou'Art gallery in Algiers; Radio Algérie also covers a show by Fayçal Barkat there. Its neighbourhood is not stated in the snippets, so it is left empty.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-galerie-dar",
@@ -28619,14 +28938,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "current exhibition"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for a 'Galerie Dar' in Algiers; the generic name brings up unrelated results.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-hang-art-garden-city",
@@ -28695,13 +29022,20 @@
      "title": "HANG'ART (@hangart_gardencitydz) - Instagram",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.ennaharonline.com/fr/exposition-arts-plastiques-et-textile-a-la-galerie-hang-art-dalger/",
+     "title": "Exposition arts plastiques et textile à la galerie Hang'Art d'Alger (Ennahar)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -28716,8 +29050,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "address",
@@ -28725,7 +29059,15 @@
      "current exhibition"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Ennahar (independent of the Instagram account) reports an exhibition at the Hang'Art gallery in Algiers. The Garden City (Chéraga) location comes from the record and was not re-checked in this source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-jenina-art-gallery",
@@ -28817,14 +29159,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "current exhibition"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR searches on Algiers galleries found no independent page naming Jénina Art Gallery.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-gallery-el-djazair",
@@ -28916,14 +29266,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "current exhibition"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found only unrelated 'El Djazaïr' exhibitions; no independent page for a gallery of this name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-galerie-d-arts-aicha-haddad",
@@ -28991,13 +29349,20 @@
      "title": "Arts et Culture Alger - exposition 'Arc En Toiles' à la Galerie d'arts Aicha Haddad (84, rue Didouche Mourad)",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/galerie-dart-aicha-haddad-les-oeuvres-de-bachir-toudji-exposees-aux-algerois/",
+     "title": "Galerie d'art Aïcha-Haddad : les œuvres de Bachir Toudji exposées aux Algérois (Algérie360)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -29012,8 +29377,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -29021,7 +29386,15 @@
      "current programme"
     ]
    },
-   "notes": "Source is a 2017 exhibition post by the Arts et Culture Alger page. [wave 3]"
+   "notes": "Source is a 2017 exhibition post by the Arts et Culture Alger page. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Algérie360 (independent of the Facebook page) reports exhibitions held at the Galerie d'art Aïcha-Haddad in Algiers, and several other Algérie360 articles cover shows there. Opening hours not found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-garden-city-mall",
@@ -29199,14 +29572,20 @@
      "title": "Centre commercial Ardis - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Ardis_(retailer)",
+     "title": "Ardis (retailer) (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     },
     "location": {
@@ -29221,15 +29600,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Wikipedia: the first Ardis hypermarket opened in 2012 in Mohammadia, Algiers, matching the record's area; the article does not name Medina Center or Les Pins Maritimes. Mainly a hypermarket with a retail centre around it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-sidi-yahia-shopping-center",
@@ -29318,13 +29705,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found articles on the Sidi Yahia street/district in Hydra as a shopping area (Algérie360) and hotels, but nothing independent naming a 'Sidi Yahia Shopping Center' building.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-virtual-game-alger",
@@ -29415,14 +29810,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices",
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "An Algérie360 article on VR gaming was found, but its snippet does not name Virtual Game Alger; nothing else independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-l-echappee-belle-location-bateaux-et-jet",
@@ -29516,7 +29919,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "base",
@@ -29524,7 +29927,15 @@
      "season"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches on boat and jet-ski hire in Algiers (FR/EN) found no page for L'Échappée Belle other than its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-la-madrague-nautique",
@@ -29618,14 +30029,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "activities",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for La Madrague Nautique beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-club-a-n-a-activite-nautique-alger",
@@ -29718,7 +30137,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "base",
@@ -29726,7 +30145,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for Club A.N.A / Activité Nautique Alger beyond its Instagram account.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-palm-beach-sky-jet-ski",
@@ -29819,14 +30246,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "prices",
      "season"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for Palm Beach Sky jet-ski hire beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-telepherique-de-notre-dame-d-afrique",
@@ -30097,13 +30532,28 @@
      "title": "Téléphérique : mise en service lundi de la ligne Oued Koriche-Bouzaréah - Algérie360",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://fr.allafrica.com/stories/202505140368.html",
+     "title": "Alger – Remise en service de la télécabine de Oued Koriche après des travaux de maintenance (AllAfrica, May 2025)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.poma.net/en/work/bab-el-oued-urban-gondola-lift/",
+     "title": "Bab el Oued urban gondola lift (POMA)",
+     "type": "official_site",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -30115,11 +30565,18 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ],
+     "note": "headline"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -30127,7 +30584,15 @@
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "AllAfrica headline (May 2025) reports the Oued Koriche gondola back in service after maintenance; the builder POMA lists the Bab el Oued urban gondola (page not opened). Separate line from the Bab El Oued–Zghara cable car.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-telepherique-bab-el-oued-zghara",
@@ -30196,13 +30661,28 @@
      "title": "Alger : le téléphérique Bab El Oued-Zghara mis en service - TSA",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://algerie-eco.com/2025/11/07/alger-reouverture-samedi-du-telepherique-bab-el-oued-zghara/",
+     "title": "Alger : réouverture samedi du téléphérique Bab El Oued-Zghara (Algérie Eco, 7 Nov 2025)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.horizons.dz/2025/11/horizons-dz-societe-remise-en-service-du-telepherique-bab-el-oued-zghara/",
+     "title": "Remise en service du téléphérique Bab El Oued–Zghara (Horizons, Nov 2025)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -30214,11 +30694,19 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a",
+      "w7b"
+     ],
+     "note": "headlines"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -30226,7 +30714,15 @@
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Algérie Eco and Horizons headlines (Nov 2025) report the Bab El Oued–Zghara cable car put back into service after a stoppage of several months.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-stade-du-5-juillet-1962",
@@ -30902,14 +31398,28 @@
      "title": "Algiers Golf Club scorecard and layout - GolfPass",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.golfingrecord.com/golf-scorecard/5676dce9-9c71-4627-90e5-7c1d91b8451d",
+     "title": "Algiers Golf Club — Algiers Scorecard (Golfing Record)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.allsquaregolf.com/golf-courses/algeria",
+     "title": "Golf courses in Algeria (AllSquare)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -30924,8 +31434,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -30934,7 +31444,15 @@
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Golfing Record has scorecards for Algiers Golf Club and AllSquare lists golf courses in Algeria (titles seen in search); independent of Hole19/GolfPass. Hole19 files the course under Dély Ibrahim.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-spa-maison-al-fatiha-hydra",
@@ -31026,13 +31544,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention of SPA Maison Al Fatiha in Hydra found; results were unrelated spas abroad.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-hammam-spa-mezghena",
@@ -31132,13 +31658,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR search found nothing on Hammam & Spa Mezghena beyond its own Facebook/Instagram pages; area in Algiers still unknown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-hammam-lalla-meriem-draria",
@@ -31229,14 +31763,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "men/women schedule"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR search found no independent mention of Hammam Lalla Meriem in Draria (only unrelated riads and hammams abroad).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-kid-s-park-alger",
@@ -31339,14 +31881,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for Kid's Park Alger beyond its own social accounts.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-cinema-l-algeria",
@@ -31355,7 +31905,7 @@
    "city": "algiers",
    "wilaya": "Algiers",
    "neighbourhood": "Sidi M'Hamed",
-   "address": null,
+   "address": "52, rue Didouche Mourad",
    "location": {
     "lat": 36.7538,
     "lng": 3.0588,
@@ -31416,13 +31966,20 @@
      "title": "Cinéma Algeria - Movie theater - Sidi M'hamed (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/laissees-pendant-longtemps-a-la-gestion-du-prive-lapc-dalger-centre-recupere-ses-salles-de-cinema/",
+     "title": "L'APC d'Alger-Centre récupère ses salles de cinéma (Algérie360, Nov 2016, updated 2018)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -31434,11 +31991,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location",
@@ -31446,7 +32009,15 @@
      "programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Algérie360 lists the Algeria (ex-Versailles), 52 Didouche-Mourad, among the municipal halls in use. The article dates from 2016/2018, so current programming is still to be checked.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-salle-el-mougar",
@@ -31518,13 +32089,20 @@
      "title": "قاعة الموقار - Movie theater - Alger Centre (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.ennaharonline.com/عرض-مسرحية-أورفيوس-بقاعة-الموقار/",
+     "title": "عرض مسرحية أورفيوس بقاعة الموقار (Ennahar)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -31539,15 +32117,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
      "programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Ennahar reports a play staged at Salle El Mougar (قاعة الموقار), showing it is used as a performance hall as well as a cinema. Search result title only; date not read.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-cinema-7d-ardis",
@@ -31648,7 +32234,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found the Ardis retailer and general cinema news, but no page naming a 7D cinema at Ardis Mohammadia.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-minou-parc",
@@ -31746,7 +32340,15 @@
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the OSM/Mapcarta pin found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-al-qods-shopping-mall",
@@ -31757,9 +32359,10 @@
    "neighbourhood": "Chéraga",
    "address": null,
    "location": {
-    "lat": 36.7538,
-    "lng": 3.0588,
-    "precision": "city_centre"
+    "lat": 36.759472,
+    "lng": 2.963972,
+    "precision": "exact",
+    "source_id": "w7a"
    },
    "primary_category": "shopping_mall",
    "secondary_categories": [],
@@ -31812,18 +32415,27 @@
      "title": "Al Qods Shopping Mall - Shopping center - Chéraga (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Al_Qods_Shopping_Mall",
+     "title": "Al Qods Shopping Mall (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
-     "status": "inference",
-     "note": "city centre placeholder; exact position not found"
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
@@ -31833,15 +32445,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Wikipedia: Centre Commercial Al Qods, opened 15 Feb 2008, 18 floors, about 430 shops, 1,000 parking spaces, owner Sidar; coordinates from the article.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-centre-commercial-zemzem",
@@ -31929,13 +32549,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention of a ZemZem shopping centre in Bir Mourad Raïs found in FR searches; a Hotels.com Algiers shopping list did not include it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-piscine-aquapark-ardis",
@@ -32031,7 +32659,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "season",
@@ -32039,7 +32667,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing independent of the OSM/Mapcarta pin found; Algérie360 pieces on Ardis cover the hypermarket and its beach, not a pool.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-piscine-olympique-de-beni-messous",
@@ -32133,14 +32769,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "public sessions",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR/AR searches found no press or directory mention independent of the OSM/Mapcarta pin.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-piscine-de-kouba",
@@ -32210,13 +32854,20 @@
      "title": "Piscine de Kouba - Sports venue - Kouba (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/piscine-de-kouba-on-y-fait-trempette-de-7-a-77-ans",
+     "title": "Piscine de Kouba : on y fait trempette de 7 à 77 ans (Echorouk)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -32231,16 +32882,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "public sessions",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk article titled 'Piscine de Kouba : on y fait trempette de 7 à 77 ans' shows a public pool in Kouba used by all ages; article date not read, current status unconfirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-centre-culturel-aissa-messaoudi",
@@ -32308,13 +32967,20 @@
      "title": "Centre Culturel Aissa Messaoudi - Arts center - Hussein Dey (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.expedia.com.tw/Centre-Culturel-Aissa-Messaoudi-Hussein-Dey.d1001622077226438656.Place-To-Visit",
+     "title": "Centre Culturel Aissa Messaoudi, Hussein Dey (Expedia)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -32329,15 +32995,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Expedia has a place page for Centre Culturel Aissa Messaoudi in Hussein Dey (title seen in search; a POI listing, weak but separate from OSM/Mapcarta). No programme found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-centre-culturel-ibn-badis-douera",
@@ -32428,13 +33102,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR search found nothing on a Centre Culturel Ibn Badis in Douéra beyond the OSM pin.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-bibliotheque-nationale-site-frantz-fanon",
@@ -32527,14 +33209,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "hours",
      "access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Wikipedia's National Library article says the library moved in 1958 to premises on Boulevard Frantz-Fanon (Tagarins) before the 1994 El Hamma building, but says nothing about current use of that site; no independent source shows it open to the public today. Not the same place as dz-algiers-bibliothe",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-theatre-en-plein-air-du-casif-sidi",
@@ -32604,13 +33294,28 @@
      "title": "Théâtre en plein air (CASIF) - Theater building - Staouéli (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://news.radioalgerie.dz/ar/node/68680",
+     "title": "مسرح الكازيف بسيدي فرج يحتضن تظاهرة الصيف الموسيقي من 7 إلى 14 أوت (Radio Algérie)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.algerie360.com/concert-de-majda-el-roumi-au-casif-sidi-feredj-la-diva-egale-a-elle-meme/",
+     "title": "Concert de Majda El Roumi au Casif Sidi Fredj (Algérie360)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -32625,15 +33330,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact location",
      "event calendar"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Radio Algérie headline: the CASIF theatre at Sidi Fredj hosts the 'Été en musique' event (7–14 Aug); Algérie360 reports a Majda El Roumi concert there; 'Layali El Casif' summer nights also reported (2023). Summer concert venue.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-foret-de-ben-aknoun",
@@ -32706,13 +33419,20 @@
      "title": "Forêt de Ben Aknoun - Forest - Ben Aknoun (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Ben_Aknoun_Forest",
+     "title": "Ben Aknoun Forest (Wikipedia article)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -32727,8 +33447,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -32736,7 +33456,15 @@
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Dedicated Wikipedia article, independent of Mapcarta/OSM. Search result title; contents not re-read.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-bois-des-arcades",
@@ -32805,13 +33533,28 @@
      "title": "Bois des Arcades - Forest - El Madania (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/loref-delaisse-le-bois-des-arcades/",
+     "title": "L'OREF délaisse le Bois-des-Arcades (Algérie360)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.tsa-algerie.com/alger-le-centre-des-arts-des-bois-des-arcades-a-lagonie",
+     "title": "Alger : le centre des arts des Bois des Arcades à l'agonie (TSA)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -32826,8 +33569,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -32835,7 +33578,15 @@
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Two news items (Algérie360, TSA) on the Bois des Arcades at Riadh El Feth, both about neglect by the managing office (OREF). Seen as search result titles; upkeep is uncertain.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-parc-doudou-mokhtar",
@@ -32933,7 +33684,15 @@
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found no page naming Parc Doudou Mokhtar other than the OSM/Mapcarta entry.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-instituto-cervantes-de-argel",
@@ -33062,7 +33821,7 @@
    "city": "algiers",
    "wilaya": "Algiers",
    "neighbourhood": "Alger Centre",
-   "address": null,
+   "address": "Top of Avenue Mustapha-El-Ouali (ex-Claude-Debussy)",
    "location": {
     "lat": 36.7538,
     "lng": 3.0588,
@@ -33123,13 +33882,20 @@
      "title": "Cinema Debussy - Movie theater - Alger Centre (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/laissees-pendant-longtemps-a-la-gestion-du-prive-lapc-dalger-centre-recupere-ses-salles-de-cinema/",
+     "title": "L'APC d'Alger-Centre récupère ses salles de cinéma (Algérie360, Nov 2016, updated 2018)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -33141,11 +33907,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "exact location",
@@ -33153,7 +33925,15 @@
      "programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Algérie360 names the hall El-Khayam (ex-Debussy) at the top of Avenue Mustapha-El-Ouali, hosting cultural events from 2015. Its current official name appears to be El Khayam; the record name is kept. Status dates from 2016/2018.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-salle-el-afrique",
@@ -33165,7 +33945,7 @@
    "city": "algiers",
    "wilaya": "Algiers",
    "neighbourhood": "Sidi M'Hamed",
-   "address": null,
+   "address": "Rue Khelifa-Boukhalfa",
    "location": {
     "lat": 36.7538,
     "lng": 3.0588,
@@ -33227,13 +34007,28 @@
      "title": "Cinema l'Afrique - Movie theater - Sidi M'hamed (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/cinema-salle-afrique-rouvre-portes/",
+     "title": "Cinéma : la salle Afrique rouvre ses portes (Algérie360, 18 March 2018)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.algerie360.com/laissees-pendant-longtemps-a-la-gestion-du-prive-lapc-dalger-centre-recupere-ses-salles-de-cinema/",
+     "title": "L'APC d'Alger-Centre récupère ses salles de cinéma (Algérie360)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -33245,11 +34040,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -33257,7 +34058,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Algérie360: the 1,400-seat Salle Afrique in Sidi M'hamed reopened in March 2018 after years of closure. The earlier article gives its street as rue Khelifa-Boukhalfa (ex-Empire). A later Algérie360 title calls it a symbol of poor management, so current programming is uncertain.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-teri-jump",
@@ -33508,9 +34317,10 @@
    "neighbourhood": "Chéraga / Beni Messous (Olympic complex)",
    "address": null,
    "location": {
-    "lat": 36.7538,
-    "lng": 3.0588,
-    "precision": "city_centre"
+    "lat": 36.7587,
+    "lng": 2.9775,
+    "precision": "exact",
+    "source_id": "w7a"
    },
    "primary_category": "other",
    "secondary_categories": [
@@ -33568,36 +34378,59 @@
      "title": "La Coupole d'Alger Arena - Sports venue - Beni Messous (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.wikiwand.com/en/La_Coupole_d'Alger_Arena",
+     "title": "La Coupole d'Alger Arena (Wikipedia via Wikiwand)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
-     "status": "inference",
-     "note": "city centre placeholder; exact position not found"
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     },
     "category": {
      "status": "secondary",
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "event calendar"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Wikipedia: 5,500-seat indoor arena of the Mohamed-Boudiaf Olympic complex, route du 5-Juillet, Dély Ibrahim, opened 1975; hosts indoor sports, concerts and gatherings. Neighbourhood corrected from Chéraga/Beni Messous to Dély Ibrahim per Wikipedia; coordinates from the article.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-jardin-public-de-oued-smar",
@@ -33690,14 +34523,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities",
      "opening hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the OSM/Mapcarta object found for a public garden in Oued Smar. The Écoparc d'Oued Smar (separate record) is a different site.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-jardin-de-beyrouth",
@@ -33767,13 +34608,28 @@
      "title": "Jardin de Beyrouth (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tsa-algerie.com/jardins-publics-ils-ont-ete-rehabilites-oui-mais/",
+     "title": "Jardins publics : ils ont été réhabilités, oui mais… (TSA, 26 July 2018)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://wikiwand.com/fr/articles/Parc_Beyrouth",
+     "title": "Parc Beyrouth (French Wikipedia via Wikiwand)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -33785,11 +34641,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -33797,7 +34659,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "TSA (2018): Parc Beyrouth (ex-Mont-Riant) on the Telemly is open, with well-kept flowerbeds and groves. It also has a French Wikipedia article (title seen in search).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-jardin-de-la-liberte",
@@ -33897,7 +34767,16 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "duplicate_of": "dz-algiers-parc-de-la-liberte",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-algiers-parc-de-la-liberte",
+     "note": "Its own Mapcarta page (OSM way 28962727) names it Parc de la Liberté, historically Parc de Galland, in Sidi M'Hamed: the same park as dz-algiers-parc-de-la-liberte.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-jardin-du-8-fevrier",
@@ -33997,7 +34876,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Nothing found beyond the OSM/Mapcarta entry.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-jardin-de-prague",
@@ -34067,6 +34954,13 @@
      "title": "Jardin de Prague (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.visa-algerie.com/huit-bonnes-raisons-de-visiter-les-jardins-et-forets-dalger-2",
+     "title": "Huit bonnes raisons de visiter les jardins et forêts d'Alger (visa-algerie.com)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
@@ -34097,7 +34991,16 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "duplicate_of": "dz-algiers-jardin-marengo",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-algiers-jardin-marengo",
+     "note": "visa-algerie names the 'Jardin de Prague (ex-Marengo)', so this is the same garden as dz-algiers-jardin-marengo.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-jardin-tifariti",
@@ -34167,13 +35070,20 @@
      "title": "Jardin Tifariti (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tsa-algerie.com/jardins-publics-ils-ont-ete-rehabilites-oui-mais/",
+     "title": "Jardins publics : ils ont été réhabilités, oui mais… (TSA, 26 July 2018)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -34185,11 +35095,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -34197,7 +35113,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "TSA (2018) describes Jardin Tifariti in El Biar as recently rehabilitated and open, with broken swings and poor upkeep. Neighbourhood changed from Alger Centre to El Biar per TSA; the coordinates are still a city-centre placeholder.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-jardin-soustara",
@@ -34297,7 +35221,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only articles about the Soustara neighbourhood; none names a garden.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-jardin-sofia",
@@ -34367,13 +35299,20 @@
      "title": "Jardin Sofia (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://tw.trip.com/travel-guide/attraction/algiers/sofia-park-137250327/",
+     "title": "Sofia Park, Algiers (Trip.com attraction page)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -34388,8 +35327,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -34397,7 +35336,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com has an attraction page for Sofia Park in Algiers, independent of Mapcarta/OSM. Search result URL and title only.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-medina-parc-women-only-water-park-sidi",
@@ -114616,13 +115563,20 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Djama%C3%A2_Sidi_Ramdane",
+     "title": "Djamaâ Sidi Ramdane (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a"
      ]
     },
     "category": {
@@ -114640,16 +115594,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "opening hours",
      "visitor access",
      "entry price"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Wikipedia: active mosque and mausoleum in the upper Casbah, predating the Ottoman period (11th century), national heritage since 1904 and part of the UNESCO Casbah; its coordinates (36.78644, 3.05857) agree with the record's area.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-safir-mosque",
@@ -114663,9 +115625,10 @@
    "neighbourhood": "Casbah",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.7833816,
+    "lng": 3.0580312,
+    "precision": "exact",
+    "source_id": "w7a"
    },
    "primary_category": "religious_site",
    "secondary_categories": [],
@@ -114726,13 +115689,28 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Safir_Mosque",
+     "title": "Safir Mosque (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.aps.dz/fr/culture/patrimoine/mgm2ynlh-reouverture-de-la-mosquee-historique-djamaa-safir-dans-la-casbah-d-alger-apres-sa-restauration",
+     "title": "Réouverture de la mosquée historique « Djamâa Safir » dans la Casbah d'Alger après sa restauration (APS)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "wlist"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -114743,13 +115721,23 @@
      "note": "Category from the nature of the listed property"
     },
     "location": {
-     "status": "unknown"
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "w7b"
+     ],
+     "note": "headline only"
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "opening hours",
      "visitor access",
@@ -114757,7 +115745,15 @@
      "coordinates"
     ]
    },
-   "notes": "Coordinates on the list page (36°43′56″N) fall well south of the Casbah, so they were not used. [wave 3]"
+   "notes": "Coordinates on the list page (36°43′56″N) fall well south of the Casbah, so they were not used. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Wikipedia: mosque in the Casbah completed 1534 (941 AH), coordinates from the article (inside the Casbah, resolving the earlier list-page coordinate problem). APS headline reports its reopening after restoration (article date not read).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-sidi-mohamed-cherif-mosque",
@@ -114835,13 +115831,20 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tsa-algerie.com/casbah-dalger-effondrement-partiel-dune-mosquee-datant-du-16e-siecle/",
+     "title": "Casbah d'Alger : effondrement partiel d'une mosquée datant du 16e siècle (TSA, 23 Dec 2025)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a"
      ]
     },
     "category": {
@@ -114856,19 +115859,33 @@
      "source_ids": [
       "wlist"
      ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "possibly_closed",
     "needs_verification": [
      "opening hours",
      "visitor access",
      "entry price"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "TSA (23 Dec 2025): the Sidi M'hamed Cherif mosque in the upper Casbah, built 1541–1543, partly collapsed (minaret) on 22 Dec 2025 while restoration was about 35% done; site secured, minaret to be rebuilt. Exists, but likely not open to visitors during works.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-jardin-marengo",
@@ -114950,13 +115967,20 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.visa-algerie.com/huit-bonnes-raisons-de-visiter-les-jardins-et-forets-dalger-2",
+     "title": "Huit bonnes raisons de visiter les jardins et forêts d'Alger (visa-algerie.com, 2019, updated 2023)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a"
      ]
     },
     "category": {
@@ -114971,8 +115995,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -114981,7 +116005,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entries 16-012 and 16-029. Matched to catalogue row 'Prague Garden'. [wave 3]"
+   "notes": "Ministry entries 16-012 and 16-029. Matched to catalogue row 'Prague Garden'. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "visa-algerie describes the Jardin de Prague (ex-Marengo), laid out around 1839, and gives its location as Bab El Oued (it lies on the Casbah/Bab El Oued edge). Record dz-algiers-jardin-de-prague is the same garden. The Tomb of the Queen is not mentioned.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-dar-hassan-pacha",
@@ -115058,13 +116090,28 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Dar_Hassan_Pacha",
+     "title": "Dar Hassan Pacha (Wikipedia article)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.gpsmycity.com/attractions/dar-hassan-pacha-(hassan-pacha-palace)-43825.html",
+     "title": "Dar Hassan Pacha (Hassan Pacha Palace), Algiers - GPSmyCity",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -115079,8 +116126,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -115089,7 +116136,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 16-014. [wave 3]"
+   "notes": "Ministry entry 16-014. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Dedicated Wikipedia article and a GPSmyCity attraction page for the Ottoman palace in Algiers, independent of the cultural-assets list. Seen as search result titles; details not re-read.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-dar-es-souf",
@@ -115166,6 +116221,13 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.izeria.com/en/places/p-o79ti9gt/Dar_El_Souf",
+     "title": "Dar El Souf (izeria place page, search result title only)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
@@ -115197,7 +116259,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 16-016. [wave 3]"
+   "notes": "Ministry entry 16-016. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only aggregator titles for 'Dar El Souf' (izeria, a Skyscanner 'hotels near' page); neither shows what the building is or whether it can be visited. Not counted as independent confirmation.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-bois-de-boulogne",
@@ -115211,9 +116281,10 @@
    "neighbourhood": "Birmandreis",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.75083,
+    "lng": 3.045,
+    "precision": "approximate",
+    "source_id": "w7a"
    },
    "primary_category": "nature_park",
    "secondary_categories": [],
@@ -115275,13 +116346,20 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/El-Mouradia_Forest",
+     "title": "El-Mouradia Forest (Wikipedia article)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a"
      ]
     },
     "category": {
@@ -115292,12 +116370,21 @@
      "note": "Category from the nature of the listed property"
     },
     "location": {
-     "status": "unknown"
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -115306,7 +116393,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 16-030. [wave 3]"
+   "notes": "Ministry entry 16-030. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "The Wikipedia article on El-Mouradia Forest (renamed Atlas Forest after 1962) says it was formerly Boulogne Forest and lies in El Mouradia municipality. Neighbourhood changed from Birmandreis to El Mouradia. Point coordinates from the article, marked approximate because a forest covers an area. Publ",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-fort-l-empereur",
@@ -115414,7 +116509,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entries 16-032 and 16-033. [wave 3]"
+   "notes": "Ministry entries 16-032 and 16-033. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "French and Arabic searches found no independent page about the fort; the El Biar Wikipedia article does not mention it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-sidi-fredj-roman-ruins",
@@ -115527,7 +116630,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entries 16-035 and 16-058. [wave 3]"
+   "notes": "Ministry entries 16-035 and 16-058. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "The Sidi Fredj article on Wikiwand does not mention Roman ruins or forest; no other source found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-bordj-polignac",
@@ -115635,7 +116746,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entries 16-037 and 16-038. [wave 3]"
+   "notes": "Ministry entries 16-037 and 16-038. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the cultural-assets list; the Bouzaréah Wikipedia article does not mention it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-sidi-madjouba",
@@ -115743,7 +116862,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entries 16-039 and 16-040. [wave 3]"
+   "notes": "Ministry entries 16-039 and 16-040. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page on the Sidi Madjouba mosque, marabouts and cemetery in Bouzaréah found (FR search); only the Ministry list entry already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-villa-abdelatif",
@@ -115820,13 +116947,28 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Villa_Abd-el-Tif",
+     "title": "Villa Abd-el-Tif (Wikipedia article)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.algerie360.com/initiee-par-lagence-algerienne-pour-le-rayonnement-culturel-residence-de-creation-dart-plastique-lafrique-au-coeur-a-dar-abdellatif/",
+     "title": "Résidence de création d'art plastique 'L'Afrique au cœur' à Dar Abdellatif (Algérie360)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -115841,8 +116983,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -115851,7 +116993,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 16-047. [wave 3]"
+   "notes": "Ministry entry 16-047. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Dedicated Wikipedia article plus an Algérie360 news item on an AARC art residency held at Dar Abdellatif, showing the villa is in cultural use. From search result titles.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-villa-mahieddine",
@@ -115959,7 +117109,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entries 16-048 and 16-050. [wave 3]"
+   "notes": "Ministry entries 16-048 and 16-050. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Search for 'Villa Mahieddine' Alger returned only the cultural-assets list already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-parc-de-la-liberte",
@@ -115971,11 +117129,12 @@
    "city": "algiers",
    "wilaya": "Algiers",
    "neighbourhood": "Sidi M'Hamed",
-   "address": null,
+   "address": "Between Boulevard Krim Belkacem and rue Didouche Mourad",
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.76229,
+    "lng": 3.04614,
+    "precision": "exact",
+    "source_id": "w7c"
    },
    "primary_category": "garden",
    "secondary_categories": [],
@@ -116039,13 +117198,36 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tsa-algerie.com/jardins-publics-ils-ont-ete-rehabilites-oui-mais/",
+     "title": "Jardins publics : ils ont été réhabilités, oui mais… (TSA, 26 July 2018)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.visa-algerie.com/huit-bonnes-raisons-de-visiter-les-jardins-et-forets-dalger-2",
+     "title": "Huit bonnes raisons de visiter les jardins et forêts d'Alger (visa-algerie.com, 2019, updated 2023)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7c",
+     "url": "https://mapcarta.com/32700910",
+     "title": "Liberty Garden / Parc de la Liberté (Mapcarta, OSM way 28962727)",
+     "type": "map_data",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "wlist"
+      "w7a",
+      "w7b",
+      "w7c"
      ]
     },
     "category": {
@@ -116056,13 +117238,22 @@
      "note": "Category from the nature of the listed property"
     },
     "location": {
-     "status": "unknown"
+     "status": "secondary",
+     "source_ids": [
+      "w7c"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "opening hours",
      "visitor access",
@@ -116070,7 +117261,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 16-052. [wave 3]"
+   "notes": "Ministry entry 16-052. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "TSA (2018) places the ex-Galland park between Bd Krim Belkacem and rue Didouche Mourad, reopened to the public in March 2018 after rehabilitation; visa-algerie names it a Jardin mondial de la paix (2018). Coordinates from Mapcarta/OSM, which gives Sidi M'Hamed as the commune. Record dz-algiers-jardi",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-cap-caxine-lighthouse",
@@ -116084,9 +117283,10 @@
    "neighbourhood": "Hammamet (Cap Caxine)",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.81278,
+    "lng": 2.95417,
+    "precision": "exact",
+    "source_id": "w7a"
    },
    "primary_category": "viewpoint",
    "secondary_categories": [
@@ -116152,13 +117352,20 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Cap_Caxine",
+     "title": "Cap Caxine (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a"
      ]
     },
     "category": {
@@ -116169,12 +117376,15 @@
      "note": "Category from the nature of the listed property"
     },
     "location": {
-     "status": "unknown"
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -116183,7 +117393,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 16-055 (listed under Sidi M'Hamed on the page). [wave 3]"
+   "notes": "Ministry entry 16-055 (listed under Sidi M'Hamed on the page). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Wikipedia: lighthouse built 1868 at Cap Caxine, commune of Hammamet; coordinates 36°48′46″N 2°57′15″E from the infobox. Whether visitors can enter is not stated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-bordj-el-kiffan-fort",
@@ -116300,7 +117518,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 16-056 lists it under Bordj El Bahri. [wave 3]"
+   "notes": "Ministry entry 16-056 lists it under Bordj El Bahri. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only copies of the Bordj El Kiffan Wikipedia article (already cited) and theses of unknown content; nothing independent found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-el-oumma-mosque",
@@ -116411,7 +117637,15 @@
      "entry price"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR searches found nothing on an El Oumma mosque in Bologhine beyond the Ministry protected-list entry already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-amiraute-penon",
@@ -116489,13 +117723,28 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Pe%C3%B1%C3%B3n_of_Algiers",
+     "title": "Peñón of Algiers (Wikipedia article)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.budowle.pl/place/alger-amiraute-light/19169",
+     "title": "Alger Amirauté Light",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -116510,8 +117759,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -116520,7 +117769,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entries 16-021, 16-022 and 16-024. [wave 3]"
+   "notes": "Ministry entries 16-021, 16-022 and 16-024. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Dedicated Wikipedia article on the Peñón and a listing for the Amirauté lighthouse, independent of the cultural-assets list. Gates and fountain themselves not separately confirmed. From search result titles.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-beni-messous-megaliths",
@@ -116628,7 +117885,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 16-041. [wave 3]"
+   "notes": "Ministry entry 16-041. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only academic PDFs with no readable confirmation of the site's current state; the Béni Messous Wikipedia article does not mention the megaliths.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-sidi-fredj-ouest-beach",
@@ -116701,13 +117966,20 @@
      "title": "Alger : 69 plages ouvertes à la baignade (Algérie360, 2013)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/ولاية-الجزائر-تستعد-لفتح-26-شاطئا-أمام-ا",
+     "title": "ولاية الجزائر تستعد لفتح 26 شاطئا أمام المصطافين (Echorouk, 7 Aug 2020)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -116725,8 +117997,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -116734,7 +118006,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Opened as an authorised beach in 2013 (Algérie360); Purday catalogue has 'Plage Sidi Fredj'. [wave 3]"
+   "notes": "Opened as an authorised beach in 2013 (Algérie360); Purday catalogue has 'Plage Sidi Fredj'. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk (Aug 2020, independent of the record's source) names الشاطئ الغربي (the West beach, listed right after Sidi Fredj East) in the Zéralda administrative district, among the Algiers beaches opened for swimming that summer. Record dz-algiers-plage-plage-ouest-sidi-fredj is the same beach. Author",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-fontaine-beach",
@@ -116840,7 +118120,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Opened as an authorised beach in 2013 (Algérie360). [wave 3]"
+   "notes": "Opened as an authorised beach in 2013 (Algérie360). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. Only the record's own Algérie360 2013 article names Fontaine (Aïn Benian). A 'Plage La Fontaine' on Beachsearcher appears to be in another province.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-aouinet-hasni-2-beach",
@@ -116946,7 +118234,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Opened as an authorised beach in 2013 (Algérie360). [wave 3]"
+   "notes": "Opened as an authorised beach in 2013 (Algérie360). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. Only the record's own Algérie360 2013 article names Aouinet-Hasni 2 (Raïs Hamidou).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-sidi-el-hadj-beach",
@@ -117052,7 +118348,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Opened as an authorised beach in 2013 (Algérie360). [wave 3]"
+   "notes": "Opened as an authorised beach in 2013 (Algérie360). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. Only the record's own Algérie360 2013 article names Sidi El Hadj (El Marsa). Echorouk 2020 lists El Marsa's beaches only as West, Centre and East.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-kheloufi-beach",
@@ -117253,13 +118557,20 @@
      "title": "العاصمة.. هذه الشواطئ مسموحة للسباحة (Ennahar, 18 June 2022)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/ولاية-الجزائر-تستعد-لفتح-26-شاطئا-أمام-ا",
+     "title": "ولاية الجزائر تستعد لفتح 26 شاطئا أمام المصطافين (Echorouk, 7 Aug 2020)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -117277,8 +118588,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -117286,7 +118597,15 @@
      "facilities and access"
     ]
    },
-   "notes": "In Ennahar's 2022 list of Algiers beaches open for swimming. [wave 3]"
+   "notes": "In Ennahar's 2022 list of Algiers beaches open for swimming. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk (Aug 2020, independent of the record's source) names الشاطئ الأزرق (the Blue beach), in the Zéralda district, among the Algiers beaches opened for swimming that summer. Authorisation is yearly; check the current list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-sables-d-or-beach",
@@ -117588,13 +118907,20 @@
      "title": "العاصمة.. هذه الشواطئ مسموحة للسباحة (Ennahar, 18 June 2022)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/ولاية-الجزائر-تستعد-لفتح-26-شاطئا-أمام-ا",
+     "title": "ولاية الجزائر تستعد لفتح 26 شاطئا أمام المصطافين (Echorouk, 7 Aug 2020)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -117612,8 +118938,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -117621,7 +118947,15 @@
      "facilities and access"
     ]
    },
-   "notes": "In Ennahar's 2022 list of Algiers beaches open for swimming. [wave 3]"
+   "notes": "In Ennahar's 2022 list of Algiers beaches open for swimming. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk (Aug 2020, independent of the record's source) names شاطئ الجميلية (El Djamila beach) in the Chéraga administrative district, which includes Aïn Benian, among the Algiers beaches opened for swimming that summer. Authorisation is yearly; check the current list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-bateau-casse-beach-stamboul",
@@ -117936,13 +119270,20 @@
      "title": "Saison estivale : les plages de l'Est algérois sous-équipées (Algérie360, 2014)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/ولاية-الجزائر-تستعد-لفتح-26-شاطئا-أمام-ا",
+     "title": "ولاية الجزائر تستعد لفتح 26 شاطئا أمام المصطافين (Echorouk, 7 Aug 2020)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -117960,8 +119301,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -117969,7 +119310,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Described as authorised for swimming in 2014 (Algérie360). [wave 3]"
+   "notes": "Described as authorised for swimming in 2014 (Algérie360). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk (Aug 2020, independent of the record's source) names شاطئ عروس البحر 1 (Sirènes 1 beach) in Bordj El Kiffan among the Algiers beaches opened for swimming that summer. Authorisation is yearly; check the current list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-tamentfoust-beach",
@@ -118075,7 +119424,15 @@
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. Only the record's own Algérie360 2014 article names a Tamentfoust beach. Echorouk 2020 lists El Marsa West, Centre and East beaches, which may include it",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-surcouf-beach",
@@ -118295,7 +119652,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Bathing-water analyses reported in a 2022 ENSSMAL thesis. [wave 3]"
+   "notes": "Bathing-water analyses reported in a 2022 ENSSMAL thesis. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. No page other than the ENSSMAL thesis names Flot Bleu beach in Aïn Taya.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-deca-plage",
@@ -118482,13 +119847,20 @@
      "title": "Saison estivale : les plages de l'Est algérois sous-équipées (Algérie360, 2014)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/ولاية-الجزائر-تستعد-لفتح-26-شاطئا-أمام-ا",
+     "title": "ولاية الجزائر تستعد لفتح 26 شاطئا أمام المصطافين (Echorouk, 7 Aug 2020)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -118506,8 +119878,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -118515,7 +119887,15 @@
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk (Aug 2020, independent of the record's source) names شاطئ الرغاية البحري (Réghaïa beach) in the commune of Réghaïa among the Algiers beaches opened for swimming that summer. Authorisation is yearly; check the current list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-azur-plage",
@@ -118588,32 +119968,45 @@
      "title": "Plages d'Alger ouest (Algérie360, 2011)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://sandee.com/algeria/algiers/zeralda/azur-plage",
+     "title": "Azur Plage, Zeralda (Sandee)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
-     "status": "inference",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ],
-     "note": "approximate: commune-level coordinates, not the beach itself"
+     "note": "Decoded from plus code PRMR+M4H (Zeralda) = 8F84PRMR+M4H"
     },
     "category": {
      "status": "secondary",
      "source_ids": [
       "s1"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -118621,7 +120014,15 @@
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Sandee (independent of Algérie360) lists Azur Plage in Zéralda with plus code PRMR+M4H, which decodes to about 36.7342, 2.8404, on the Zéralda shore; neighbourhood corrected from Staouéli to Zéralda. Sandee's facility details are unverified and not recorded.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-palm-beach",
@@ -118841,7 +120242,16 @@
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "duplicate_of": "dz-algiers-plage-sidi-fredj-ouest-beach",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-algiers-plage-sidi-fredj-ouest-beach",
+     "note": "Same beach as Sidi Fredj Ouest beach (the West beach of Sidi Fredj, Staouéli); both records describe the one beach west of the Sidi Fredj peninsula.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-plage-dominique",
@@ -118947,7 +120357,15 @@
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. Only Beachsearcher (the record's own source) lists Plage Dominique.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-plage-de-l-ilot",
@@ -119053,7 +120471,15 @@
      "facilities and access"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. Only Beachsearcher (the record's own source) lists 'Plage de lilot'. Its distance table puts it about 19 mi from Bordj El Bahri, which fits west Algiers ",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-plage-mediterranee-la-madrague",
@@ -119126,13 +120552,20 @@
      "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/ولاية-الجزائر-تستعد-لفتح-26-شاطئا-أمام-ا",
+     "title": "ولاية الجزائر تستعد لفتح 26 شاطئا أمام المصطافين (Echorouk, 7 Aug 2020)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -119150,8 +120583,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -119159,7 +120592,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]"
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk (Aug 2020, independent of the record's source) names شاطئ البحر المتوسط (Méditerranée beach) in the Chéraga administrative district, which includes Aïn Benian, among the Algiers beaches opened for swimming that summer. Authorisation is yearly; check the current list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-el-djamila-artificial-beach",
@@ -119265,7 +120706,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]"
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. No independent page names a separate 'El Djamila artificial beach'. It may be the same beach as dz-algiers-plage-el-djamila-beach (the La Madrague beach ",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-plage-el-riadh-sidi-fredj",
@@ -119371,7 +120820,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]"
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. No page other than the ENSSMAL thesis names Plage El Riadh at Sidi Fredj.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-plage-moretti-sidi-fredj-est",
@@ -119444,13 +120901,20 @@
      "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/ولاية-الجزائر-تستعد-لفتح-26-شاطئا-أمام-ا",
+     "title": "ولاية الجزائر تستعد لفتح 26 شاطئا أمام المصطافين (Echorouk, 7 Aug 2020)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -119468,8 +120932,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -119477,7 +120941,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]"
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk (Aug 2020, independent of the record's source) names الشاطئ الشرقي لسيدي فرج (Sidi Fredj East beach), in the Zéralda administrative district, among the Algiers beaches opened for swimming that summer. Sandee also lists a Plage Moretti in Staouéli. Authorisation is yearly; check the current ",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-plage-crf-zeralda",
@@ -119550,13 +121022,20 @@
      "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://marine.meteoconsult.fr/meteo-marine/bulletin-detaille/plage-3236/previsions-meteo-crf-sidi-fredj-aujourdhui",
+     "title": "Météo plage CRF Sidi Fredj (Météo Consult Marine)",
+     "type": "other",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -119574,8 +121053,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -119583,7 +121062,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]"
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Météo Consult Marine (independent of the ENSSMAL thesis) has a beach forecast page for 'Plage CRF Sidi Fredj', so a beach of this name exists at the Sidi Fredj / Zéralda shore. It is a weather page only (search title), with no facilities or swimming status.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-plage-champ-de-tir-zeralda",
@@ -119656,13 +121143,20 @@
      "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/ولاية-الجزائر-تستعد-لفتح-26-شاطئا-أمام-ا",
+     "title": "ولاية الجزائر تستعد لفتح 26 شاطئا أمام المصطافين (Echorouk, 7 Aug 2020)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -119680,8 +121174,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -119689,7 +121183,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]"
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk (Aug 2020, independent of the record's source) names شاطئ الرمي (the 'shooting' beach, i.e. Champ de Tir), in the Zéralda district, among the Algiers beaches opened for swimming that summer. Authorisation is yearly; check the current list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-plage-familiale-zeralda",
@@ -119762,13 +121264,20 @@
      "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/ولاية-الجزائر-تستعد-لفتح-26-شاطئا-أمام-ا",
+     "title": "ولاية الجزائر تستعد لفتح 26 شاطئا أمام المصطافين (Echorouk, 7 Aug 2020)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -119786,8 +121295,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -119795,7 +121304,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]"
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk (Aug 2020, independent of the record's source) names الشاطئ العائلي لزرالدة (Zéralda family beach), in the Zéralda district, among the Algiers beaches opened for swimming that summer. Authorisation is yearly; check the current list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plage-plage-mazafran",
@@ -119901,7 +121418,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]"
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. No page other than the ENSSMAL thesis names a Mazafran beach (FR and AR searches).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-algiers-marriott-bab-ezzouar-hotel",
@@ -122072,13 +123597,20 @@
      "title": "Algiers Beach Hotels (Hotels.com list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.traveloka.com/en-ph/hotel/algeria/yot-hotel-algiers-9000008390231",
+     "title": "Yot Hotel Algiers (Traveloka)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -122096,8 +123628,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "opening hours",
@@ -122106,7 +123638,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Traveloka (independent of hotels.com/Expedia) lists Yot Hotel Algiers. The snippet does not show the street address, so the Aïn Benian location rests on the original source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-kyriad-prestige-le-patio",
@@ -122115,7 +123655,7 @@
    "city": "algiers",
    "wilaya": "Alger",
    "neighbourhood": "Aïn Benian",
-   "address": null,
+   "address": "Route Nationale N11, Lot 05, Aïn Benian",
    "location": {
     "lat": 36.8,
     "lng": 2.9,
@@ -122163,7 +123703,7 @@
     "basis": "not assessed from evidence"
    },
    "links": {
-    "website": null,
+    "website": "https://www.louvrehotels.com/fr-fr/hotels/kyriad-prestige-le-patio",
     "instagram": null,
     "facebook": null,
     "tiktok": null,
@@ -122178,13 +123718,20 @@
      "title": "Algiers Beach Hotels (Hotels.com list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.louvrehotels.com/fr-fr/hotels/kyriad-prestige-le-patio",
+     "title": "Kyriad Prestige Le Patio (Louvre Hotels Group, official page)",
+     "type": "official_site",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -122199,11 +123746,23 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "official",
+     "source_ids": [
+      "w7a"
+     ]
+    },
+    "links": {
+     "status": "official",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "high",
     "operating_status": "operating",
     "needs_verification": [
      "opening hours",
@@ -122212,7 +123771,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "The official Louvre Hotels page (kyriad.com redirects there) gives the address as Route Nationale N11, Lot 05, Aïn Benian and mentions a pool. Together with the existing hotels.com listing, confidence is high.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-az-hotel-vague-dor",
@@ -122394,13 +123961,20 @@
      "title": "Algiers Beach Hotels (Hotels.com list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://m.booking.com/hotel/dz/el-aziz-zeralda.en-gb.html",
+     "title": "AZ Hôtels Zeralda (Booking.com)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -122418,8 +123992,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "opening hours",
@@ -122428,7 +124002,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Booking.com, Kayak and Cvent (independent of the hotels.com source) list AZ Hôtel(s) Zéralda.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-az-hotels-kouba",
@@ -122642,7 +124224,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -122650,7 +124232,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group listings found (plus a Priceline 'Hotel Rais' page that may be another property); nothing independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-beaurivage-bleu-hotel-resort",
@@ -122659,7 +124249,7 @@
    "city": "algiers",
    "wilaya": "Alger",
    "neighbourhood": "Aïn Benian",
-   "address": null,
+   "address": "92 La Grande Plage, Aïn Benian",
    "location": {
     "lat": 36.8,
     "lng": 2.91,
@@ -122725,13 +124315,20 @@
      "title": "Algiers Beach Hotels (Hotels.com list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ae.trip.com/hotels/ain-benian-hotel-detail-117591246/le-beaurivage-bleu-hotel-resort",
+     "title": "Le Beaurivage Bleu Hotel & Resort (Trip.com)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -122746,11 +124343,17 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "opening hours",
@@ -122759,7 +124362,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Trip.com (independent of the hotels.com/Expedia listing) lists the hotel at 92 La Grande Plage, Aïn Benian; address set.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-golden-tulip-opera-alger-hotel",
@@ -123411,7 +125022,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -123419,7 +125030,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group listings (Expedia, hotels.com, Orbitz) found; these are the same listing as the record's source, so nothing independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-hani-hotel-bab-ezzouar",
@@ -123493,13 +125112,20 @@
      "title": "Hotels with pool – Boumerdès area (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.kayak.com/Bab-Ezzouar-Hotels-Hani-Hotel.884342.ksp",
+     "title": "Hani Hotel, Bab Ezzouar (Kayak)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -123517,8 +125143,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "opening hours",
@@ -123527,7 +125153,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Kayak (Booking Holdings, independent of the Expedia listing) lists Hani Hotel under Bab Ezzouar hotels. A separate 'Hotel Hani – Aéroport' listing also exists and may be a different property.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "record_type": "permanent_venue",
@@ -124508,7 +126142,15 @@
      "hours"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for Deca Horse Zorgani (horse rides, Aïn Taya) beyond Marhaba and Tahwissa.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-break-the-code-escape-game",
@@ -124711,13 +126353,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "commune",
      "day-pass price"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Pool-focused searches (TSA, APS, Algérie360) do not name a Palma Pool; only Marhaba lists it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-splash-pool",
@@ -124810,13 +126460,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "commune",
      "day-pass price"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches (FR/EN) on press and directories found no source independent of Marhaba for a pool called Splash in Algiers; an Ouedkniss store named 'Splash' surfaced but shows no link to a pool.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-beldi-pool",
@@ -124909,13 +126567,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "commune",
      "day-pass price"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention of a Beldi pool in Algiers found in FR/EN searches (only a restaurant 'Le Beldi DZ', unrelated).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-palmarium",
@@ -124923,7 +126589,7 @@
    "record_type": "permanent_venue",
    "city": "algiers",
    "wilaya": "Alger",
-   "neighbourhood": null,
+   "neighbourhood": "Staouéli",
    "address": null,
    "location": {
     "lat": null,
@@ -124994,27 +126660,47 @@
      "title": "Marhaba DZ: piscines et beach clubs entre amis à Alger",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.tsa-algerie.com/piscines-ou-se-baigner-entre-femmes-a-alger/",
+     "title": "Piscines : où se baigner entre femmes à Alger (TSA)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "seasonal",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "commune",
      "day-pass price"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "TSA (independent of Marhaba) lists the Palmarium hotel pool in Staouéli with women-only days; neighbourhood set to Staouéli. Prices in article undated, not recorded.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-oxygen-pool-bouchaoui-forest",
@@ -125093,6 +126779,13 @@
      "title": "Marhaba DZ: piscines et beach clubs entre amis à Alger",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.visa-algerie.com/algerie-a-alger-une-celebre-adresse-de-baignade-ferme-definitivement-ses-portes/",
+     "title": "À Alger, une célèbre adresse de baignade ferme définitivement ses portes (Visa Algérie, 26 Aug 2026)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
@@ -125108,6 +126801,12 @@
      "source_ids": [
       "s2"
      ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
@@ -125119,7 +126818,15 @@
      "hours"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "closed",
+     "note": "Visa Algérie (26 Aug 2026) reports Oxygen Island, the artificial beach and pool club in the Bouchaoui forest (Chéraga), announced its definitive closure on 25 Aug 2026 by administrative decision of the Chéraga delegate wilaya.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-the-palm-bouchaoui",
@@ -125218,13 +126925,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "hours",
      "what the ticket includes"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches for 'The Palm' pool in Bouchaoui/Chéraga returned only Dubai results; nothing independent of Marhaba.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-hotel-el-djazair-pool-day-pass",
@@ -125299,13 +127014,20 @@
      "title": "Marhaba DZ: piscines et beach clubs entre amis à Alger",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.algerie360.com/ete-2022-top-3-des-meilleures-piscines-sur-alger/",
+     "title": "Été 2022 : Top 3 des meilleures piscines sur Alger (Algérie360, 22 July 2022)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "price": {
@@ -125316,15 +127038,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "seasonal",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "current non-guest policy",
      "hours"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Algérie360 (2022, independent of Marhaba) lists the El Yasmine pool of the El Djazaïr hotel (ex-Saint George) among the best pools in Algiers, open to outside visitors, with outside food banned. It is a facility of the hotel record dz-algiers-hotel-el-djazair; consider merging. Dated 2022 hours are ",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-ell-palette",
@@ -125417,7 +127147,15 @@
      "official page"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond Marhaba.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-studio-alfea",
@@ -125518,7 +127256,15 @@
      "official page"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond Marhaba (searches returned unrelated design studios).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-plantera-dz",
@@ -125611,7 +127357,15 @@
      "official page"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond Marhaba.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-our-little-delight",
@@ -125704,7 +127458,15 @@
      "official page"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond Marhaba.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-creative-center",
@@ -125797,7 +127559,15 @@
      "official page"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond Marhaba; the generic name makes searching hard.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-ferme-pedagogique-de-birtouta",
@@ -126170,7 +127940,15 @@
      "official page"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches for 'Air et Mer' paragliding and diving in Algiers found only generic diving and paragliding pages, nothing independent of Tahwissa.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-the-zone-escape-room",
@@ -126265,7 +128043,15 @@
      "official page"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page found for an escape room called The Zone in Algiers; only the directory already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-ns-racing-sim-racing",
@@ -126355,13 +128141,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for NS Racing (Baba Hassen).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-ct-racing-sim-racing",
@@ -126451,13 +128245,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found for CT Racing (Khraicia).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-dz-racing-simulator",
@@ -126547,13 +128349,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches on sim-racing rooms in Algiers found a Motorsactu article on a centre in Birkhadem, but it does not name DZ Racing Simulator.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-motorsport-simulator-rr",
@@ -126643,13 +128453,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page found; a Motorsactu article on a Birkhadem virtual-racing centre does not name it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-call-of-warrior-paintball",
@@ -126737,7 +128555,15 @@
      "relation to Paintball Forêt de Baïnem"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for the Call of Warrior paintball association. The record calls it an association, so it may have no fixed venue; this needs checking before it is shown as a place.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-dar-dzira-bab-dzira-seafront",
@@ -127517,7 +129343,15 @@
      "confirm it is a club (second directory gives no type)"
     ]
    },
-   "notes": "Directory rating 3.7 (120). Phone 0557 62 00 07 per Winrouh; Facebook link given there as m.facebook.com/lesdeuxss. [wave 4, night stream] [wave 4]"
+   "notes": "Directory rating 3.7 (120). Phone 0557 62 00 07 per Winrouh; Facebook link given there as m.facebook.com/lesdeuxss. [wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "FR searches returned only other 'Eldorado' clubs abroad; nothing independent of Winrouh / near-place for Souidania.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-le-leopard-esplanade-du-sofitel",
@@ -128001,7 +129835,15 @@
      "second source"
     ]
    },
-   "notes": "Directory rating 3.7. Name spelling as listed. [wave 4, night stream] [wave 4]"
+   "notes": "Directory rating 3.7. Name spelling as listed. [wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent page for Mounlight (or Moonlight) lounge-discothèque in Staouéli; results were venues in Tunisia and elsewhere.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-st-eugene-cemetery-bologhine",
@@ -137729,14 +139571,22 @@
    "verification": {
     "last_verified": "2027-01-01",
     "confidence": "low",
-    "operating_status": "unknown",
+    "operating_status": "seasonal",
     "needs_verification": [
      "exact location",
      "whether swimming is authorised this season",
      "amenities (directory is internally inconsistent)"
     ]
    },
-   "notes": "Sandee page has contradictory amenity fields; treat amenities as unverified. Sandee also lists nearby Tire Aux Pigeons, Sofienne and The Big Beach. (wave 5, stream alg-a3) [wave 5]"
+   "notes": "Sandee page has contradictory amenity fields; treat amenities as unverified. Sandee also lists nearby Tire Aux Pigeons, Sofienne and The Big Beach. (wave 5, stream alg-a3) [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Beach lists checked: Echorouk 2020 (26 beaches), Ennahar 2022, Algérie360 2011–2014 articles, Algérie Nomades, plus Beachsearcher/Sandee searches. Only Sandee (the record's own source) lists Bainem Beach in El Hammamet.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-la-veranda",
@@ -139616,7 +141466,15 @@
      "prices"
     ]
    },
-   "notes": "Hotels.com property class 3.5. Catalogue has a \"Royal Sahel Hotel\" under Sidi M'Hamed (42b843bd-…), possibly another branch; not linked. (wave 5, stream alg-a3) [wave 5]"
+   "notes": "Hotels.com property class 3.5. Catalogue has a \"Royal Sahel Hotel\" under Sidi M'Hamed (42b843bd-…), possibly another branch; not linked. (wave 5, stream alg-a3) [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group listings (hotels.com, Expedia, Travelocity) found; these are the same listing as the record's source, so nothing independent.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-galerie-le-paon-centre-des-arts-de-riadh-el-feth",
@@ -139720,7 +141578,15 @@
      "exact location"
     ]
    },
-   "notes": "Arabic name is a researcher translation, not sourced. Only an opening announcement was found. (wave 5, stream alg-a3) [wave 5]"
+   "notes": "Arabic name is a researcher translation, not sourced. Only an opening announcement was found. (wave 5, stream alg-a3) [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Algérie360 pages were found (the record's own source site, plus an interview with gallerist Amal Mihoub), so nothing independent confirms it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-salad-box-val-hydra",
@@ -140017,13 +141883,20 @@
      "title": "Hotel Hammamet – Booking.com (search result; page not readable)",
      "type": "directory",
      "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7a",
+     "url": "https://cvent.com/venues/fr-FR/algiers/hotel/hotel-hammamet-alger/venue-859ae0d3-b407-413e-a2d9-df91e44ab682",
+     "title": "Hotel Hammamet Alger (Cvent venue listing)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -140049,8 +141922,8 @@
    },
    "verification": {
     "last_verified": "2027-01-01",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "commune (address says Aïn Benian; Grand Rocher/Cap Caxine lie in El Hammamet)",
      "sea view",
@@ -140058,7 +141931,15 @@
      "prices"
     ]
    },
-   "notes": "Neighbourhood set to El Hammamet because Grand Rocher / Cap Caxine are in that commune (the existing catalogue puts Cap Caxine lighthouse under Hammamet); the listing address says Aïn Benian. (wave 5, stream alg-a3) [wave 5]"
+   "notes": "Neighbourhood set to El Hammamet because Grand Rocher / Cap Caxine are in that commune (the existing catalogue puts Cap Caxine lighthouse under Hammamet); the listing address says Aïn Benian. (wave 5, stream alg-a3) [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Cvent's venue directory and Traveloka (both independent of Holiwise/Booking) list Hôtel Hammamet Alger.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-riadh-el-feth-complex",
@@ -146793,7 +148674,15 @@
      "hours"
     ]
    },
-   "notes": "Only Google's 'gift shop' category is relied on. [wave 6, alg-d] [wave 6]"
+   "notes": "Only Google's 'gift shop' category is relied on. [wave 6, alg-d] [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found beyond the Evendo (Google-derived) listing.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-algiers-la-mascotte-bob-dar-el-beida",

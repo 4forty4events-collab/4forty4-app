@@ -5,7 +5,7 @@ Rules: set only overwrites null/empty fields unless the field is hours/links/loc
 confidence can move up or down as the patch states; duplicates are marked, not deleted; every applied
 patch leaves a trace in the record's notes and in research-log/patches-applied.jsonl.
 Usage: python3 -I tools/apply_patches.py research-log/enrich-wave4"""
-import json, glob, os, sys, collections
+import re, json, glob, os, sys, collections
 from jsonschema import Draft202012Validator
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); P = lambda *a: os.path.join(root, *a)
 v = Draft202012Validator(json.load(open(P('schemas/place.schema.json'))))
@@ -16,6 +16,7 @@ for f in glob.glob(P('places/algeria/*.json')):
 PREC = {'unknown': 0, 'city_centre': 1, 'approximate': 2, 'exact': 3}
 def empty(x): return x is None or x == '' or x == [] or x == {} or (isinstance(x, dict) and all(empty(y) for y in x.values()))
 stats = collections.Counter(); log = []
+WAVE = int((re.search(r'wave(\d+)', sys.argv[1]) or [0, 4])[1])
 for pf in sorted(glob.glob(os.path.join(sys.argv[1], '*.jsonl'))):
     if pf.endswith('-excluded.jsonl'): continue
     for line in open(pf):
@@ -54,12 +55,16 @@ for pf in sorted(glob.glob(os.path.join(sys.argv[1], '*.jsonl'))):
         if p.get('operating_status'): r['verification']['operating_status'] = p['operating_status']
         if verdict == 'closed':
             r['verification']['operating_status'] = 'possibly_closed'; r['verification']['confidence'] = 'low'
+        if verdict == 'rejected':
+            r['rejected'] = {'reason': (p.get('note') or 'rejected')[:300], 'wave': WAVE, 'on': '2027-01-01'}
         if verdict.startswith('duplicate_of:'):
             r['verification']['operating_status'] = r['verification'].get('operating_status') or 'unknown'
             r['duplicate_of'] = verdict.split(':', 1)[1]
         r['verification']['last_verified'] = '2027-01-01' if verdict in ('confirmed', 'enriched') else r['verification']['last_verified']
         inv = r.setdefault('investigations', [])
-        inv.append({'wave': 4, 'verdict': verdict or 'unknown', 'note': (p.get('note') or '')[:300], 'on': '2027-01-01'})
+        inv.append({'wave': WAVE, 'verdict': verdict or 'unknown', 'note': (p.get('note') or '')[:300], 'on': '2027-01-01'})
+        TYPE_FIX = {'press':'publication','news':'publication','academic':'publication','guide':'publication','booking':'review_platform','official':'official_site'}
+        for s_ in r.get('sources', []): s_['type'] = TYPE_FIX.get(s_.get('type'), s_.get('type'))
         errs = list(v.iter_errors(r))
         if errs:
             stats['rejected_invalid'] += 1; r.clear(); r.update(before); continue

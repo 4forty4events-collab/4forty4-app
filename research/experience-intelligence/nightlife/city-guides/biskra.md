@@ -8,7 +8,7 @@ Generated 2026-12-31 from places/algeria/biskra.json and nightlife/recurring-eve
 
 | Venue | Type | Area | Music / entertainment | Hours | Confidence | Status |
 |---|---|---|---|---|---|---|
-| Havana Lounge & Cafe | lounge | Biskra |  | unknown | low | possibly_closed |
+| Havana Lounge & Cafe | lounge | Biskra |  | unknown | low | unknown |
 
 ## What still needs checking
 

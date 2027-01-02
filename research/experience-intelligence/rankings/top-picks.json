@@ -1004,7 +1004,7 @@
    "scope": "national",
    "criteria": "Rooftop venues or places flagged with a rooftop moment.",
    "evidence_strength": "solid",
-   "count": 8,
+   "count": 9,
    "items": [
     {
      "place_id": "dz-algiers-mim-rooftop",
@@ -1098,6 +1098,19 @@
      "rank": 7
     },
     {
+     "place_id": "dz-annaba-sabri-hotel",
+     "score": 0.6837,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.6,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Corniche hotel near La Caroube beach listed with three restaurants (one panoramic on the top floor), a nightclub and a seasonal pool.",
+     "rank": 8
+    },
+    {
      "place_id": "dz-oran-rooftop-hotel-melissa",
      "score": 0.6742,
      "components": {
@@ -1108,7 +1121,7 @@
       "evidence_depth": 0.35
      },
      "reason": "Alcohol-free rooftop café on the hotel's 11th and top floor with a 360° view over the city and the sea; crêpes, fresh juice, music evenings and big-screen matches.",
-     "rank": 8
+     "rank": 9
     }
    ]
   },
@@ -3220,6 +3233,32 @@
      "rank": 7
     },
     {
+     "place_id": "dz-bejaia-ile-des-pisans",
+     "score": 0.79,
+     "components": {
+      "fit": 0.925,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "A green islet offshore near Tazeboudjt on the west coast, seen from the road to Boulimat.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-bejaia-cap-bouak",
+     "score": 0.79,
+     "components": {
+      "fit": 0.925,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Headland listed among Béjaïa's classified natural sites in a University of Béjaïa study.",
+     "rank": 9
+    },
+    {
      "place_id": "dz-bejaia-hemla-parapente-melbou",
      "score": 0.7875,
      "components": {
@@ -3230,32 +3269,6 @@
       "evidence_depth": 1.0
      },
      "reason": "Tandem paragliding flights landing on Melbou beach, east of Béjaïa, booked by phone or WhatsApp.",
-     "rank": 8
-    },
-    {
-     "place_id": "dz-bejaia-sidi-soufi-mosque",
-     "score": 0.7537,
-     "components": {
-      "fit": 0.825,
-      "aesthetic": 0.65,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 1.0,
-      "evidence_depth": 0.35
-     },
-     "reason": "Historic mosque and shrine documented by France's INHA heritage inventory and the Algerian press, part of the old-town religious heritage.",
-     "rank": 9
-    },
-    {
-     "place_id": "dz-bejaia-toudja-springs-aqueduct",
-     "score": 0.7537,
-     "components": {
-      "fit": 0.825,
-      "aesthetic": 0.65,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 1.0,
-      "evidence_depth": 0.35
-     },
-     "reason": "Mountain village west of Béjaïa famed for its springs and orange groves, source of the Roman aqueduct that once supplied Saldae.",
      "rank": 10
     }
    ]
@@ -3367,7 +3380,7 @@
    "scope": "blida",
    "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
    "evidence_strength": "solid",
-   "count": 9,
+   "count": 10,
    "items": [
     {
      "place_id": "dz-blida-gorges-de-la-chiffa",
@@ -3422,6 +3435,19 @@
      "rank": 4
     },
     {
+     "place_id": "dz-blida-jardin-patrice-lumumba",
+     "score": 0.705,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "A public garden founded in 1867, among the city's leisure spots in the 'city of roses'.",
+     "rank": 5
+    },
+    {
      "place_id": "dz-blida-place-1er-novembre-ettout",
      "score": 0.6787,
      "components": {
@@ -3432,7 +3458,20 @@
       "evidence_depth": 0.35
      },
      "reason": "Blida's central square, the old place d'armes, with a restored octagonal music kiosk around a large palm and a water channel.",
-     "rank": 5
+     "rank": 6
+    },
+    {
+     "place_id": "dz-blida-imprimerie-mauguin",
+     "score": 0.6787,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "A printing house founded in 1857 under the square's arcades, still working with some original presses.",
+     "rank": 7
     },
     {
      "place_id": "dz-blida-mausolee-sidi-ahmed-el-kebir",
@@ -3445,7 +3484,7 @@
       "evidence_depth": 0.35
      },
      "reason": "The tomb of the 16th-century founder of Blida, who settled Andalusian families here; a pilgrimage site.",
-     "rank": 6
+     "rank": 8
     },
     {
      "place_id": "dz-blida-station-chrea",
@@ -3458,33 +3497,20 @@
       "evidence_depth": 0.7
      },
      "reason": "A mountain station at about 1,550 m where natural snow falls in winter; crowds from Algiers arrive whenever it snows.",
-     "rank": 7
+     "rank": 9
     },
     {
-     "place_id": "dz-blida-pic-abdelkader-kef-chrea",
-     "score": 0.525,
-     "components": {
-      "fit": 0.675,
-      "aesthetic": 0.35,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 0.7,
-      "evidence_depth": 0.175
-     },
-     "reason": "The highest points of the Chréa area, Pic Abdelkader (1,629 m) and Kef Chréa (1,497 m), reached on park trails such as the Col des Fougères.",
-     "rank": 8
-    },
-    {
-     "place_id": "dz-blida-auberge-ruisseau-des-singes",
-     "score": 0.4875,
+     "place_id": "dz-blida-hammam-melouane",
+     "score": 0.54,
      "components": {
       "fit": 0.6,
       "aesthetic": 0.2,
       "aesthetic_basis": "derived_from_category_and_moments",
       "confidence": 0.7,
-      "evidence_depth": 0.35
+      "evidence_depth": 0.7
      },
-     "reason": "A rustic inn with shaded terraces and water channels at the mouth of a wooded ravine, where visitors lunch by the stream among the macaques.",
-     "rank": 9
+     "reason": "A riverside thermal spring with a basin above 40°C fed by the El Baraka source, popular on summer weekends.",
+     "rank": 10
     }
    ]
   },
@@ -3549,6 +3575,19 @@
      "rank": 4
     },
     {
+     "place_id": "dz-boumerdes-keddara-gorges",
+     "score": 0.75,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.825
+     },
+     "reason": "Gorges and reservoir at Keddara, named as a natural site in the Boumerdès wilaya monograph.",
+     "rank": 5
+    },
+    {
      "place_id": "dz-boumerdes-seafront",
      "score": 0.7383,
      "components": {
@@ -3559,7 +3598,7 @@
       "evidence_depth": 0.7
      },
      "reason": "The city-centre promenade along a 2 km sandy beach, refreshed in 2024, lined with ice-cream shops, pizzerias and restaurants and busy on summer evenings.",
-     "rank": 5
+     "rank": 6
     },
     {
      "place_id": "dz-boumerdes-jardin-de-la-victoire",
@@ -3572,7 +3611,7 @@
       "evidence_depth": 0.175
      },
      "reason": "Ten-hectare sea-view garden on the Boumerdès–Corso border where families stay late into summer nights.",
-     "rank": 6
+     "rank": 7
     },
     {
      "place_id": "dz-boumerdes-central-beach",
@@ -3585,7 +3624,7 @@
       "evidence_depth": 0.7
      },
      "reason": "Wide, shallow sandy beach in the city centre with showers, loungers, a café and lifeguards in season.",
-     "rank": 7
+     "rank": 8
     },
     {
      "place_id": "dz-boumerdes-plage-hadjeret-ezzaouche",
@@ -3598,7 +3637,7 @@
       "evidence_depth": 0.65
      },
      "reason": "Dellys beach that the commune lists as authorised for swimming, also listed by Sandee.",
-     "rank": 8
+     "rank": 9
     },
     {
      "place_id": "dz-boumerdes-plage-foret-du-sahel-beach",
@@ -3611,19 +3650,6 @@
       "evidence_depth": 0.65
      },
      "reason": "Beach in Zemmouri listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
-     "rank": 9
-    },
-    {
-     "place_id": "dz-boumerdes-plage-sidi-el-kheither-beach",
-     "score": 0.7238,
-     "components": {
-      "fit": 0.825,
-      "aesthetic": 0.65,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 0.7,
-      "evidence_depth": 0.65
-     },
-     "reason": "Beach in Boudouaou El Bahri listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
      "rank": 10
     }
    ]
@@ -3754,16 +3780,16 @@
      "rank": 9
     },
     {
-     "place_id": "dz-constantine-bab-el-kantara-bridge",
-     "score": 0.8175,
+     "place_id": "dz-constantine-aqueduc-romain",
+     "score": 0.825,
      "components": {
-      "fit": 0.9,
-      "aesthetic": 0.8,
+      "fit": 0.825,
+      "aesthetic": 0.65,
       "aesthetic_basis": "derived_from_category_and_moments",
       "confidence": 1.0,
-      "evidence_depth": 0.35
+      "evidence_depth": 0.825
      },
-     "reason": "The gorge's oldest crossing point, rebuilt in 1792, 1863 and 1952, 125 m above the river beside the railway station.",
+     "reason": "Remains of the Roman aqueduct that supplied Cirta, rated 8.1/10 from 68 reviews on Tripbase.",
      "rank": 10
     }
    ]
@@ -3774,7 +3800,7 @@
    "scope": "djanet",
    "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
    "evidence_strength": "solid",
-   "count": 8,
+   "count": 10,
    "items": [
     {
      "place_id": "dz-djanet-vache-qui-pleure",
@@ -3842,6 +3868,32 @@
      "rank": 5
     },
     {
+     "place_id": "dz-djanet-ksar-azelouaz",
+     "score": 0.7312,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Old ksar quarter of Djanet whose community faces El Mihan in the Sebiba.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-djanet-moul-naga",
+     "score": 0.7212,
+     "components": {
+      "fit": 0.875,
+      "aesthetic": 0.75,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Rock formations in the Tadrart Rouge that Routard lists as a must-see stop.",
+     "rank": 7
+    },
+    {
      "place_id": "dz-djanet-erg-admer",
      "score": 0.7162,
      "components": {
@@ -3852,7 +3904,7 @@
       "evidence_depth": 0.525
      },
      "reason": "The nearest dune field to Djanet, about 20 km wide and 100 km long, running from the Tassili towards the Ténéré.",
-     "rank": 6
+     "rank": 8
     },
     {
      "place_id": "dz-djanet-sebiba-festival",
@@ -3865,7 +3917,7 @@
       "evidence_depth": 0.825
      },
      "reason": "A Tuareg ritual of sword dances and women's drum songs in the first days of Muharram, peaking at Ashura; UNESCO-listed in 2014.",
-     "rank": 7
+     "rank": 9
     },
     {
      "place_id": "dz-djanet-canyon-essendilene",
@@ -3878,7 +3930,7 @@
       "evidence_depth": 0.525
      },
      "reason": "A canyon with a permanent guelta (water pool) and oleanders, an uninhabited oasis on Tassili trekking routes.",
-     "rank": 8
+     "rank": 10
     }
    ]
   },
@@ -4402,6 +4454,19 @@
      "rank": 7
     },
     {
+     "place_id": "dz-setif-remparts-thermes-romains",
+     "score": 0.7312,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Fragments of Sitifis's walls and Roman baths, part of the remains of the Roman provincial capital under modern Sétif.",
+     "rank": 8
+    },
+    {
      "place_id": "dz-setif-jardin-epigraphique",
      "score": 0.7162,
      "components": {
@@ -4412,7 +4477,7 @@
       "evidence_depth": 0.175
      },
      "reason": "The former Jardin d'Orléans, now displaying Roman stelae, carved stones and inscriptions among the trees.",
-     "rank": 8
+     "rank": 9
     },
     {
      "place_id": "dz-setif-byzantine-citadel",
@@ -4425,19 +4490,6 @@
       "evidence_depth": 0.525
      },
      "reason": "Remains of the Byzantine citadel, with its west and south walls still standing, inside Sétif's amusement park.",
-     "rank": 9
-    },
-    {
-     "place_id": "dz-setif-cascades-ouled-ayad",
-     "score": 0.6858,
-     "components": {
-      "fit": 0.833,
-      "aesthetic": 0.667,
-      "aesthetic_basis": "scored",
-      "confidence": 0.7,
-      "evidence_depth": 0.35
-     },
-     "reason": "Four waterfalls with icy pools, boulders and old trees in Oued El Bared, a summer escape from the Hauts Plateaux heat; jumping and diving have caused drownings.",
      "rank": 10
     }
    ]
@@ -5001,7 +5053,7 @@
      "city": "annaba",
      "score": 1.0,
      "high_confidence_sights": 13,
-     "hotels_recorded": 6,
+     "hotels_recorded": 13,
      "dining_recorded": 13,
      "anchor_place_ids": [
       "dz-annaba-basilica-saint-augustine",
@@ -5014,7 +5066,7 @@
     {
      "city": "constantine",
      "score": 1.0,
-     "high_confidence_sights": 15,
+     "high_confidence_sights": 16,
      "hotels_recorded": 5,
      "dining_recorded": 45,
      "anchor_place_ids": [
@@ -5029,7 +5081,7 @@
      "city": "ghardaia",
      "score": 1.0,
      "high_confidence_sights": 10,
-     "hotels_recorded": 12,
+     "hotels_recorded": 13,
      "dining_recorded": 15,
      "anchor_place_ids": [
       "dz-ghardaia-ksar-ghardaia",
@@ -5043,7 +5095,7 @@
      "city": "oran",
      "score": 1.0,
      "high_confidence_sights": 10,
-     "hotels_recorded": 12,
+     "hotels_recorded": 23,
      "dining_recorded": 81,
      "anchor_place_ids": [
       "dz-oran-santa-cruz-fort",
@@ -5071,7 +5123,7 @@
      "city": "bejaia",
      "score": 0.82,
      "high_confidence_sights": 7,
-     "hotels_recorded": 9,
+     "hotels_recorded": 18,
      "dining_recorded": 34,
      "anchor_place_ids": [
       "dz-bejaia-gouraya-national-park",
@@ -5099,7 +5151,7 @@
      "city": "setif",
      "score": 0.64,
      "high_confidence_sights": 4,
-     "hotels_recorded": 7,
+     "hotels_recorded": 10,
      "dining_recorded": 34,
      "anchor_place_ids": [
       "dz-setif-djemila-ruins",
@@ -5127,7 +5179,7 @@
      "city": "boumerdes",
      "score": 0.46,
      "high_confidence_sights": 1,
-     "hotels_recorded": 5,
+     "hotels_recorded": 6,
      "dining_recorded": 33,
      "anchor_place_ids": [
       "dz-boumerdes-casbah-of-dellys"

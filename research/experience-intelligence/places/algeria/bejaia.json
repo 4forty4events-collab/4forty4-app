@@ -1906,14 +1906,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "location",
      "named restaurants on the promenade",
      "price range"
     ]
    },
-   "notes": "Seafood restaurants here are candidates for alternatives once named venues are verified."
+   "notes": "Seafood restaurants here are candidates for alternatives once named venues are verified.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Trip.com and Skyscanner point-of-interest pages (already cited) name a 'Promenade Léonardo Fibonacci'; press found covers waterfront plans and the renovated place du 1er-Novembre, not this name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-lac-noir-akfadou",
@@ -2268,27 +2276,42 @@
      "title": "L'île des Pisans de Boulimat (Algérie360, 2016, updated 2018)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.horizons.dz/2025/07/horizons-dz-horizons-ete-saket-une-plage-entre-mer-turquoise-et-montagne-verdoyante/",
+     "title": "Horizons (2025): Saket, une plage entre mer turquoise et montagne verdoyante",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "a360b"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "seasonal",
     "needs_verification": [
      "coordinates",
      "facilities",
      "current conditions"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Horizons newspaper summer 2025 feature on Saket beach, Béjaïa (title and snippet seen in search); independent of the algerie360 source. An algerie360 clean-up article also names 'la plage de Saket' at Béjaïa.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-ile-des-pisans",
@@ -2373,26 +2396,49 @@
      "title": "L'île des Pisans de Boulimat (Algérie360, 2016, updated 2018)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.univ-bejaia.dz/jspui/bitstream/123456789/5468/1/Contribution%20%c3%a0%20la%20connaissance%20de%20la%20faune%20de%20l%e2%80%99%c3%aele%20des%20Pisans%20%e2%80%93Bejaia.pdf",
+     "title": "Contribution à la connaissance de la faune de l'île des Pisans – Béjaïa (Université de Béjaïa)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://museucienciesjournals.cat/amz/issue/21-2023-amz/diversity-and-composition-of-island-insects-of-bejaia-region-algeria",
+     "title": "Arxius de Miscel·lània Zoològica 21 (2023): Diversity and composition of island insects of Béjaïa region",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "a360b"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "best viewpoint"
     ]
    },
-   "notes": "Not a landing site; swimming out is not recommended."
+   "notes": "Not a landing site; swimming out is not recommended.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "University of Béjaïa study of the fauna of the Île des Pisans (title seen in search results), plus a 2023 journal paper on island insects of the Béjaïa region; both independent of the algerie360 article. An islet seen from the coast; no public access information found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-tichy-beach",
@@ -3083,16 +3129,21 @@
      "title": "Visiter Tichy — Routard",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.echoroukonline.com/بجاية-جوهرة-تنبض-بالتاريخ-والجمال",
+     "title": "Echorouk (28 July 2025): بجاية جوهرة تنبض بالتاريخ والجمال",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "secondary",
      "source_ids": [
-      "a360ao",
-      "rtt"
-     ],
-     "note": "Routard mentions Aokas caves"
+      "w7a"
+     ]
     },
     "season": {
      "status": "secondary",
@@ -3102,16 +3153,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "seasonal",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening months",
      "entry fee",
      "coordinates"
     ]
    },
-   "notes": "Distinct from the Grotte Merveilleuse, which is across the border in Jijel wilaya."
+   "notes": "Distinct from the Grotte Merveilleuse, which is across the border in Jijel wilaya.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Echorouk (July 2025) names the Aokas cave (مغارة أوقاس), about 25 km from Béjaïa city, with distinctive rock formations, among the wilaya's adventure sites. Independent of the algerie360 and Routard sources. Opening hours and fees not found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-kefrida-falls",
@@ -3707,13 +3766,28 @@
      "title": "Royal Béjaïa — Travelocity",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://uk.trip.com/hotels/bejaia-hotel-detail-17507895/royal-bjaa",
+     "title": "Trip.com hotel page: Royal Béjaïa",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://es.stayforlong.com/hotel/dz/royal-bejaia_bejaia",
+     "title": "Stayforlong: Royal Béjaïa",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "royal"
+      "w7a",
+      "w7b"
      ]
     },
     "facilities": {
@@ -3725,8 +3799,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "bar hours",
@@ -3734,7 +3808,15 @@
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Hotel listed on Trip.com and Stayforlong, platforms independent of the Travelocity (Expedia group) listing already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-hotel-brahmi-restaurant",
@@ -4250,14 +4332,28 @@
      "title": "Béjaïa travel guide (restaurants) — Trip.com",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.expedia.co.in/Bejaia-Hotels-Hotel-Saldae.h124979624.Hotel-Information",
+     "title": "Expedia: Hotel Saldae, Béjaïa",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://uk.trip.com/hotels/bejaia-hotel-detail-112316581/hotel-saldae",
+     "title": "Trip.com hotel page: Hotel Saldae",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "secondary",
      "source_ids": [
-      "trip",
-      "trip2"
+      "w7a",
+      "w7b"
      ]
     },
     "view": {
@@ -4268,15 +4364,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "address",
      "whether the viewpoint/terrace is open to non-residents"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Bookable hotel listing on Expedia (independent of the Trip.com travel-guide posts already cited), plus a Trip.com hotel page. Expedia also has a separate 'SALDAE HOTEL BEJAIA' listing (h97205456); may be the same property, unverified.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-hotel-golden-h",
@@ -4360,13 +4464,28 @@
      "title": "Béjaïa travel guide — Trip.com",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.expedia.com/Bejaia-Hotels-Golden-H-Bejaia.h76318557.Hotel-Information",
+     "title": "Expedia: Golden H Bejaia",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://ph.trip.com/hotels/bejaia-hotel-detail-82312933/golden-h-bejaia",
+     "title": "Trip.com hotel page: Hotel Golden H",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "trip"
+      "w7a",
+      "w7b"
      ]
     },
     "terrace": {
@@ -4377,15 +4496,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "terrace access for non-residents",
      "food/drink service"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed as a bookable 3-star hotel in Béjaïa on Expedia/Priceline, independent of the Trip.com guide page already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-ecomuseum-sidi-ahmed",
@@ -4715,28 +4842,50 @@
      "title": "Parc national de Gouraya à Béjaïa : Cap Carbon, Pic des Singes, sentiers, le guide de visite (Algérie360, 29 Oct 2026)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://univ-bejaia.dz/jspui/bitstream/123456789/18265/1/Requalification%20du%20Lac%20de%20M%c3%a9zaia%20%c3%a0%20Bejaia.pdf",
+     "title": "Requalification du Lac de Mézaia à Béjaïa (Université de Béjaïa thesis)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://univ-bejaia.dz/jspui/bitstream/123456789/18828/1/Identification%20de%20la%20population%20phytoplanctonique%20du%20lac%20M%c3%a9zaia.pdf",
+     "title": "Identification de la population phytoplanctonique du lac Mézaia (Université de Béjaïa)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wpgnp"
-     ],
-     "note": "Algérie360 mentions 'un petit lac' in the park without naming it"
+      "w7a",
+      "w7b"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "location",
      "access",
      "facilities"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Two University of Béjaïa theses (titles seen in search results) are about Lac Mézaïa in Béjaïa, including a requalification project; independent of Wikipedia/algerie360. Page content not read; access conditions unknown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-ritaj-mall",
@@ -4821,6 +4970,13 @@
      "title": "Explore Béjaïa — Kupi",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://getoccupi.com/malls/ritaj-commercial-loisirs",
+     "title": "Occupi: Ritaj Mall Centre Commercial & Loisirs",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
@@ -4829,19 +4985,38 @@
      "source_ids": [
       "kupi"
      ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "card payment"
     ]
    },
-   "notes": "Kupi gives contradictory statements on card acceptance."
+   "notes": "Kupi gives contradictory statements on card acceptance.",
+   "rejected": {
+    "reason": "Wrong city: Ritaj Mall is at UV02 lot 5-6, Le Khroub, Constantine (Occupi directory). No Ritaj Mall found in Béjaïa. The Kupi 'explore Béjaïa' listing seems to have misplaced it. The mall already exists as dz-constantine-ritaj-mall.",
+    "wave": 7,
+    "on": "2027-01-01"
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "rejected",
+     "note": "Wrong city: Ritaj Mall is at UV02 lot 5-6, Le Khroub, Constantine (Occupi directory). No Ritaj Mall found in Béjaïa. The Kupi 'explore Béjaïa' listing seems to have misplaced it. The mall already exists as dz-constantine-ritaj-mall.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-restaurant-le-phare",
@@ -11854,14 +12029,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "amenities",
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group copies of the same listing (Expedia, Hotels.com, Travelocity, Wotif) found; no independent source. Distinct Expedia property from Raya Tichy (h133408047 vs h105457454), so not marked duplicate.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-al-moudayna-tichy",
@@ -11950,14 +12133,28 @@
      "title": "Oceanfront hotels in Béjaïa Province — Expedia",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://uk.trip.com/hotels/bejaia-hotel-detail-130258279/al-moudayna-hotel-tichy-plage",
+     "title": "Trip.com hotel page: Al Moudayna Hotel - Tichy Plage",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.skyscanner.co.za/hotels/algeria/tichi-hotels/al-moudayna-hotel-tichy-plage/ht-224848178",
+     "title": "Skyscanner: Al Moudayna Hotel - Tichy Plage",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "secondary",
      "source_ids": [
-      "hc",
-      "xp_ocean"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -11975,15 +12172,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "opening hours",
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Trip.com and Skyscanner under Tichy, independent of the Hotels.com/Expedia listings already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-syphax-tichy-plage",
@@ -12072,14 +12277,20 @@
      "title": "hotel syphax — Trip.com (search result)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.kayak.com/Bejaia-Hotels-Hotel-Syphax.3542064.ksp",
+     "title": "Kayak: Hotel Syphax, Béjaïa",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "secondary",
      "source_ids": [
-      "hc",
-      "tcs"
+      "w7a"
      ]
     },
     "location": {
@@ -12097,15 +12308,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "opening hours",
      "prices"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Kayak lists Hotel Syphax (in addition to the Hotels.com and Trip.com listings already cited). Expedia shows two listings, 'Hotel Syphax' (h20250280) and 'Syphax Tichy Plage' (h104051053); whether they are one property is unverified.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-hotel-blador-tichy",
@@ -12183,13 +12402,28 @@
      "title": "Hotel Blador — Kayak (search result)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://kr.hotels.com/en/ho3354543136/hotel-blador-bejaia-algeria",
+     "title": "Hotels.com: Hotel Blador",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://exploreo.com/accommodation/r/hotel_blador",
+     "title": "Exploreo: Hotel Blador",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "ky"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -12206,8 +12440,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -12216,7 +12450,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Hotel Blador appears as a bookable hotel on Hotels.com and Exploreo, independent of the Kayak page already cited; ViaMichelin also shows a hotels POI at Tichy.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-capritour-tichy",
@@ -12545,13 +12787,28 @@
      "title": "Hôtel Auberge des Sources — Trip.com (search result)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ie.hotels.com/ho3196925184/hotel-auberge-des-sources-toudja-algeria",
+     "title": "Hotels.com: Hôtel Auberge des Sources, Toudja",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.tiket.com/en-id/hotel/algeria/htel-auberge-des-sources-610001698794555267",
+     "title": "tiket.com: Hôtel Auberge des Sources",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "tc"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -12562,8 +12819,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "opening hours",
@@ -12571,7 +12828,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed as Hôtel Auberge des Sources in Toudja on Hotels.com/Expedia and tiket.com, independent of the Trip.com page already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-atlantis-bejaia-aeroport",
@@ -12796,14 +13061,28 @@
      "title": "AURES HOTEL BY ATLANTIS — Travelocity (search result)",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://hotels.flytap.com/hotel/dz/atlantis-akbou-akbou.en-gb.html?aid=304142",
+     "title": "Booking.com (TAP partner site): Atlantis Akbou",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://nz.trip.com/hotels/akbou-hotel-detail-15907635/atlantis-akbou",
+     "title": "Trip.com hotel page: Atlantis Akbou",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "secondary",
      "source_ids": [
-      "hc",
-      "tco"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -12821,15 +13100,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "opening hours",
      "prices"
     ]
    },
-   "notes": "Travelocity also lists 'Aures Hotel by Atlantis' in Akbou; may be the same or a sister property. [wave 2]"
+   "notes": "Travelocity also lists 'Aures Hotel by Atlantis' in Akbou; may be the same or a sister property. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Atlantis Akbou is listed in Akbou on Booking.com's partner site and on Trip.com, independent of the Hotels.com/Travelocity listings already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-hotel-du-lac",
@@ -13071,14 +13358,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "prices",
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only a Wotif (Expedia group) copy of the listing found; searches otherwise return the different Hôtel du Lac Béjaïa (Winbel). No independent source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-hotel-cap-carbon",
@@ -13402,14 +13697,20 @@
      "title": "Hotels in Aokas area — Expedia",
      "type": "review_platform",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.traveloka.com/en-ph/hotel/algeria/hotel-kyrline-9000008273688",
+     "title": "Traveloka: Hotel Kyrline",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "verified",
+     "status": "secondary",
      "source_ids": [
-      "xp_pool",
-      "xp_aokas"
+      "w7a"
      ]
     },
     "category": {
@@ -13421,8 +13722,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "opening hours",
@@ -13430,7 +13731,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Traveloka lists 'hotel kyrline' under its own property id, separate from the Expedia listings already cited. Only booking platforms found; location within the wilaya (Aokas per Expedia) not independently confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-le-cristal-hotel",
@@ -13542,14 +13851,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "prices",
      "coordinates"
     ]
    },
-   "notes": "[wave 2] [also listed by dz-bejaia-restaurant-cristal-tichy]"
+   "notes": "[wave 2] [also listed by dz-bejaia-restaurant-cristal-tichy]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group listings and Traveloka/Lastminute copies sharing the same Expedia property id (619901) found; not independent. Expedia also lists a separate 'Hôtel Cristal' (h104050597). Location (hillside city vs Tichy) unresolved.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-villa-tazeboujt",
@@ -13645,7 +13962,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "existence (single mention)",
      "location",
@@ -13653,7 +13970,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source naming Villa Tazeboujt. A Booking.com partner page lists a 'Summer Home Tazeboujt', which may or may not be the same property; not assumed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-paradise-beach-club",
@@ -14409,7 +14734,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "location",
      "hours",
@@ -14417,7 +14742,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for a Musée du Moudjahid in Béjaïa city; searches return the national museum in Algiers, other wilayas' museums and the Ifri (Ouzellaguen) Soummam Congress museum, which is already a separate record.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-ifri-soummam-congress-museum",
@@ -15035,7 +15368,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "public discovery flights offered?",
      "prices",
@@ -15043,7 +15376,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for a flying club at Béjaïa airport found in searches (only airport pages). Existing source is an Evendo 'nightclub' URL; treat with caution.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-boubaaya-center",
@@ -15116,13 +15457,20 @@
      "title": "Boubaaya Center — Evendo",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.univ-bejaia.dz/jspui/bitstream/123456789/26707/1/L%27architecture%20commerciale%2c%20levier%20de%20d%c3%a9veloppement%20de%20la%20qualit%c3%a9%20architecturale%20en%20Alg%c3%a9rie.pdf",
+     "title": "L'architecture commerciale, levier de développement de la qualité architecturale en Algérie (Université de Béjaïa thesis)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "evs"
+      "w7a"
      ]
     },
     "category": {
@@ -15133,16 +15481,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "prices",
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "University of Béjaïa thesis studies the 'centre commercial Boubaaya' in Béjaïa (location figure, children's department), noting its urban impact despite modest size. No address or hours given.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-plage-tighremt",
@@ -15580,13 +15936,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "lifeguard season dates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Beachsearcher copies (same listing in several languages) found; no independent source or commune.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-plage-timri-llehsen",
@@ -15670,13 +16034,20 @@
      "title": "Province de Béjaïa: 10 plages — Beachsearcher",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://sandee.com/algeria/bejaia/toudja/timri-llehsen",
+     "title": "Sandee: Timri Llehsen (Toudja, Béjaïa)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "bs"
+      "w7a"
      ]
     },
     "category": {
@@ -15684,18 +16055,32 @@
      "source_ids": [
       "bs"
      ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "seasonal",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "commune (listing ties it to Aït Rahmoune)"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Sandee beach directory lists Timri Llehsen under the commune of Toudja, Béjaïa (URL and title seen in search); a different site from Beachsearcher, though both beach directories likely draw on map data. Neighbourhood set to Toudja coast from the Sandee path; 'Aït Rahmoune' not confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-tala-ilef-boat-trips",
@@ -15926,14 +16311,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "operators",
      "coordinates",
      "safety gear"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for quad or horse rides at Boulimat beyond the listicle already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-tizi-n-berber",
@@ -16172,13 +16565,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "named trails",
      "coordinates"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for hiking in the Tichy–Boukhelifa hills beyond the Routard page already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-maison-de-la-culture-de-bejaia",
@@ -16481,13 +16882,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "schedule of turns"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found in French or Arabic for a hammam/thermal spring of Sidi Yahia El Aidli at Tamokra; results only returned the algerie360 article already cited and general thermal-spring theses.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-atlantide-subaquatique-bejaia",
@@ -16578,13 +16987,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "courses and prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found; results were French clubs of similar name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-parapente-aokas-bejaia",
@@ -16784,14 +17201,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "take-off site",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found; may overlap with Dream Flight Sahel Béjaïa (unverified).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-dream-flight-sahel-bejaia-dfs",
@@ -16882,14 +17307,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "take-off site",
      "prices"
     ]
    },
-   "notes": "May overlap with Béjaïa Sahel Parapente. [wave 3]"
+   "notes": "May overlap with Béjaïa Sahel Parapente. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent mention found; may overlap with Béjaïa Sahel Parapente (unverified).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-club-de-speleologie-et-sports-de-montagne",
@@ -16959,13 +17392,20 @@
      "title": "Club de Spéléologie et Sports de Montagne Béjaia-CSSMB - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://crei.ffspeleo.fr/Telechargement/CR_CREI_No31_2025.pdf",
+     "title": "Fédération française de spéléologie, CREI: compte rendu n°31 (2025)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -16980,8 +17420,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact location",
@@ -16989,7 +17429,15 @@
      "membership"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "The French caving federation's international commission report (CREI n°31, 2025) includes the 2025 report of the 'Club de Spéléologie et Sports de Montagne de Bejaia' (CSSMB): Djurdjura cave work, a spéléo-rescue exercise at Anou Boussouil (Aug 2025), Hammam Debagh shaft, and the Algerian cave inven",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-speleo-club-bejaia-scb-se",
@@ -17080,13 +17528,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "outing calendar"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for 'Spéléo Club Béjaïa (SCB-SE)'. The 2025 FFS/CREI report names only the CSSMB (and an 'Association de Spéléologie et Sports de Montagne de Béjaïa', likely the same club). Possibly a duplicate of dz-bejaia-club-de-speleologie-et-sports-de-montagne, but not shown.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-kefrida-tour-zipline-club",
@@ -17178,14 +17634,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "prices",
      "season",
      "exact location"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for a zipline at Kefrida/Taskriout; Echorouk 2025 mentions Kefrida only as a waterfall (separate record dz-bejaia-kefrida-falls).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-centre-equestre-des-oliviers",
@@ -17276,13 +17740,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; searches return only French riding centres with similar names.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-playland-bejaia",
@@ -17383,13 +17855,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source beyond the venue's own Instagram/Facebook accounts already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-stade-de-l-unite-maghrebine",
@@ -17498,7 +17978,7 @@
    "city": "bejaia",
    "wilaya": "Béjaïa",
    "neighbourhood": null,
-   "address": null,
+   "address": "Lotissement Djama n°02, Béjaïa",
    "location": {
     "lat": 36.7509,
     "lng": 5.0567,
@@ -17559,13 +18039,20 @@
      "title": "Randonneurs Béjaia - Facebook",
      "type": "official_social",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://youth.europa.eu/volunteering/organisation/56749_fr",
+     "title": "European Youth Portal: Association randonneurs Bejaia (organisation profile)",
+     "type": "government",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -17577,19 +18064,33 @@
      "source_ids": [
       "s1"
      ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "outing calendar",
      "fees"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "European Youth Portal (EU Solidarity Corps) organisation profile for 'Association randonneurs Bejaia', address Lotissement Djama n°02, Béjaïa; activities hiking, equestrian sports, mountain biking, climbing and expeditions to natural sites. Independent of the club's Facebook page. It is a club that ",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-bibliotheque-municipale-de-bejaia",
@@ -17657,13 +18158,20 @@
      "title": "Bibliothèque municipale de Béjaïa - Library (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://whc.unesco.org/document/123992",
+     "title": "UNESCO mission report (2004): sauvegarde et mise en valeur de la médina et de la casbah de Béjaïa",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "inference",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -17678,15 +18186,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "The 2004 UNESCO mission report (read earlier in this wave) says a restored Roman cistern beneath the casbah serves as a library run by the APC (municipality). Identifying that APC library with this OSM 'Bibliothèque municipale' is an inference; location and opening hours need a local check. A public",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-place-el-qods-garden",
@@ -17694,7 +18210,7 @@
    "record_type": "permanent_venue",
    "city": "bejaia",
    "wilaya": "Béjaïa",
-   "neighbourhood": null,
+   "neighbourhood": "El Qods (Lqods)",
    "address": null,
    "location": {
     "lat": 36.7509,
@@ -17754,13 +18270,20 @@
      "title": "Place El Qods - Garden - Béjaïa (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.univ-bejaia.dz/jspui/bitstream/123456789/17973/1/Penser%20le%20fonctionnement%20de%20l%e2%80%99espace%20public%20par%20un%20Design%20Urbain%20int%c3%a9gr%c3%a9%20Cas%20des%20espaces%20publics%20%c3%a0Lqods%20Bejaia.pdf",
+     "title": "Penser le fonctionnement de l'espace public par un design urbain intégré: cas des espaces publics à Lqods, Béjaïa (Université de Béjaïa)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -17775,15 +18298,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "University of Béjaïa thesis on the public spaces of the Lqods (El Qods) district of Béjaïa (title seen in search), independent of Mapcarta/OSM. It confirms public spaces in the district, not this garden by name; treat as a neighbourhood green space.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-square-louis-pasteur",
@@ -17851,13 +18382,20 @@
      "title": "Square Louis Pasteur - Jardin - Béjaïa (Mapcarta / OpenStreetMap)",
      "type": "map_data",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.trip.com/hotels/bejaia-square-pasteur/hotels-c4691m30252797",
+     "title": "Trip.com: Hotels near Square Pasteur (Béjaïa)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -17872,15 +18410,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com (and Skyscanner) list a 'Square Pasteur' point of interest in Béjaïa, independent of the Mapcarta/OSM source. Weak, map-style source; no description.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-parc-zoologique-de-keffous-akbou",
@@ -17972,7 +18518,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "operating status",
@@ -17980,7 +18526,15 @@
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source names a 'Keffous' zoo. Press (algerie360, algerie-eco) covers a private zoo at Tifrit, Akbou (lion cubs born there); it may be the same place, but nothing found links Keffous to Tifrit. Needs a local check before merging.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-mon-cine-bejaia",
@@ -18076,7 +18630,15 @@
      "programme"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for a cinema called 'Mon Ciné'. Béjaïa press covers the Cinémathèque (separate record). A restaurant 'Braise de Monciné' suggests Monciné may be a local place name, so the OSM feature may be an old or former cinema; needs a local check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-restaurant-familial-le-parisien",
@@ -38808,13 +39370,20 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://whc.unesco.org/document/123992",
+     "title": "UNESCO mission report (2004): sauvegarde et mise en valeur de la médina et de la casbah de Béjaïa",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "wlist"
+      "w7a"
      ]
     },
     "category": {
@@ -38832,8 +39401,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -38841,7 +39410,15 @@
      "entry price"
     ]
    },
-   "notes": "Ministry entry 06-012. [wave 3]"
+   "notes": "Ministry entry 06-012. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "UNESCO 2004 report: Roman cisterns lie beneath the casbah (about 200,000 litres); one restored cistern serves as a library under the APC; a larger one lies under the Bridjah crest above Fort Abd-el-Kader. Which cistern is visitable is not stated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-mihrab-ibn-tumart",
@@ -38919,13 +39496,28 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.ancient-history-sites.com/?p=273899",
+     "title": "Ibn Toumert Mosque: A Hammadid-Era Mosque in Béjaïa, Algeria (Ancient History Sites)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://en.wikipedia.org/wiki/Mellala_Mosque",
+     "title": "Mellala Mosque (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -38943,8 +39535,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -38952,7 +39544,15 @@
      "entry price"
     ]
    },
-   "notes": "Ministry entry 06-010. [wave 3]"
+   "notes": "Ministry entry 06-010. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Ancient History Sites has a page on the Ibn Toumert mosque in the Béjaïa region (title seen in search), independent of Wikipedia; Wikipedia also has a dedicated Mellala Mosque article and a Commons photo of the mihrab. Opening to visitors not stated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-lassouar-citadel",
@@ -39060,7 +39660,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 06-011 (attributed there to the Zayyanids). [wave 3]"
+   "notes": "Ministry entry 06-011 (attributed there to the Zayyanids). [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for a 'Lassouar citadel' at El Kseur beyond the Wikipedia list already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-corniches-tichy-aokas-souk-el-tenine",
@@ -39173,7 +39781,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entries 06-005, 06-006, 06-007. [wave 3]"
+   "notes": "Ministry entries 06-005, 06-006, 06-007. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "The Ministry of Culture protected-property list for Béjaïa was not found online; no other source naming the classified corniches found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-bab-el-bounoud",
@@ -39250,13 +39866,20 @@
      "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://whc.unesco.org/document/123992",
+     "title": "UNESCO mission report (2004): sauvegarde et mise en valeur de la médina et de la casbah de Béjaïa",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "ubej"
+      "w7a"
      ]
     },
     "category": {
@@ -39271,9 +39894,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "opening hours",
      "visitor access",
@@ -39281,7 +39904,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "UNESCO 2004 mission report names Bab-el-Bounoud (porte des Armées/des Étendards) as one of the old city's gates still identifiable, near the former marché Philippe; independent of the university thesis source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-fort-abdelkader",
@@ -39358,13 +39989,20 @@
      "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://whc.unesco.org/document/123992",
+     "title": "UNESCO mission report (2004): sauvegarde et mise en valeur de la médina et de la casbah de Béjaïa",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "ubej"
+      "w7a"
      ]
     },
     "category": {
@@ -39379,8 +40017,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -39389,7 +40027,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "UNESCO 2004 mission report describes Fort (Bordj) Abd-el-Kader beside the landing cove on the east side of the old harbour, with restoration planned; independent of the thesis source. Public access not stated.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-sidi-el-mouhoub-mosque",
@@ -39466,13 +40112,20 @@
      "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://whc.unesco.org/document/123992",
+     "title": "UNESCO mission report (2004): sauvegarde et mise en valeur de la médina et de la casbah de Béjaïa",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "ubej"
+      "w7a"
      ]
     },
     "category": {
@@ -39484,12 +40137,18 @@
     },
     "location": {
      "status": "unknown"
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "opening hours",
      "visitor access",
@@ -39497,7 +40156,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "UNESCO 2004 report: Djama Sidi-el-Mohoub stands on the site of the former Saint-Joseph church near place Gueydon, over a Roman temple, and has regained its function as a mosque. Neighbourhood set from that description.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-koubba-sidi-touati",
@@ -39574,13 +40241,20 @@
      "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://whc.unesco.org/document/123992",
+     "title": "UNESCO mission report (2004): sauvegarde et mise en valeur de la médina et de la casbah de Béjaïa",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "secondary",
+     "status": "verified",
      "source_ids": [
-      "ubej"
+      "w7a"
      ]
     },
     "category": {
@@ -39595,8 +40269,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -39605,7 +40279,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "UNESCO 2004 report shows the marabout and zaouia of Sidi-Touati in the old town (photo caption and plate 9 legend) and recounts the saint's legend; independent of the thesis source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-fort-lemercier",
@@ -39713,7 +40395,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found in French/Arabic searches. UNESCO 2004 report mentions only Colonel Lemercier (1833 plan), not a fort of that name.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-plateau-des-ruines",
@@ -39821,7 +40511,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found; UNESCO 2004 report mentions the nearby 'plateau de Bridja' but not 'Plateau des Ruines'.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-anse-de-tamlaht",
@@ -39930,7 +40628,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for a cove named Tamlaht. Searches only surfaced the Lac/marais de Tamelaht wetland (commune of Béjaïa, university theses), which may be a different feature; not assumed to be the same.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-cap-bouak",
@@ -40009,13 +40715,28 @@
      "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://whc.unesco.org/document/123992",
+     "title": "UNESCO mission report (2004): sauvegarde et mise en valeur de la médina et de la casbah de Béjaïa",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://nz.trip.com/hotels/bejaia-cap-bouak/hotels-c4691m39882995",
+     "title": "Trip.com: Hotels near Cap Bouak (Béjaïa)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "ubej"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -40030,8 +40751,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -40040,7 +40761,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "UNESCO 2004 report names the 'caps Carbon et Bouac' sheltering the bay and the 'batterie de Bouak'; Trip.com lists Cap Bouak and 'Plage du Cap Bouak' as points of interest in Béjaïa. Both independent of the thesis source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-plage-ait-mendil-beach",
@@ -44488,7 +45217,15 @@
      "crafts on sale"
     ]
    },
-   "notes": "Wave 5 ar-east stream. [wave 5]"
+   "notes": "Wave 5 ar-east stream. [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source. The Echorouk source is about new tourism projects, so the crafts centre may be planned rather than open; needs a check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-festival-of-amazigh-poetry-bejaia",
@@ -44705,7 +45442,15 @@
      "opening hours"
     ]
    },
-   "notes": "[wave 5, ar-east2]  [wave 5]"
+   "notes": "[wave 5, ar-east2]  [wave 5]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent listing found; hotel searches for Souk El Tenine return only generic pages and Hotel Tababort.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-restaurant-l-emeraude-souk-el-tenine",
@@ -46903,7 +47648,15 @@
      "current operation"
     ]
    },
-   "notes": "Trip.com page shows no rating, hours or description. [wave 6]"
+   "notes": "Trip.com page shows no rating, hours or description. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Trip.com listings (uk/au copies of the same entry) found; unrelated 'Le Dauphin' restaurants exist in Tipasa and Skikda. No independent source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-bar-restaurant-au-savoury",
@@ -47020,7 +47773,15 @@
      "current operation"
     ]
    },
-   "notes": "Directory description ('mix of local flavours') not relied on. [wave 6]"
+   "notes": "Directory description ('mix of local flavours') not relied on. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; only the Evendo listing. Evendo categories are auto-generated, so 'bar' is unverified.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-bejaia-club-chicha-boukhelifa",
@@ -47137,7 +47898,15 @@
      "current operation"
     ]
    },
-   "notes": "Directory text about 'local music and culture' is generic and not recorded as music programming. [wave 6]"
+   "notes": "Directory text about 'local music and culture' is generic and not recorded as music programming. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; only the Evendo 'nightclubs' listing, whose categories are auto-generated.",
+     "on": "2027-01-01"
+    }
+   ]
   }
  ],
  "waves": [

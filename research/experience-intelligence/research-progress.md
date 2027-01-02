@@ -1,35 +1,35 @@
 # Research progress
 
-Regenerated from the data by `tools/progress_report.py` on 2027-01-01. Every number below is counted from the files, not estimated.
+Regenerated from the data by `tools/progress_report.py` on 2027-01-02. Every number below is counted from the files, not estimated.
 
 ## Totals
 
-- Place records: **4421** in 16 cities (221 high, 1086 medium, 3114 low confidence).
+- Place records: **4421** in 16 cities (223 high, 1249 medium, 2949 low confidence).
 - Linked to an existing Purday venue (enrichment, not duplicates): 565.
-- With coordinates: 1785; with published hours: 337; with a sourced DZD price: 108.
+- With coordinates: 1791; with published hours: 337; with a sourced DZD price: 108.
 - Records with EN/FR/AR descriptions: 778.
 - Curated combinations: 146.
 - Searches logged: 2233; district × category cells marked done: 355, marked thin after retries: 1051.
-- Ingest dry-run: 997 new rows, 565 enrichments of existing rows, 2859 held for review (low confidence, suspected duplicates of existing rows, possibly closed).
+- Ingest dry-run: 1143 new rows, 565 enrichments of existing rows, 2713 held for review (low confidence, suspected duplicates of existing rows, possibly closed).
 
 ## By city (the 11 target cities first)
 
 | City | Records | High/Med/Low | Nightlife | Dining | Cafés | Outdoors | Culture | Activities | Stays | Linked to DB | Districts searched | Searches | Combos |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Algiers | 1596 | 44/291/1261 | 53 | 1037 | 210 | 102 | 87 | 69 | 38 | 454 | 39 | 602 | 17 |
-| Oran | 720 | 40/142/538 | 38 | 361 | 115 | 66 | 55 | 41 | 44 | 31 | 22 | 293 | 17 |
-| Constantine | 312 | 23/80/209 | 18 | 159 | 60 | 14 | 32 | 19 | 10 | 14 | 13 | 180 | 13 |
-| Annaba | 240 | 18/45/177 | 9 | 120 | 12 | 36 | 19 | 25 | 19 | 14 | 12 | 158 | 13 |
-| Béjaïa | 422 | 9/113/300 | 8 | 163 | 113 | 73 | 33 | 8 | 24 | 8 | 11 | 149 | 13 |
+| Algiers | 1596 | 45/348/1203 | 53 | 1037 | 210 | 102 | 87 | 69 | 38 | 454 | 39 | 602 | 17 |
+| Oran | 720 | 40/179/501 | 38 | 361 | 115 | 66 | 55 | 41 | 44 | 31 | 22 | 293 | 17 |
+| Constantine | 312 | 24/86/202 | 18 | 159 | 60 | 14 | 32 | 19 | 10 | 14 | 13 | 180 | 13 |
+| Annaba | 240 | 18/60/162 | 9 | 120 | 12 | 36 | 19 | 25 | 19 | 14 | 12 | 158 | 13 |
+| Béjaïa | 422 | 9/140/273 | 8 | 163 | 113 | 73 | 33 | 8 | 24 | 8 | 11 | 149 | 13 |
 | Tizi Ouzou | 201 | 7/59/135 | 3 | 83 | 23 | 38 | 33 | 14 | 7 | 6 | 13 | 116 | 12 |
-| Tipaza | 165 | 6/61/98 | 0 | 61 | 12 | 49 | 31 | 4 | 8 | 9 | 11 | 112 | 9 |
-| Boumerdès | 159 | 1/87/71 | 1 | 66 | 15 | 50 | 14 | 7 | 6 | 9 | 11 | 86 | 8 |
-| Sétif | 182 | 19/49/114 | 7 | 79 | 35 | 9 | 18 | 14 | 20 | 6 | 12 | 126 | 10 |
+| Tipaza | 165 | 6/62/97 | 0 | 61 | 12 | 49 | 31 | 4 | 8 | 9 | 11 | 112 | 9 |
+| Boumerdès | 159 | 1/91/67 | 1 | 66 | 15 | 50 | 14 | 7 | 6 | 9 | 11 | 86 | 8 |
+| Sétif | 182 | 19/57/106 | 7 | 79 | 35 | 9 | 18 | 14 | 20 | 6 | 12 | 126 | 10 |
 | Tlemcen | 205 | 18/74/113 | 8 | 80 | 25 | 26 | 41 | 11 | 14 | 10 | 13 | 159 | 12 |
-| Ghardaïa | 146 | 13/55/78 | 0 | 47 | 18 | 19 | 32 | 4 | 26 | 3 | 11 | 122 | 10 |
+| Ghardaïa | 146 | 13/57/76 | 0 | 47 | 18 | 19 | 32 | 4 | 26 | 3 | 11 | 122 | 10 |
 | Biskra | 11 | 4/5/2 | 1 | 0 | 0 | 5 | 2 | 0 | 3 | 0 | — | 13 | 2 |
-| Blida | 16 | 3/7/6 | 1 | 1 | 0 | 7 | 3 | 2 | 2 | 0 | — | 26 | 3 |
-| Djanet | 13 | 6/2/5 | 0 | 0 | 0 | 6 | 5 | 0 | 2 | 0 | — | — | 2 |
+| Blida | 16 | 3/11/2 | 1 | 1 | 0 | 7 | 3 | 2 | 2 | 0 | — | 26 | 3 |
+| Djanet | 13 | 6/4/3 | 0 | 0 | 0 | 6 | 5 | 0 | 2 | 0 | — | — | 2 |
 | Jijel | 19 | 3/11/5 | 0 | 0 | 0 | 13 | 3 | 1 | 2 | 1 | — | 13 | 3 |
 | Timimoun | 14 | 7/5/2 | 0 | 0 | 0 | 3 | 7 | 0 | 4 | 0 | — | — | 2 |
 
@@ -59,15 +59,15 @@ Regenerated from the data by `tools/progress_report.py` on 2027-01-01. Every num
 
 ## Sources by type
 
-- directory: 3196
-- publication: 1043
-- review_platform: 1014
+- directory: 3260
+- publication: 1149
+- review_platform: 1047
 - official_social: 380
-- wiki: 344
-- official_site: 179
-- other: 108
-- government: 92
-- map_data: 74
+- wiki: 369
+- official_site: 183
+- other: 112
+- government: 96
+- map_data: 75
 - event_organiser: 6
 
 ## Known limits of this environment

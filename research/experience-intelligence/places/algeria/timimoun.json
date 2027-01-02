@@ -1422,7 +1422,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "location",
      "access",
@@ -1432,7 +1432,15 @@
      "licensed images (none linked yet)"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches in French and Arabic found no page naming Ksar Faoun beyond the Algérie Nomades itinerary.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-timimoun-sbua-zawiya-sidi-el-hadj-belkacem",
@@ -2025,7 +2033,15 @@
      "licensed images (none linked yet)"
     ]
    },
-   "notes": "Single 2015 blog source."
+   "notes": "Single 2015 blog source.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Hotel directories and searches for Timimoun found no 'Ksar Massine' hotel beyond the 2015 blog; it may have closed or been renamed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-timimoun-marche-traditionnel",

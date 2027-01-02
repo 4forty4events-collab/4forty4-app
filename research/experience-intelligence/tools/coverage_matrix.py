@@ -28,7 +28,7 @@ for e in alog:
 M = {c: {"records": 0, "verified": 0, "by_group": collections.Counter(), "verified_by_group": collections.Counter()} for c in COMMUNES}
 unplaced = 0
 for r in alg:
-    if r.get('duplicate_of'): continue
+    if r.get('duplicate_of') or r.get('rejected'): continue
     c = commune(r)
     if c not in M: unplaced += 1; continue
     g = grp(r); ver = r['verification']['confidence'] in ('high', 'medium') and r['verification'].get('operating_status') != 'possibly_closed'
@@ -49,7 +49,7 @@ L += ["", f"Communes with no record at all ({len(zero)}): " + (", ".join(zero) o
 open(P('engineering/coverage/algiers-commune-matrix.md'), 'w').write("\n".join(L) + "\n")
 # nationwide quality metrics
 allr = [r for v in places.values() for r in v]
-uniq = [r for r in allr if not r.get('duplicate_of')]
+uniq = [r for r in allr if not r.get('duplicate_of') and not r.get('rejected')]
 def has(r, k): return bool((r.get(k) or {}) if not isinstance(r.get(k), str) else r.get(k))
 Q = {"generated": "2027-01-01",
      "unique_places": len(uniq), "duplicates_marked": len(allr) - len(uniq),

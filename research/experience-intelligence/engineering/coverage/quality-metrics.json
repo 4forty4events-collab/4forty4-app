@@ -1,28 +1,28 @@
 {
  "generated": "2027-01-01",
- "unique_places": 4413,
- "duplicates_marked": 8,
- "independently_verified": 813,
+ "unique_places": 4397,
+ "duplicates_marked": 24,
+ "independently_verified": 974,
  "by_confidence": {
-  "high": 221,
-  "medium": 1081,
-  "low": 3111
+  "high": 223,
+  "medium": 1244,
+  "low": 2930
  },
- "possibly_closed": 31,
+ "possibly_closed": 24,
  "with_published_hours": 337,
  "with_hours_from_official_source": 63,
- "with_coordinates": 1783,
- "with_exact_coordinates": 277,
+ "with_coordinates": 1779,
+ "with_exact_coordinates": 282,
  "with_sourced_price_dzd": 108,
- "with_website": 81,
- "with_social_link": 266,
+ "with_website": 82,
+ "with_social_link": 265,
  "with_licensed_image": 0,
- "investigated_by_enrichment": 763,
+ "investigated_by_enrichment": 1272,
  "enrichment_verdicts": {
-  "enriched": 240,
-  "not_found": 215,
-  "closed": 5,
-  "confirmed": 52,
+  "enriched": 268,
+  "not_found": 556,
+  "confirmed": 189,
+  "closed": 8,
   "new_record": 253,
   "recategorised": 1
  },
@@ -32,7 +32,7 @@
    "cafes": 210,
    "culture": 87,
    "dining": 1035,
-   "outdoors": 81,
+   "outdoors": 78,
    "activities": 90,
    "stays": 38
   },
@@ -70,7 +70,7 @@
   },
   "boumerdes": {
    "outdoors": 48,
-   "activities": 9,
+   "activities": 8,
    "stays": 6,
    "nightlife": 1,
    "culture": 14,
@@ -84,7 +84,7 @@
    "nightlife": 18,
    "cafes": 60,
    "dining": 159,
-   "activities": 20
+   "activities": 19
   },
   "djanet": {
    "outdoors": 4,
@@ -95,9 +95,9 @@
   "ghardaia": {
    "culture": 32,
    "outdoors": 4,
-   "stays": 26,
+   "stays": 25,
    "dining": 46,
-   "activities": 19,
+   "activities": 18,
    "cafes": 17
   },
   "jijel": {
@@ -110,15 +110,15 @@
    "nightlife": 37,
    "dining": 360,
    "cafes": 115,
-   "culture": 55,
-   "outdoors": 45,
-   "activities": 62,
+   "culture": 54,
+   "outdoors": 44,
+   "activities": 60,
    "stays": 44
   },
   "setif": {
    "culture": 18,
    "outdoors": 7,
-   "activities": 16,
+   "activities": 15,
    "nightlife": 7,
    "stays": 20,
    "dining": 79,

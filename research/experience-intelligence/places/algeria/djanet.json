@@ -320,7 +320,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact pin",
      "condition of old quarter",
@@ -329,7 +329,15 @@
      "licensed images (none linked yet)"
     ]
    },
-   "notes": "APS/AllAfrica spells it El-Mizane. Wikipedia lists El Mihan as a town in the Djanet valley."
+   "notes": "APS/AllAfrica spells it El-Mizane. Wikipedia lists El Mihan as a town in the Djanet valley.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Only Wikipedia (a separate 'El Mihan' article, same site as the record's sources) and Routard found; no second independent site.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-djanet-ksar-azelouaz",
@@ -423,13 +431,20 @@
      "title": "AllAfrica/APS: Djanet, S'beiba un rite pérenne (Jul 2025)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.hotels.com/de10515329/hotels-near-ksar-azellouaz-djanet-algeria",
+     "title": "Hotels near Ksar Azellouaz, Djanet – Hotels.com",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wp"
+      "w7a"
      ]
     },
     "location": {
@@ -476,8 +491,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "exact pin",
@@ -487,7 +502,15 @@
      "licensed images (none linked yet)"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Hotels.com has its own landmark page 'Hotels near Ksar Azellouaz, Djanet', independent of Wikipedia, Routard and AllAfrica. Directory-level corroboration.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-djanet-sebiba-festival",
@@ -1253,13 +1276,20 @@
      "title": "Routard: Tadrart",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.alamy.es/stock-photo-sand-dunes-and-rocks-of-moul-naga-tadrart-unesco-world-heritage-site-75666428.html",
+     "title": "Sand dunes and rocks of Moul Naga, Tadrart – Alamy",
+     "type": "other",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "rt_t"
+      "w7a"
      ]
     },
     "location": {
@@ -1303,8 +1333,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "operating",
     "needs_verification": [
      "pin",
@@ -1315,7 +1345,15 @@
      "licensed images (none linked yet)"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "An Alamy stock photo is captioned 'Sand dunes and rocks of Moul Naga, Tadrart, UNESCO World Heritage Site', independent of Routard. Confirms the named site in the Tadrart.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-djanet-erg-admer",
@@ -1956,7 +1994,15 @@
      "licensed images (none linked yet)"
     ]
    },
-   "notes": "Undated directory listing."
+   "notes": "Undated directory listing.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. Booking sites list other Djanet camps (e.g. Safari Algeria Camp), not Zeriba.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-djanet-hotel-tenere",
@@ -2093,7 +2139,15 @@
      "licensed images (none linked yet)"
     ]
    },
-   "notes": "Undated directory listing; Petit Futé also lists Tenere Village chalets in Ifri, Lodge Timbeur and Auberge Caravansérail."
+   "notes": "Undated directory listing; Petit Futé also lists Tenere Village chalets in Ifri, Lodge Timbeur and Auberge Caravansérail.",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searched French/English/Arabic; nothing found independent of the record's own source, so not independently confirmed. The 'Hôtel Ténéré' on Traveloka is in Niger, not Djanet.",
+     "on": "2027-01-01"
+    }
+   ]
   }
  ]
 }

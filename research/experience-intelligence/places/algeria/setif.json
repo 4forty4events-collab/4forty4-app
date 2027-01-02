@@ -799,13 +799,28 @@
      "title": "Sétif - Wikivoyage",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.ancient-history-sites.com/sites/setifis/",
+     "title": "Setifis: A Numidian City and Roman Provincial Capital in Algeria (Ancient History Sites)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://zoomalgerie.com/la-ville-de-setif-en-algerie/",
+     "title": "La ville de Sétif en Algérie (Zoom Algérie)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -814,15 +829,23 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "whether it can be visited"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Ancient History Sites says modern building covers about 90% of the Sétif circus but its curved southern end is still visible; Zoom Algérie also lists the temple and circus among Sétif's Roman remains. Independent of Wikivoyage.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-parc-attractions-setifis",
@@ -7267,7 +7290,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "location",
@@ -7275,7 +7298,15 @@
      "price"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Trip.com (the record's own source, in other language editions) lists it.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-cafeteria-ferdjallah",
@@ -9766,7 +9797,15 @@
      "programme"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Neither the university of Sétif's Park Mall page (bowling, ice rink, Marriott hotel, restaurants) nor the mall's own site mentions a cinema; only Le Mag Voyage does. Existence of a cinema is doubtful.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-golden-rose-hotel-spa",
@@ -10348,27 +10387,50 @@
      "title": "Hôtel Rue D'or - Restaurant Guru (search result)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.fr.lastminute.com/hotel/algerie/setif/hotel-rue-dor_hid-6796078",
+     "title": "Hôtel Rue d'Or, Sétif – lastminute.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.traveloka.com/en-sg/hotel/algeria/htel-rue-dor-9000000141042",
+     "title": "Hôtel Rue d'Or – Traveloka (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "restaurant hours",
      "price",
      "facilities"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on lastminute.com (FR) and Traveloka as Hôtel Rue d'Or, Sétif, independent of the Restaurant Guru source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-hotel-el-mokhtar",
@@ -10451,14 +10513,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "restaurant hours",
      "price",
      "facilities"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found no listing beyond the Wikivoyage entry already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-hotel-frantz-fanon",
@@ -10733,26 +10803,49 @@
      "title": "Sétif - Wikivoyage",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://zoomalgerie.com/la-ville-de-setif-en-algerie/",
+     "title": "La ville de Sétif en Algérie (Zoom Algérie)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.ancient-history-sites.com/sites/setifis/",
+     "title": "Setifis: A Numidian City and Roman Provincial Capital in Algeria (Ancient History Sites)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "access"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Zoom Algérie lists 'portions de remparts antiques' and the Byzantine wall among Sétif's remains, and Ancient History Sites says parts of the Byzantine fortress and the city walls still stand; the Roman baths are named only as historic (finds shown in the museum), so whether they can be seen is not s",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-theatre-regional-el-eulma",
@@ -11405,14 +11498,27 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "public access",
      "location",
      "facilities"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "rejected": {
+    "reason": "The record's own source (Wikipedia, Ain Zada Dam) places the dam in Bordj Bou Arréridj Province, about 24 km west of Sétif and 10 km east of Khelil (36.17444, 5.14944), and describes it as a drinking/irrigation water reservoir; no recreation or public viewpoint is mentioned anywhere found. Another p",
+    "wave": 7,
+    "on": "2027-01-01"
+   },
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "rejected",
+     "note": "The record's own source (Wikipedia, Ain Zada Dam) places the dam in Bordj Bou Arréridj Province, about 24 km west of Sétif and 10 km east of Khelil (36.17444, 5.14944), and describes it as a drinking/irrigation water reservoir; no recreation or public viewpoint is mentioned anywhere found. Another p",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-hammam-sokhna",
@@ -11494,21 +11600,27 @@
      "title": "Etude des caractéristiques des eaux thermales du territoire Sétifien - Univ. Sétif (search result)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://zoomalgerie.com/la-ville-de-setif-en-algerie/",
+     "title": "La ville de Sétif en Algérie (Zoom Algérie)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1",
-      "s2"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "bath facilities",
      "hours",
@@ -11516,7 +11628,15 @@
      "location"
     ]
    },
-   "notes": "[wave 2]"
+   "notes": "[wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Zoom Algérie lists Hammam Sokhna as a thermal area south-east of Sétif with 7 stations and 547 beds; independent of the Expedia and university sources.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-djemila-restaurant-belle-vue",
@@ -11988,13 +12108,20 @@
      "title": "Tourisme du bien-être : les meilleures stations thermales en Algérie - Algérie360",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://zoomalgerie.com/la-ville-de-setif-en-algerie/",
+     "title": "La ville de Sétif en Algérie (Zoom Algérie)",
+     "type": "publication",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -12009,9 +12136,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "prices",
@@ -12019,7 +12146,15 @@
      "current condition"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Zoom Algérie names Hammam Ouled Yellès among Sétif's thermal springs, in the commune of Mezloug (matching the record). It does not mention the old name Hammam Griche.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-rais-shopping-center",
@@ -12107,13 +12242,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "confirm city",
      "address"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-setif-aqua-land",
@@ -12208,14 +12351,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "season",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page found; Sétif amusement-park listings (rcdb, Routard) do not mention an aquapark.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-club-de-fruosiya-de-la-wilaya-de",
@@ -12307,13 +12458,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "lesson prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page found in French or Arabic searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-spirit-of-games-setif",
@@ -12402,13 +12561,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Instagram account found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-game-room-setif",
@@ -12508,13 +12675,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the venue's own Instagram and Facebook pages found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-colombo-redha-portrait-dessin",
@@ -12605,13 +12780,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Tripadvisor list found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-parc-znadia",
@@ -12703,13 +12886,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "French and Arabic searches found no page for a Parc Znadia in Sétif beyond the Tripadvisor list.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-spa-sultan",
@@ -12800,13 +12991,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Tripadvisor list found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-les-lys-spa-massage",
@@ -12897,13 +13096,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Tripadvisor list found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-sauna-club-setif",
@@ -12994,13 +13201,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Tripadvisor list found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-forge-artistique-walid-tribeche",
@@ -13092,13 +13307,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Tripadvisor list found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-polyglot-club-setif",
@@ -13191,14 +13414,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "meeting place",
      "schedule"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Tripadvisor list found. Polyglot Club is usually a language-exchange meetup group rather than a fixed venue; check before keeping.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-zoo-de-setif",
@@ -13300,7 +13531,16 @@
      "relation to Sétifis park"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "duplicate_of": "dz-setif-parc-attractions-setifis",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-setif-parc-attractions-setifis",
+     "note": "The existing Sétifis amusement park record (sources Routard, Le Mag Voyage, Wikivoyage) says the park contains a small zoo; the OSM zoo node is most likely that zoo. No independent page found for a separate Sétif zoo.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-jardin-de-sports-d-enfants-chellal-tayeb",
@@ -13392,13 +13632,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "facilities"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No page found for this children's sports garden beyond the Mapcarta entry.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-zaid-chocolato",
@@ -17061,9 +17309,10 @@
    "neighbourhood": "Aïn El Kebira",
    "address": null,
    "location": {
-    "lat": null,
-    "lng": null,
-    "precision": "unknown"
+    "lat": 36.47,
+    "lng": 5.65694,
+    "precision": "approximate",
+    "source_id": "w7a"
    },
    "primary_category": "heritage",
    "secondary_categories": [],
@@ -17124,13 +17373,20 @@
      "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
      "type": "wiki",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Ikjan",
+     "title": "Ikjan – Wikipedia",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "wlist"
+      "w7a"
      ]
     },
     "category": {
@@ -17141,12 +17397,21 @@
      "note": "Category from the nature of the listed property"
     },
     "location": {
-     "status": "unknown"
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
+    },
+    "neighbourhood": {
+     "status": "secondary",
+     "source_ids": [
+      "w7a"
+     ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -17155,7 +17420,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 19-006. [wave 3]"
+   "notes": "Ministry entry 19-006. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "enriched",
+     "note": "Wikipedia's own article on Ikjan (with scholarly references: Encyclopédie berbère, Halm 1996, 2024–25 journal studies of the archaeological site) places it near Beni Aziz, in Beni Aziz district of Sétif Province, at 36.47000, 5.65694, on a plateau about 983 m up near the N7 road. The record's 'Aïn E",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-tidget-guergour",
@@ -17264,7 +17537,15 @@
      "coordinates"
     ]
    },
-   "notes": "Ministry entry 19-001. [wave 3]"
+   "notes": "Ministry entry 19-001. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches found only population/gazetteer pages for Tidjet and Wikipedia district pages; no independent page describing the heritage village.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-park-mall-hotel",
@@ -17338,13 +17619,28 @@
      "title": "Hotels with pool in Sétif (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.trip.com/hotels/setif-hotel-detail-68343902/park-mall-hotel-conference-center",
+     "title": "Park Mall Hotel & Conference Center – Trip.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.viamichelin.com/maps/hotels/poi/setif-19000-d08180cf",
+     "title": "Park Mall Hotel & Conference Center – ViaMichelin (search result title)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -17362,9 +17658,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -17372,7 +17668,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Trip.com and ViaMichelin as Park Mall Hotel & Conference Center, Sétif; Park Mall itself is documented on Wikipedia.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-noxi-hotel",
@@ -17471,7 +17775,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -17479,7 +17783,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group listings (Expedia, Hotels.com, Orbitz, Travelocity) found; no independent source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-renea-hotel",
@@ -17579,7 +17891,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -17587,7 +17899,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Expedia-group listings (Expedia, Hotels.com, Orbitz, Hotwire) found; no independent source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-hotel-zidane",
@@ -17661,13 +17981,28 @@
      "title": "Hotels with pool in Sétif (Expedia list)",
      "type": "directory",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.trip.com/hotels/setif-hotel-detail-25194475/hotel-zidane",
+     "title": "Hotel Zidane – Trip.com (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://www.traveloka.com/en-en/hotel/algeria/hotel--zidane-9000000326851",
+     "title": "Hotel Zidane – Traveloka (search result title)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -17684,9 +18019,9 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
      "non-guest access",
@@ -17694,7 +18029,15 @@
      "exact coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Listed on Trip.com and Traveloka as Hotel Zidane, Sétif.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-ecurie-setifienne",
@@ -17783,7 +18126,15 @@
      "whether active"
     ]
    },
-   "notes": "Wave 4 experience stream (exp). [wave 4]"
+   "notes": "Wave 4 experience stream (exp). [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Facebook page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-downtown-lounge-setif",
@@ -17907,7 +18258,15 @@
      "prices"
     ]
    },
-   "notes": "Directory rating 2.9 from 19 Google reviews; weak recommendation. [wave 4, night stream] [wave 4]"
+   "notes": "Directory rating 2.9 from 19 Google reviews; weak recommendation. [wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Evendo listing found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-select-lounge-setif",
@@ -18037,7 +18396,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 4, night stream] [wave 4]"
+   "notes": "[wave 4, night stream] [wave 4]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond Restaurant Guru and the venue's own Facebook page found.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-turkish-sultan-restaurant-el-eulma",
@@ -19344,7 +19711,15 @@
      "current operation"
     ]
    },
-   "notes": "Both Evendo pages are the same directory, so they count as one source. [wave 6]"
+   "notes": "Both Evendo pages are the same directory, so they count as one source. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Evendo pages found; the listing name looks generic.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-restaurant-setifien",
@@ -19447,7 +19822,15 @@
      "hours"
     ]
    },
-   "notes": "[wave 6]"
+   "notes": "[wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Evendo 'best bars' page found; neither the name nor the bar category is confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-setif-dar-diaf-club-setif",
@@ -19552,7 +19935,15 @@
      "current operation"
     ]
    },
-   "notes": "Directory text (live entertainment, music, dancing) is generic for the tag and not recorded as fact. [wave 6]"
+   "notes": "Directory text (live entertainment, music, dancing) is generic for the tag and not recorded as fact. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No source beyond the Evendo nightclub page found.",
+     "on": "2027-01-01"
+    }
+   ]
   }
  ],
  "waves": [

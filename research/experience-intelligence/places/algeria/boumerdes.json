@@ -432,13 +432,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "whether installed in current season",
      "coordinates"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for a water play area at Plage Delphine beyond the Horizons 2024 article already cited. Note the wilaya commune file lists 'Le dauphin' among Boumerdès's authorised beaches (separate record dz-boumerdes-plage-le-dauphin).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-plaza-hotel",
@@ -769,26 +777,41 @@
      "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://ph.trip.com/hotels/boumerdes-plage-sablire/hotels-c681765m29942759",
+     "title": "Trip.com: Hotels near Plage sablière (Boumerdès)",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "zb"
+      "w7a"
      ]
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "operating",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "seasonal",
     "needs_verification": [
      "coordinates",
      "restaurant names"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Trip.com has a point of interest 'Plage sablière' in Boumerdès (hotels-near page), independent of the zoomalgerie article. Weak, map-style source; exact location not stated in the snippet.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-zemmouri-el-bahri",
@@ -1942,13 +1965,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "coordinates",
      "visiting rules"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source in French or Arabic for a Sidi Ahmed Benabes mausoleum at Zemmouri.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-bosnian-kabab",
@@ -6171,13 +6202,28 @@
      "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
      "type": "government",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://www.expedia.co.uk/Boumerdes-Hotels-Hotel-El-Amine.h76364386.Hotel-Information",
+     "title": "Expedia: Hotel El Amine, Boumerdès",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://ph.hotels.com/ho2444660352/hotel-el-amine-boumerdes-algeria",
+     "title": "Hotels.com: Hotel El Amine, Boumerdès",
+     "type": "directory",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a",
+      "w7b"
      ]
     },
     "location": {
@@ -6192,16 +6238,24 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
-    "operating_status": "unknown",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
     "needs_verification": [
      "opening hours",
      "price range",
      "exact location / map pin"
     ]
    },
-   "notes": "Only the undated wilaya investment fiche found; check it still operates under this name. [wave 2]"
+   "notes": "Only the undated wilaya investment fiche found; check it still operates under this name. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Bookable hotel listing 'Hotel El Amine, Boumerdès' on Expedia/Hotels.com (same Expedia group, one listing), independent of the wilaya commune file already cited, which lists El Amine as a private four-star hotel with 120 rooms.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-jardin-ennasr",
@@ -6582,6 +6636,13 @@
      "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
      "type": "government",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://en.wikipedia.org/wiki/Boumerdes",
+     "title": "Boumerdès (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
@@ -6612,7 +6673,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Source is the commune's undated investment fiche on the wilaya site. The fiche gives no description; what is visitable is unconfirmed. [wave 2]"
+   "notes": "Source is the commune's undated investment fiche on the wilaya site. The fiche gives no description; what is visitable is unconfirmed. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Wikipedia only says Boumerdès was named Rocher Noir during the French period; it names no site or building. No independent source describing a visitable 'Rocher Noir historic site' found beyond the wilaya commune file already cited.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-les-salines",
@@ -7386,7 +7455,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Single directory listing; facilities unknown. [wave 2]"
+   "notes": "Single directory listing; facilities unknown. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the Sandee listing found. The wilaya's Dellys commune file lists authorised beaches Saline ouest, Hedjrat Ezzaouech and Takdemt, not Dar Lhadjar (Sandee lists Hadjeret Ezzaouche separately).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-plage-dar-dhelam",
@@ -7484,7 +7561,15 @@
      "exact location / map pin"
     ]
    },
-   "notes": "Single directory listing; facilities unknown. [wave 2]"
+   "notes": "Single directory listing; facilities unknown. [wave 2]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only the Sandee listing (Afir) found; no independent source.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-plage-le-dauphin",
@@ -8796,14 +8881,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source beyond the venue's Instagram account.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-bds-simracing",
@@ -8894,14 +8987,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "hours",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; the cited Tripadvisor page is a country-wide list. No sim-racing venue in Boumerdès found in searches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-maison-de-la-culture-de-boumerdes",
@@ -9090,13 +9191,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "address",
      "prices"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for the Nadjemat El Bahr diving club at Cap Djinet beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-disneypark-boumerdes",
@@ -9193,7 +9302,15 @@
      "rides"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source beyond its Facebook page; not in RCDB/Coasterpedia results for Algeria.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-complexe-adim-zemmouri",
@@ -9285,7 +9402,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "public access",
@@ -9293,7 +9410,16 @@
      "season"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "duplicate_of": "dz-boumerdes-complexe-adim",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "duplicate_of:dz-boumerdes-complexe-adim",
+     "note": "The OSM/Mapcarta feature is the swimming pool of 'complexe ADIM' in Zemmouri; the same complex is already recorded as dz-boumerdes-complexe-adim (Complexe touristique Adim, Zemmouri, sourced from the wilaya's commune monograph).",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-centre-commercial-yasmine-boumerdes",
@@ -9384,13 +9510,21 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; only the Mapcarta/OSM feature.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-cinema-des-issers",
@@ -9487,7 +9621,15 @@
      "operating status"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source for a cinema in Issers; only the Mapcarta/OSM feature. May be a disused colonial-era hall; needs a local check.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-mizo-park",
@@ -9577,7 +9719,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact location",
      "commune",
@@ -9585,7 +9727,15 @@
      "hours"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source beyond its Facebook page.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-chouai-albaz",
@@ -13619,7 +13769,15 @@
      "entry price"
     ]
    },
-   "notes": "Nature of the property not described on the list page. Ministry entry 35-002. [wave 3]"
+   "notes": "Nature of the property not described on the list page. Ministry entry 35-002. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Only Wikipedia found: the 'Ferme Gauthier' article (Souk El-Had/Titouna) in addition to the List of cultural assets already cited — same site, so not counted as independent. Worth a local check; note it is a war-memory site rather than a leisure venue.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-keddara-gorges",
@@ -13698,13 +13856,28 @@
      "title": "Wilaya de Boumerdès – Monographie de la wilaya",
      "type": "government",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://wikiwand.com/EN/Keddara_Dam",
+     "title": "Keddara Dam (Wikipedia via Wikiwand)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "w7b",
+     "url": "https://en.wikipedia.com/wiki/Bouzegza_Mountain",
+     "title": "Bouzegza Mountain (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
-     "status": "official",
+     "status": "secondary",
      "source_ids": [
-      "bmono"
+      "w7a",
+      "w7b"
      ]
     },
     "category": {
@@ -13719,8 +13892,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "unknown",
     "needs_verification": [
      "opening hours",
@@ -13729,7 +13902,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "Wikipedia articles on Keddara Dam and the Bouzegza massif (titles seen in search) confirm the dam in the Bouzegza Keddara area, independent of the wilaya monograph. Gorges and visitor access not separately confirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-djebel-bouberak",
@@ -13838,7 +14019,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "Searches return only the wilaya monograph already cited (and the separate Sahel Bouberak beach record). No independent source for hiking on Djebel Bouberak.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-bordj-menaiel-tower",
@@ -13946,7 +14135,15 @@
      "coordinates"
     ]
    },
-   "notes": "[wave 3]"
+   "notes": "[wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source found for a tower or Roman remains at Bordj Menaïel beyond the wilaya monograph.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-plage-jardin-el-nasr-beach",
@@ -15230,14 +15427,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified. [wave 3]"
+   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source naming a Souanine beach at Sidi Daoud (a Plizio 'Souanine' locality page exists but says nothing about a beach). The Crossdeluxedz record sits at Souanine, N24.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-plage-el-marmala-beach",
@@ -15336,14 +15541,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified. [wave 3]"
+   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; not in the wilaya's Boumerdès or Boudouaou El Bahri commune beach lists.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-plage-el-karma-beach",
@@ -15416,13 +15629,20 @@
      "title": "Boumerdès : aménagement en cours de 20 plages autorisées à la baignade (Algérie360, 2016)",
      "type": "publication",
      "accessed": "2026-12-31"
+    },
+    {
+     "id": "w7a",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Wilaya de Boumerdès / CENEAPED: opportunités d'investissement, commune de Boumerdès",
+     "type": "government",
+     "accessed": "2027-01-01"
     }
    ],
    "evidence": {
     "existence": {
      "status": "secondary",
      "source_ids": [
-      "s1"
+      "w7a"
      ]
     },
     "location": {
@@ -15440,8 +15660,8 @@
     }
    },
    "verification": {
-    "last_verified": "2026-12-31",
-    "confidence": "low",
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
     "operating_status": "seasonal",
     "needs_verification": [
      "exact coordinates",
@@ -15449,7 +15669,15 @@
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified. [wave 3]"
+   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "confirmed",
+     "note": "The wilaya's commune file for Boumerdès lists 'El Karma Boumerdès' (also written 'El kerma') among its balneary zones; independent of the algerie360 beach-works article. The same file's list of authorised beaches does not use the name, so the exact beach extent is unconfirmed.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-plage-edark-beach",
@@ -15548,14 +15776,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified. [wave 3]"
+   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source. The wilaya's Djinet commune file names only El Setara and Oued El Ghoraf as authorised beaches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-plage-mazer-beach",
@@ -15654,14 +15890,22 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "seasonal",
+    "operating_status": "unknown",
     "needs_verification": [
      "exact coordinates",
      "current season authorisation status",
      "facilities and access"
     ]
    },
-   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified. [wave 3]"
+   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified. [wave 3]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source. The wilaya's Djinet commune file names only El Setara and Oued El Ghoraf as authorised beaches.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-boumerdes-complexe-adim",

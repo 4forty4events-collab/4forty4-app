@@ -1561,7 +1561,7 @@
    "verification": {
     "last_verified": "2026-12-31",
     "confidence": "low",
-    "operating_status": "operating",
+    "operating_status": "unknown",
     "needs_verification": [
      "whether still held",
      "hours",
@@ -1569,7 +1569,15 @@
      "licensed images (none linked yet)"
     ]
    },
-   "notes": ""
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source in French or Arabic for a Friday bird market in Biskra.",
+     "on": "2027-01-01"
+    }
+   ]
   },
   {
    "id": "dz-biskra-havana-lounge-cafe",
@@ -1658,7 +1666,7 @@
    "verification": {
     "last_verified": "2027-01-01",
     "confidence": "low",
-    "operating_status": "possibly_closed",
+    "operating_status": "unknown",
     "needs_verification": [
      "whether it still operates",
      "address",
@@ -1666,7 +1674,15 @@
      "what it serves (shisha, coffee)"
     ]
    },
-   "notes": "On 2027-01-01 the Tripadvisor listing URL returned the Biskra restaurants list instead of the venue page, which can mean the listing was removed or merged. [wave 6]"
+   "notes": "On 2027-01-01 the Tripadvisor listing URL returned the Biskra restaurants list instead of the venue page, which can mean the listing was removed or merged. [wave 6]",
+   "investigations": [
+    {
+     "wave": 7,
+     "verdict": "not_found",
+     "note": "No independent source; 'Havana' lounge results were in Brighton (UK), Algiers, Djerba and elsewhere, not Biskra.",
+     "on": "2027-01-01"
+    }
+   ]
   }
  ],
  "waves": [
